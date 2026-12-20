@@ -1,3 +1,87 @@
+VERSION[beta][2026/12/20]
+
+--- New to Path of Building ---
+* Include node ID in Ctrl+C copy text (BaoAL31)
+* Show selected travel attributes in build planner notes (JoeMarsh)
+* Add support for a few new 1.0 skills (vaisest)
+* Fix more skills (TPlant)
+* Add support for some 1.0 uniques (vaisest)
+* Track Blazing Critical separately from recent critical hits (JoeMarsh)
+* Add support for Parry damage per ev/armour on shield (Blitz54)
+* Add support for Pale Sovereign's Demand (vaisest)
+* Add 1.0 Bloodmarked mods (vaisest)
+* Add support for Imminent Doom trigger (vaisest)
+* Add Surpassing aftershock chance for Slam skills and cap Earthquake's Aftershock by its limit (515k4)
+* Add Necrotic Poison, Toxic Growth mods, Plague Bearer support (vaisest)
+* Update unique item templates for PoE2 1.0 (AdamZ-8113)
+* Update mod parsing for "enemies you <verb> have ..." (moxaj)
+* Add support for Inspiring Leader banner elemental resistances (515k4)
+* Add Quest nodes and WeaponSet Nodes behavior (trompetin17)
+* Add support for multiple unique mods (Blitz54)
+* Add support for Searing Flame hit damage and ignite magnitude modifiers (JoeMarsh)
+* Add support for up to six charm slots (AdamZ-8113)
+* Add support for Glacial Cascade Final Burst freeze stat (Jetttyy777)
+* Add support for totem Cost Efficiency and Unaffected by Bleeding wording (filipecavalc)
+* Add support for Trap Limit, Shield Skills, Channelling cost and totem max resistance wording (filipecavalc)
+* Add support for item wording variants of supported mods (filipecavalc)
+* Apply Trap modifiers to 1.0 Trap skills (filipecavalc)
+* Add support for Jagged Edge Shards (filipecavalc)
+* Add support for Pain Attunement keystone (AdamZ-8113)
+* Add support for Emergent Protection (515k4)
+* Add support for Kurgal's Leash Support (APXEOLOG)
+* Add support for Belly of the Beast Instant life recovery mod (Blitz54)
+* Default to free minion count from sceptres instead of 1 (JoeMarsh)
+* Add support for 'Equipment has no Attribute Requirements' from The Vertex (JoeMarsh)
+* Add option to import .build files (vaisest)
+
+--- User Interface ---
+* Jump to node when clicking calcs breakdown tree cell (vaisest)
+* Fix nodes keeping weapon set colour after undo (Blitz54)
+* Remove quest config options (vaisest)
+* Search item bases by modifier and sort alphabetically in Craft Item menu (AdamZ-8113)
+* Add user experience improvements around build saving, item sorting, catalysts and damage restrictions (AdamZ-8113)
+* Highlight sections on calcs tab if they contain a search result (vaisest)
+* Fix dropped item sets always going to the end of the shared item set list (filipecavalc)
+* Save PoE login tokens refreshed during a character download (filipecavalc)
+* Show element name on weapon tooltip with one elemental damage type (Blitz54)
+
+--- Fixed Calculations ---
+* Update Soul Eater to PoE2 value (vaisest)
+* Fix Enfeeble not working (vaisest)
+* Fix stat differences for Shock and Awe, Scrap Collector, and Mud Burrower spectre (filipecavalc)
+* Fix minimum light stun chance being too high (OrsusGames)
+* Fix Flameblast hit rate calculation (AdamZ-8113)
+* Fix Loyalty stacking additively (vaisest)
+* Fix getting Low Life applied with Chaos Inoculation (JoeMarsh)
+* Fix inactive charms counting as unequipped (JoeMarsh)
+* Fix leech breakdown for `useAverage` skills (majochem)
+* Fix channel timing for Snipe, Perfect Strike and Gathering Storm (JoeMarsh)
+* Fix the base projectile count on skills with a fixed count (JoeMarsh)
+
+--- Fixed Behaviours ---
+* Fix Fox Idol affecting itself and Flame Breath attack speed (Popcorn8493)
+* Remove Corrupted Blood stacks pending a larger rework (Popcorn8493)
+* Fix some incorrect 1.0 support stat mappings (vaisest)
+* Stop Presence and aura effects applying to the Artillery Squad (APXEOLOG)
+* Fix banner auras not reaching minions and party members (515k4)
+
+--- Accuracy Improvements ---
+* Fix Perforate, Pestilent Volley, and Ice Nova descriptions (Blitz54)
+* Add source league to new uniques (Blitz54)
+
+--- Fixed Bugs ---
+* Fix several tree-related bugs by exporting from the game data (trompetin17)
+* Fix offhand modifier sorting and previews across item and weapon sets  (AdamZ-8113)
+* Export anoint recipes for preview passive tree (APXEOLOG)
+* Fix OAuth callback server failing on requests without code or error_description (filipecavalc)
+* Fix nil in Calcs load and Party import error messages (filipecavalc)
+* Fix incorrect number of augment sockets in certain cases (JoeMarsh)
+
+--- Other changes ---
+* [port] Add item type icons and (equipped) text to items tab (vaisest)
+* Add Claude Code settings and a glossary for coding agents (filipecavalc)
+* Release 0.27.0 (github-actions[bot])
+
 VERSION[0.27.0][2026/12/20]
 
 --- New to Path of Building ---
