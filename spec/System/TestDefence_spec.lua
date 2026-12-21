@@ -121,6 +121,30 @@ describe("TestDefence", function()
 		assert.are.equals(round(output.Str * 2.5), output.EnergyShield)
 		assert.are.equals(manaWithoutEldritchBattery, output.Mana)
 	end)
+	it("caps Sorcery Ward at its maximum of 5000", function()
+		build.spec:SelectClass(build.spec.tree.classNameMap.Mercenary)
+		for ascendClassId, ascendClass in pairs(build.spec.curClass.classes) do
+			if ascendClass.name == "Witchhunter" then
+				build.spec:SelectAscendClass(ascendClassId)
+			end
+		end
+		-- Obsessive Rituals: Grants Skill: Sorcery Ward
+		local node = build.spec.nodes[38601]
+		node.alloc = true
+		build.spec.allocNodes[node.id] = node
+		build.configTab.input.customMods = "+10000 to Armour"
+		build.configTab:BuildModList()
+		runCallback("OnFrame")
+
+		local output = build.calcsTab.mainOutput
+		assert.are.equals(math.ceil((output.Armour + output.Evasion) * 0.3), output.sharedElementalAegis)
+
+		build.configTab.input.customMods = "+40000 to Armour\n+40000 to Evasion Rating"
+		build.configTab:BuildModList()
+		runCallback("OnFrame")
+
+		assert.are.equals(5000, build.calcsTab.mainOutput.sharedElementalAegis)
+	end)
 	it("applies energy shield modifiers to runic ward when redirected", function()
 		build.configTab.input.customMods = [[
 			+100 to maximum Runic Ward
