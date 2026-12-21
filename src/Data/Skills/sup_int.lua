@@ -2164,7 +2164,7 @@ skills["SupportControlledDestructionPlayer"] = {
 			statDescriptionScope = "gem_stat_descriptions",
 			statMap = {
 				["support_controlled_destruction_spell_damage_+%_final"] = {
-					mod("Damage", "MORE", nil, ModFlag.Hit),
+					mod("Damage", "MORE", nil, bit.bor(ModFlag.Spell, ModFlag.Hit)),
 				},
 			},
 			baseFlags = {
