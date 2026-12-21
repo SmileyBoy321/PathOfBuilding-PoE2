@@ -581,6 +581,18 @@ statMap = {
 #mods
 #skillEnd
 
+#skill MeleeAtAnimationSpeedComboTEMP2
+#set MeleeAtAnimationSpeedComboTEMP
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTPlagueBringerDash Dash
+#set DTTPlagueBringerDash
+#flags auto
+#mods
+#skillEnd
+
 #skill MeleeAtAnimationSpeedFire Basic Attack (Fire)
 #set MeleeAtAnimationSpeedFire
 #flags auto
