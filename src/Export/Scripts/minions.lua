@@ -315,7 +315,12 @@ directiveTable.emit = function(state, args, out)
 	end
 	out:write('\tbaseMovementSpeed = ', monsterVariety.MovementSpeed, ',\n')
 	if monsterVariety.ExperienceMultiplier then
-		out:write('\tspectreReservation = ', math.floor(((monsterVariety.ExperienceMultiplier/100) ^ 0.75) * 50), ',\n')
+		-- 1.0.0: "The Spirit required to summon spectres has been reduced by up to 35% for monsters with lower life and damage,
+		-- scaling to no change for monsters with very high life and damage." Monsters at 100% experience or less get the full 35%,
+		-- shrinking evenly to none at 180%; matches the in-game costs (e.g. Vaal Guard grenadier 50 -> 32, Eternal Guard 55 -> 39).
+		local experience = monsterVariety.ExperienceMultiplier / 100
+		local spiritReduction = math.max(math.min(0.35 * (1.8 - experience) / 0.8, 0.35), 0)
+		out:write('\tspectreReservation = ', math.floor((experience ^ 0.75) * 50 * (1 - spiritReduction)), ',\n')
 		out:write('\tcompanionReservation = ', (math.floor(math.sqrt(monsterVariety.ExperienceMultiplier / 100) * 100) / 100 * 30), ',\n')
 	end
 	if monsterVariety.MonsterCategory then
