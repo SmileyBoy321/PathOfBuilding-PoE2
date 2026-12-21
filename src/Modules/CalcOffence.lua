@@ -1615,6 +1615,13 @@ function calcs.offence(env, actor, activeSkill)
 			local projMore = skillModList:More(skillCfg, "ProjectileCount")
 			output.ProjectileCount = projBase * projMore
 		end
+		-- Grenades fired together explode separately, so several can hit the same enemy. Grenades fired in sequence are Barrage repeats.
+		if activeSkill.skillTypes[SkillType.Grenade] and not skillModList:Flag(nil, "SequentialProjectiles") then
+			local grenadesHitting = m_min(skillModList:Sum("BASE", skillCfg, "GrenadesHittingTarget"), output.ProjectileCount)
+			if grenadesHitting > 1 then
+				skillModList:NewMod("DPS", "MORE", (grenadesHitting - 1) * 100, "Grenades hitting each enemy")
+			end
+		end
 		if skillModList:Flag(skillCfg, "AdditionalProjectilesAddBouncesInstead") then
 			local projBase = skillModList:Sum("BASE", skillCfg, "ProjectileCount") + 2 * skillModList:Sum("BASE", skillCfg, "TwoAdditionalProjectilesChance") / 100 + skillModList:Sum("BASE", skillCfg, "SurpassingProjectileChance") / 100 + skillModList:Sum("BASE", skillCfg, "BounceCount") - 1
 			local projMore = skillModList:More(skillCfg, "ProjectileCount")

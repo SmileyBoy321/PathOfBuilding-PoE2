@@ -1052,6 +1052,32 @@ describe("TestSkills", function()
 		end
 	end)
 
+	it("counts spectre grenades hitting the same enemy up to the number fired", function()
+		local function grenadeDpsMultiplier(supports, hitting)
+			newBuild()
+			build.skillsTab:PasteSocketGroup("Spectre: Vaal Guard 20/0  1" .. supports)
+			local gem = build.skillsTab.socketGroupList[1].gemList[1]
+			local minionId = "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving"
+			table.insert(build.spectreList, minionId)
+			gem.skillMinion = minionId
+			gem.skillMinionCalcs = minionId
+			gem.skillMinionSkill = 2
+			gem.skillMinionSkillCalcs = 2
+			build.configTab.input.raiseSpectreGrenadesHitting = hitting
+			build.configTab:BuildModList()
+			build.buildFlag = true
+			runCallback("OnFrame")
+
+			assert.are.equals("MMSVaalGuardGrenade", build.calcsTab.mainEnv.minion.mainSkill.activeEffect.grantedEffect.id)
+			return build.calcsTab.mainOutput.Minion.DpsMultiplier
+		end
+
+		assert.are.equals(1, grenadeDpsMultiplier("", 3))
+		assert.are.equals(1, grenadeDpsMultiplier("\nMultishot II 1/0  1", 1))
+		assert.are.equals(2, grenadeDpsMultiplier("\nMultishot II 1/0  1", 2))
+		assert.are.equals(3, grenadeDpsMultiplier("\nMultishot II 1/0  1", 5))
+	end)
+
 	it("uses selected companion names in skill displays", function()
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Abomination 20/0  1")
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Moray 20/0  1")
