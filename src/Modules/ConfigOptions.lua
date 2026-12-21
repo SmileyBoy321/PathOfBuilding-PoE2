@@ -479,6 +479,9 @@ local configSettings = {
 	{ var = "raiseSpectreEnableCurses", type = "check", defaultState = true, label = "Enable curses:", ifSkillFlag = "spectre", includeTransfigured = true, tooltip = "Enable any curse skills that your spectres have.", apply = function(val, modList, enemyModList)
 		modList:NewMod("SkillData", "LIST", { key = "enable", value = true }, "Config", { type = "SkillType", skillType = SkillType.AppliesCurse }, { type = "SkillName", skillName = "Spectre", partialMatch = true, summonSkill = true })
 	end },
+	{ var = "raiseSpectreGrenadesHitting", type = "count", label = "# of Grenades hitting each enemy:", ifSkillFlag = "spectre", includeTransfigured = true, tooltip = "For Spectre Grenade skills that fire several Grenades at once, such as with Multishot.\nEach Grenade explodes in its own area, so several can hit the same enemy.\nDefault is 1; limited by the number of Grenades fired.", apply = function(val, modList, enemyModList)
+		modList:NewMod("MinionModifier", "LIST", { mod = modLib.createMod("GrenadesHittingTarget", "BASE", val, "Config") }, "Config")
+	end },
 	{ var = "conditionSummonedSpectreInPast8Sec", type = "check", label = "Summoned Spectre in past 8 Seconds?", ifCond = "SummonedSpectreInPast8Sec", ifSkillFlag = "spectre", includeTransfigured = true, apply = function(val, modList, enemyModList)
 		modList:NewMod("Condition:SummonedSpectreInPast8Sec", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
 	end },
