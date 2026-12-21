@@ -32,6 +32,24 @@ describe("TestAilments", function()
 		assert.are.equals(4, build.calcsTab.mainOutput.IgniteMagnitudeEffect)
 	end)
 
+	it("applies Herald of Blood's increased Magnitude of Bleeding", function()
+		build.itemsTab:CreateDisplayItemFromRaw([[
+			Rarity: Normal
+			Shortsword
+		]])
+		build.itemsTab:AddDisplayItem()
+		build.skillsTab:PasteSocketGroup("Default Attack 1/0  1")
+		build.skillsTab:PasteSocketGroup("Herald of Blood 20/0  1")
+		build.mainSocketGroup = 1
+		build.configTab.input.customMods = "+1000 to Spirit\n100% chance to inflict Bleeding on Hit"
+		build.configTab:BuildModList()
+		runCallback("OnFrame")
+
+		local magnitude = data.skills.HeraldOfBloodPlayer.statSets[1].levels[20][1]
+		assert.True(magnitude > 0)
+		assert.are.near(1 + magnitude / 100, build.calcsTab.mainOutput.BleedMagnitudeEffect, 0.0001)
+	end)
+
 	it("does not double count chaos damage taken for chaos poison", function()
 		build.skillsTab:PasteSocketGroup("skillId:WeaponGrantedChaosboltPlayer Chaos Bolt 1/0  1\nPoison I 1/0  1\n")
 		runCallback("OnFrame")
