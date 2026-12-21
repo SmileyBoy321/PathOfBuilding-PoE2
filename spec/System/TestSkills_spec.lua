@@ -2739,6 +2739,16 @@ describe("TestSkills", function()
 			assert.are.equals(missingFire + 4, build.calcsTab.mainOutput.MissingFireResist)
 			assert.are.equals(missingCold + 4, build.calcsTab.mainOutput.MissingColdResist)
 		end)
+
+		it("adds aura skill magnitudes and banner aura magnitudes together", function()
+			build.skillsTab:PasteSocketGroup("Dread Banner 20/0  1")
+			build.configTab.input.customMods = "Aura Skills have 50% increased Magnitudes\nBanner Skills have 50% increased Aura Magnitudes"
+			setBannerPlanted(true)
+			local playerDB = build.calcsTab.mainEnv.player.modDB
+			-- 60% more Ailment Threshold with 100% increased magnitude, not 50% increased twice
+			assert.are.equals(120, sumFromSkill(playerDB, "MORE", nil, "AilmentThreshold", "DreadBannerPlayer"))
+			assert.are.equals(2, build.calcsTab.mainOutput.AuraEffectMod)
+		end)
 	end)
 
 	describe("Combo stacking", function()
