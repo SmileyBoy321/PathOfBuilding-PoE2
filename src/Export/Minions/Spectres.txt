@@ -1929,5 +1929,138 @@ return function(mod, flag)
 
 #spectre Metadata/Monsters/MudBurrower/DevourerDuo/DevourerBossDuoHeadMinion
 #emit
+-- Ladder-confirmed spectres (poe.ninja players use them, 2026-12-21); were in SpectreList "not yet imported"
+#spectre Metadata/Monsters/MarakethWarriors/MarakethWarriorBow_
+#emit
+
+#spectre Metadata/Monsters/GimpDogman/GimpDogman
+#emit
+
+#spectre Metadata/Monsters/MamaMonster/MamaBaby
+#emit
+
+#spectre Metadata/Monsters/CountesDreamScriptureAngel/CountessDreamAngel
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenGodsSplit
+#emit
+
+#spectre Metadata/Monsters/Dominatrix/Dominatrix
+#emit
+
+#spectre Metadata/Monsters/GladiatorsUndead/GladiatorUndead01/GladiatorHorn__
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExecratus/ExecratusExecutioner
+#emit
+
+#spectre Metadata/Monsters/ChimeraCreature/ChimeraCreature
+#emit
+
+#spectre Metadata/Monsters/CactusMonster/CactusMonster
+#emit
+
+#spectre Metadata/Monsters/Doryani/Colossus/ColossusDoryanisDream
+#emit
+
+#spectre Metadata/Monsters/Doryani/SocketedHead/SocketedHeadDoryanisDream_
+#emit
+
+#spectre Metadata/Monsters/CorruptedNeedleback/BeastNeedleback
+#emit
+
+#spectre Metadata/Monsters/LeagueHellscape/DemonFaction/BeastFlyingMageCreature
+#emit
+
+#spectre Metadata/Monsters/TheScientist4/Scientist4_
+#emit
+
+#spectre Metadata/Monsters/TheLieutenantMage/TheLieutenantMage_
+#emit
+
+#spectre Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonBoss_Beast
+#emit
+
+#spectre Metadata/Monsters/AsalaCentaur
+#emit
+
+#spectre Metadata/Monsters/SpectacularDemonBeast
+#emit
+
+#spectre Metadata/Monsters/CyclopsSpiderBoss/CyclopsSpiderBeast
+#emit
+
+#spectre Metadata/Monsters/Overmind/FleshOvermind
+#emit
+
+#spectre Metadata/Monsters/GorillaDemon/GorillaDemon
+#emit
+
+#spectre Metadata/Monsters/CountesHands/CountessHands1
+#emit
+
+#spectre Metadata/Monsters/SewersMonsterCockroach/SewerCockroach
+#emit
+
+#spectre Metadata/Monsters/CockroachMan/CockroachMan
+#emit
+
+#spectre Metadata/Monsters/TheScientist2/Scientist2_
+#emit
+
+#spectre Metadata/Monsters/TheLieutenantBrute/LieutenantBrute_
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderAssassin
+#emit
+
+#spectre Metadata/Monsters/GinsengBabies/GinsengBabySmall
+#emit
+
+#spectre Metadata/Monsters/JadeWomanCaster/JadeWomanHalberd
+#emit
+
+#spectre Metadata/Monsters/GladiatorPitbullRemake/GladiatorPitbull
+#emit
+
+#spectre Metadata/Monsters/VirginMother/VirginMother
+#emit
+
+#spectre Metadata/Monsters/MarakethWarriors/MarakethWarriorSquare_LandmarkAlly
+#emit
+
+#spectre Metadata/Monsters/MarakethWarriors/MarakethWarriorClaws_
+#emit
+
+#spectre Metadata/Monsters/Doryani/FloatingSeedpod/FloatingSeedpodDoryanisDream
+#emit
+
+#spectre Metadata/Monsters/TheScientists5/Scientist5_
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExecratus/ExecratusAlchemist
+#emit
+
+#spectre Metadata/Monsters/RamGiant/Oriath/OriathPirateBehemoth_
+#emit
+
+#spectre Metadata/Monsters/KaruiHookDancer
+#emit
+
+#spectre Metadata/Monsters/CarnivorousPlantEater/CarnivorousPlantEater_
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Spiders/TumourSpiderBeast
+#emit
+
+#spectre Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleBeast
+#emit
+
+#spectre Metadata/Monsters/AntCarrierMonster/attachments/AntRoach
+#emit
+
+#spectre Metadata/Monsters/CerberusCreature/CerberusCreature
+#emit
+
     return minions
 end

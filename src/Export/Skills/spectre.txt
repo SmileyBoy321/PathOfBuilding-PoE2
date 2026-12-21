@@ -4899,4 +4899,1000 @@ statMap = {
 #flags auto
 #mods
 #skillEnd
+
+#skill MPWMarakethWarriorAsalaBowBasicShot Maraketh Warrior Asala Bow Basic Shot
+#set MPWMarakethWarriorAsalaBowBasicShot
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWMarakethWarriorAsalaBowTornadoShot Maraketh Warrior Asala Bow Tornado Shot
+#set MPWMarakethWarriorAsalaBowTornadoShot
+#flags auto
+#mods
+#skillEnd
+
+#skill MarakethWarriorAsalaBowTornado Maraketh Warrior Asala Bow Tornado
+#set MarakethWarriorAsalaBowTornado
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMarakethWarriorAsalaBowTornadoShotImpact Maraketh Warrior Asala Bow Tornado Shot Impact
+#set GAMarakethWarriorAsalaBowTornadoShotImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill DATTGimpDogmanLeapSlam Gimp Dogman Leap Slam
+#set DATTGimpDogmanLeapSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GSMamaBabyExplode Mama Baby Explode
+#set GSMamaBabyExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GACountessDreamAngelSwordBlast Countess Dream Angel Sword Blast
+#set GACountessDreamAngelSwordBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GTCountessDreamAngelHolyBeams Countess Dream Angel Holy Beams
+#set GTCountessDreamAngelHolyBeams
+#flags auto
+#mods
+#skillEnd
+
+#skill GSCountessDreamAngelHolyBeamSmall Countess Dream Angel Holy Beam Small
+#set GSCountessDreamAngelHolyBeamSmall
+#flags auto
+#mods
+#skillEnd
+
+#skill EASFallenGodSplitLeft Fallen God Split Left
+#set EASFallenGodSplitLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill EASFallenGodSplitRight Fallen God Split Right
+#set EASFallenGodSplitRight
+#flags auto
+#mods
+#skillEnd
+
+#skill EGGladiatorFireBuffAllies Gladiator Fire Buff Allies
+#set EGGladiatorFireBuffAllies
+#flags auto
+#mods
+#skillEnd
+
+#skill GSGladiatorFireHorn Gladiator Fire Horn
+#set GSGladiatorFireHorn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASGladiatorHornBlow Gladiator Horn Blow
+#set EASGladiatorHornBlow
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASUndeadGladiatorFireHorn Basic Attack
+#set MAASUndeadGladiatorFireHorn
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTExecratusExecutionerDash Execratus Executioner Dash
+#set DTTExecratusExecutionerDash
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTExecratusExecutionerDash2 Execratus Executioner Dash 2
+#set DTTExecratusExecutionerDash2
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExecratusExecutionerDashSlam Execratus Executioner Dash Slam
+#set GAExecratusExecutionerDashSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill MASExecratusCleave Basic Attack
+#set MASExecratusCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSExecratusExecutionerHolyBlast Execratus Executioner Holy Blast
+#set MPSExecratusExecutionerHolyBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill ExecratusExecutionerMeleeCombo Basic Attack
+#set ExecratusExecutionerMeleeCombo
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP80
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP70
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP60
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP50
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP40
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTChimeraCreatureFlameLeap Chimera Creature Flame Leap
+#set DTTChimeraCreatureFlameLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSChimeraCreatureFlakCannon Chimera Creature Flak Cannon
+#set MPSChimeraCreatureFlakCannon
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureFlameLeapCone Chimera Creature Flame Leap Cone
+#set GSChimeraCreatureFlameLeapCone
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureFlakCannonExplosion Chimera Creature Flak Cannon Explosion
+#set GSChimeraCreatureFlakCannonExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GAChimeraDownwardFlamebreath Chimera Downward Flamebreath
+#set GAChimeraDownwardFlamebreath
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraDownwardFlamebreathNova Chimera Downward Flamebreath Nova
+#set GSChimeraDownwardFlamebreathNova
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureTailExplosion Chimera Creature Tail Explosion
+#set GSChimeraCreatureTailExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSChimeraCreatureTailExplosion Chimera Creature Tail Explosion
+#set MPSChimeraCreatureTailExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureTailExplosionImpact Chimera Creature Tail Explosion Impact
+#set GSChimeraCreatureTailExplosionImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureTailExplosionImpactTerrain Chimera Creature Tail Explosion Impact Terrain
+#set GSChimeraCreatureTailExplosionImpactTerrain
+#flags auto
+#mods
+#skillEnd
+
+#skill TriggerIgniteOilGroundChimeraCreature Trigger Ignite Oil Ground Chimera Creature
+#set TriggerIgniteOilGroundChimeraCreature
+#flags auto
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureGasExplode Chimera Creature Gas Explode
+#set GSChimeraCreatureGasExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GTCactusMonsterProjFront Cactus Monster Proj Front
+#set MPWCactusSpikeShots
+#flags auto
+#mods
+#skillEnd
+
+#skill GTCactusMonsterProjLeft Cactus Monster Proj Left
+#set MPWCactusSpikeShots
+#flags auto
+#mods
+#skillEnd
+
+#skill GTCactusMonsterProjRight Cactus Monster Proj Right
+#set MPWCactusSpikeShots
+#flags auto
+#mods
+#skillEnd
+
+#skill GPACactusSpikeShots Cactus Spike Shots
+#set GPACactusSpikeShots
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWCactusSpikeShots Cactus Spike Shots
+#set MPWCactusSpikeShots
+#flags auto
+#mods
+#skillEnd
+
+#skill GADoryaniColossus Doryani Colossus
+#set GADoryaniColossus
+#flags auto
+#mods
+#skillEnd
+
+#skill GTDoryaniColossusEyeBeams Doryani Colossus Eye Beams
+#set GTDoryaniColossusEyeBeams
+#flags auto
+#mods
+#skillEnd
+
+#skill GSSocketedHeadDoryaniScreech Socketed Head Doryani Screech
+#set GSSocketedHeadDoryaniScreech
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSSocketedHeadDoryaniBouncingLightning Socketed Head Doryani Bouncing Lightning
+#set MMSSocketedHeadDoryaniBouncingLightning
+#flags auto
+#mods
+#skillEnd
+
+#skill SGLSocketedHeadDoryaniLaser Socketed Head Doryani Laser
+#set SGLSocketedHeadDoryaniLaser
+#flags auto
+#mods
+#skillEnd
+
+#skill MPANeedlebackBeastNova Needleback Beast Nova
+#set MPANeedlebackBeastNova
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBeastFlyingMageCreatureBasicProjectile Beast Flying Mage Creature Basic Projectile
+#set MPSBeastFlyingMageCreatureBasicProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBeastFlyingMageUpheaval Beast Flying Mage Upheaval
+#set GSBeastFlyingMageUpheaval
+#flags auto
+#mods
+#skillEnd
+
+#skill EASFlyingMageCreatureBeam Flying Mage Creature Beam
+#set EASFlyingMageCreatureBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill GSFlyingMageCreatureBeam Flying Mage Creature Beam
+#set GSFlyingMageCreatureBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill GTFlyingMageCreatureUpheaval Flying Mage Creature Upheaval
+#set GTFlyingMageCreatureUpheaval
+#flags auto
+#mods
+#skillEnd
+
+#skill GTFlyingMageCreatureUpheavalReverse Flying Mage Creature Upheaval Reverse
+#set GTFlyingMageCreatureUpheaval
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWScientist4IceShot Scientist 4 Ice Shot
+#set MPWScientist4IceShot
+#flags auto
+#mods
+#skillEnd
+
+#skill SSMScientist4IceWall Scientist 4 Ice Wall
+#set SSMScientist4IceWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GTScientist4IceWall Scientist 4 Ice Wall
+#set GTScientist4IceWall
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWScientist4Snipe Scientist 4 Snipe
+#set MPWScientist4Snipe
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSScientist4IceWall Scientist 4 Ice Wall
+#set EDSScientist4IceWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScientist4IceWallShatter Scientist 4 Ice Wall Shatter
+#set GAScientist4IceWallShatter
+#flags auto
+#mods
+#skillEnd
+
+#skill EGScientist4WallExplode Scientist 4 Wall Explode
+#set EGScientist4WallExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GTScientist4IceWallLinear Scientist 4 Ice Wall Linear
+#set GTScientist4IceWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScientist4IceShotShards Scientist 4 Ice Shot Shards
+#set GAScientist4IceShotShards
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScientist4IceShotShardsWall Scientist 4 Ice Shot Shards Wall
+#set GAScientist4IceShotShardsWall
+#flags auto
+#mods
+#skillEnd
+
+#skill EASVoidMageArmageddonBrand Void Mage Armageddon Brand
+#set EASVoidMageArmageddonBrand
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVoidMageArmageddonBrandTrigger Void Mage Armageddon Brand Trigger
+#set GSVoidMageArmageddonBrandTrigger
+#flags auto
+#mods
+#skillEnd
+
+#skill VoidMageElementalWeakness Elemental Weakness
+#set VoidMageElementalWeakness
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVoidMageLightningSlam Void Mage Lightning Slam
+#set GSVoidMageLightningSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVoidMageFrostbolt Void Mage Frostbolt
+#set MPSVoidMageFrostbolt
+#flags auto
+#mods
+#skillEnd
+
+#skill VoidMageSoulRend Void Mage Soul Rend
+#set VoidMageSoulRend
+#flags auto
+#mods
+#skillEnd
+
+#skill GTLieutenantMageFireStorm Lieutenant Mage Fire Storm
+#set GTLieutenantMageFireStorm
+#flags auto
+#mods
+#skillEnd
+
+#skill GSLieutenantMageFireStorm Lieutenant Mage Fire Storm
+#set GSLieutenantMageFireStorm
+#flags auto
+#mods
+#skillEnd
+
+#skill GAHellscapeDemonBeastMelee Hellscape Demon Beast Melee
+#set GAHellscapeDemonBeastMelee
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBeastHellscapeDemonBossSpray Beast Hellscape Demon Boss Spray
+#set MPSBeastHellscapeDemonBossSpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAHellscapeDemonBeastFissureSlam Hellscape Demon Beast Fissure Slam
+#set EAAHellscapeDemonBeastFissureSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAHellscapeDemonBeastFissureSlam Hellscape Demon Beast Fissure Slam
+#set GAHellscapeDemonBeastFissureSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAHellscapeDemonBeastFissureDamage Hellscape Demon Beast Fissure Damage
+#set GAHellscapeDemonBeastFissureDamage
+#flags auto
+#mods
+#skillEnd
+
+#skill GAAsalaCentaurLacerate Asala Centaur Lacerate
+#set GAAsalaCentaurLacerate
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASSpectacularDemonBeastSweepSlam Basic Attack
+#set MAASSpectacularDemonBeastSweepSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GASpectacularDemonBeastSlam Spectacular Demon Beast Slam
+#set GASpectacularDemonBeastSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill EASSpectacularDemonBeastEyeBlast Spectacular Demon Beast Eye Blast
+#set EASSpectacularDemonBeastEyeBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSSpectacularDemonBeastEyeBlastAoE Spectacular Demon Beast Eye Blast Ao E
+#set GSSpectacularDemonBeastEyeBlastAoE
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTCyclopsSpiderBeast Dash
+#set DTTCyclopsSpiderBeast
+#flags auto
+#mods
+#skillEnd
+
+#skill GACyclopsSpiderBeastLeap Cyclops Spider Beast Leap
+#set GACyclopsSpiderBeastLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill GACyclopsSpiderBeastSlam Cyclops Spider Beast Slam
+#set GACyclopsSpiderBeastSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GACyclopsSpiderBeastUpheaval Cyclops Spider Beast Upheaval
+#set GACyclopsSpiderBeastUpheaval
+#flags auto
+#mods
+#skillEnd
+
+#skill EAACyclopsSpiderBeastUpheaval Cyclops Spider Beast Upheaval
+#set EAACyclopsSpiderBeastUpheaval
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFleshOvermindMeleeImpact Flesh Overmind Melee Impact
+#set GAFleshOvermindMeleeImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill TBFleshOvermindEyeBlast Flesh Overmind Eye Blast
+#set TBFleshOvermindEyeBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSFleshOvermindEyeBlastExplosion Flesh Overmind Eye Blast Explosion
+#set GSFleshOvermindEyeBlastExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill EASFleshOvermindEyeBlast Flesh Overmind Eye Blast
+#set EASFleshOvermindEyeBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSFleshOvermindEyeBlastBeamDamage Flesh Overmind Eye Blast Beam Damage
+#set GSFleshOvermindEyeBlastBeamDamage
+#flags auto
+#mods
+#skillEnd
+
+#skill MDFleshOvermindChargeBeam Flesh Overmind Charge Beam
+#set MDFleshOvermindChargeBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill GSFleshOvermindChargeBeamImpact Flesh Overmind Charge Beam Impact
+#set GSFleshOvermindChargeBeamImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGorillaDemonSunder Gorilla Demon Sunder
+#set GAGorillaDemonSunder
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGorillaDemonLeapImpact Gorilla Demon Leap Impact
+#set GAGorillaDemonLeapImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTGorillaDemonLeapSlam Gorilla Demon Leap Slam
+#set DTTGorillaDemonLeapSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill EASGorillaDemonBuff Gorilla Demon Buff
+#set EASGorillaDemonBuff
+#flags auto
+#mods
+#skillEnd
+
+#skill GACountessHands1SpearSlam Countess Hands 1 Spear Slam
+#set GACountessHands1SpearSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill WalkEmergeSewerCockroach Walk Emerge Sewer Cockroach
+#set WalkEmergeSewerCockroach
+#flags auto
+#mods
+#skillEnd
+
+#skill TCCockroachManCharge Table Charge
+#set TCCockroachManCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill GSCockroachManBugRelease Cockroach Man Bug Release
+#set GSCockroachManBugRelease
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanCleave Basic Attack
+#set GAGemlingSwordsmanCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanPuncture Gemling Swordsman Puncture
+#set GAGemlingSwordsmanPuncture
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanSwordSlash Gemling Swordsman Sword Slash
+#set GAGemlingSwordsmanSwordSlash
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanCleave2 Gemling Swordsman Cleave 2
+#set GAGemlingSwordsmanCleave2
+#flags auto
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushMain Lieutenant Brute Shield Crush Main
+#set LieutenantBruteShieldCrushMain
+#flags auto
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushSecondaryLeft Lieutenant Brute Shield Crush Secondary Left
+#set LieutenantBruteShieldCrushSecondary
+#flags auto
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushSecondaryRight Lieutenant Brute Shield Crush Secondary Right
+#set LieutenantBruteShieldCrushSecondary
+#flags auto
+#mods
+#skillEnd
+
+#skill TCLieutenantBruteCharge Table Charge
+#set TCLieutenantBruteCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill GTLieutenantBruteChargeSlam Lieutenant Brute Charge Slam
+#set GT_Generic
+#flags auto
+#mods
+#skillEnd
+
+#skill GALieutenantBruteSunder Lieutenant Brute Sunder
+#set GALieutenantBruteSunder
+#flags auto
+#mods
+#skillEnd
+
+#skill GALieutenantBruteShieldCrushLong Lieutenant Brute Shield Crush Long
+#set GALieutenantBruteShieldCrushLong
+#flags auto
+#mods
+#skillEnd
+
+#skill EASLieutenantBruteShieldCrushMain Lieutenant Brute Shield Crush Main
+#set EASLieutenantBruteShieldCrushMain
+#flags auto
+#mods
+#skillEnd
+
+#skill TwilightDodgeLeft Twilight Dodge Left
+#set TwilightDodgeLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill TwilightDodgeRight Twilight Dodge Right
+#set TwilightDodgeRight
+#flags auto
+#mods
+#skillEnd
+
+#skill TwilightDodgeBack Twilight Dodge Back
+#set TwilightDodgeBack
+#flags auto
+#mods
+#skillEnd
+
+#skill TwilightTeleport Basic Attack
+#set TwilightTeleport
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWTwilightShurikenSpin Twilight Shuriken Spin
+#set MPWTwilightShurikenSpin
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWTwilightShurikenStraight Twilight Shuriken Straight
+#set MPWTwilightShurikenStraight
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightAssassinReave Twilight Assassin Reave
+#set GATwilightAssassinReave
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightAssassinTeleport Twilight Assassin Teleport
+#set GATwilightAssassinTeleport
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightOrderAssassinCloneDamage Twilight Order Assassin Clone Damage
+#set GATwilightOrderAssassinCloneDamage
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightOrderAssassinCloneAttack Twilight Order Assassin Clone Attack
+#set GATwilightOrderAssassinCloneAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill WalkEmergeGinseng Walk Emerge Ginseng
+#set WalkEmergeGinseng
+#flags auto
+#mods
+#skillEnd
+
+#skill GAJadeWomanHalberdStab Jade Woman Halberd Stab
+#set GAJadeWomanHalberdStab
+#flags auto
+#mods
+#skillEnd
+
+#skill GAJadeWomanFlipSlam Jade Woman Flip Slam
+#set GAJadeWomanFlipSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill TCGladiatorPitbull Table Charge
+#set TCGladiatorPitbull
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGladiatorPitbullComboSlam Gladiator Pitbull Combo Slam
+#set GAGladiatorPitbullComboSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GladiatorPitbullHeadbutt Basic Attack
+#set GladiatorPitbullHeadbutt
+#flags auto
+#mods
+#skillEnd
+
+#skill GladiatorPitbullComboAttack Basic Attack
+#set GladiatorPitbullComboAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill EASGladiatorPitbullSandToss Gladiator Pitbull Sand Toss
+#set EASGladiatorPitbullSandToss
+#flags auto
+#mods
+#skillEnd
+
+#skill EGGladiatorPitbullSandToss Gladiator Pitbull Sand Toss
+#set EGGladiatorPitbullSandToss
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGladiatorPitbullLungeSlam Gladiator Pitbull Lunge Slam
+#set GAGladiatorPitbullLungeSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGladiatorPitbullSandToss Gladiator Pitbull Sand Toss
+#set GAGladiatorPitbullSandToss
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPitbullDashDamage Pitbull Dash Damage
+#set GAPitbullDashDamage
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVirginMotherBasicProjectile Virgin Mother Basic Projectile
+#set MPSVirginMotherBasicProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVirginMotherGlassGroundExplode Virgin Mother Glass Ground Explode
+#set GSVirginMotherGlassGroundExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill VirginMotherTeleport Basic Attack
+#set VirginMotherTeleport
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWMarakethWarriorBowAttack Maraketh Warrior Bow Attack
+#set MPWMarakethWarriorBowAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSSeedpodProjectile Seedpod Projectile
+#set GPSSeedpodProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSSeedpodDoryaniLightningBeam Seedpod Doryani Lightning Beam
+#set MPSSeedpodDoryaniLightningBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill EASSeedpodDoryaniBuff Seedpod Doryani Buff
+#set EASSeedpodDoryaniBuff
+#flags auto
+#mods
+#skillEnd
+
+#skill TBSeedpodDoryaniBuffBeam Seedpod Doryani Buff Beam
+#set TBSeedpodDoryaniBuffBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill GSScientist5ShieldBurst Scientist 5 Shield Burst
+#set GSScientist5ShieldBurst
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScientist5SwordBurst Scientist 5 Sword Burst
+#set GAScientist5SwordBurst
+#flags auto
+#mods
+#skillEnd
+
+#skill EASScientist5ShieldBuff Scientist 5 Shield Buff
+#set EAS_EAA_Generic
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSExecratusAlchemistFlask1 Execratus Alchemist Flask 1
+#set MPSExecratusAlchemistFlask1
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSExecratusAlchemistFlask2 Execratus Alchemist Flask 2
+#set MPSExecratusAlchemistFlask2
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEExecratusAlchemistGround1 Execratus Alchemist Ground 1
+#set CGEExecratusAlchemistGround1
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEExecratusAlchemistGround2 Execratus Alchemist Ground 2
+#set CGEExecratusAlchemistGround2
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPirateBehemothSlam Pirate Behemoth Slam
+#set GAPirateBehemothSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASHookDancerCombo Basic Attack
+#set MAASHookDancerCombo
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP80
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP70
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP60
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP50
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP40
+#flags auto
+#mods
+#skillEnd
+
+#skill EASCarnivorousPlantPath Carnivorous Plant Path
+#set EASCarnivorousPlantPath
+#flags auto
+#mods
+#skillEnd
+
+#skill EASCarnivorousPlantSummonVines Carnivorous Plant Summon Vines
+#set EASCarnivorousPlantSummonVines
+#flags auto
+#mods
+#skillEnd
+
+#skill CarnivorousPlantOrbProjectileFire Carnivorous Plant Orb Projectile Fire
+#set CarnivorousPlantOrbProjectileFire
+#flags auto
+#mods
+#set CarnivorousPlantOrbProjectileSecondaryFire
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTTumourSpiderLeap Dash
+#set DTTTumourSpiderLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill GABeastTumourSpiderLeap Beast Tumour Spider Leap
+#set GABeastTumourSpiderLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill EASCerberusDash Dash
+#set EASCerberusDash
+#flags auto
+#mods
+#skillEnd
+
+#skill CerberusCreatureMeleeCombo Basic Attack
+#set CerberusCreatureMeleeCombo
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP80
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP70
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP60
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP50
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP40
+#flags auto
+#mods
+#skillEnd
+
+#skill GACerberusDoubleHowl Cerberus Double Howl
+#set GACerberusDoubleHowl
+#flags auto
+#mods
+#skillEnd
+
+#skill GACerberusCreatureLeapDamage Cerberus Creature Leap Damage
+#set GACerberusCreatureLeapDamage
+#flags auto
+#mods
+#skillEnd
 end
