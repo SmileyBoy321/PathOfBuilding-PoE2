@@ -15,6 +15,23 @@ describe("TestAilments", function()
 	--it("bleed is buffed by bleed chance", function()
 	--end)
 
+	it("applies ailment magnitude mods inflicted with this weapon", function()
+		build.itemsTab:CreateDisplayItemFromRaw([[
+			Rarity: Rare
+			Test Edge
+			Shortsword
+			Adds 10 to 20 Fire Damage
+			300% increased Magnitude of Ignite inflicted with this weapon
+		]])
+		build.itemsTab:AddDisplayItem()
+		build.skillsTab:PasteSocketGroup("Default Attack 1/0  1")
+		build.configTab.input.customMods = "100% chance to Ignite"
+		build.configTab:BuildModList()
+		runCallback("OnFrame")
+
+		assert.are.equals(4, build.calcsTab.mainOutput.IgniteMagnitudeEffect)
+	end)
+
 	it("does not double count chaos damage taken for chaos poison", function()
 		build.skillsTab:PasteSocketGroup("skillId:WeaponGrantedChaosboltPlayer Chaos Bolt 1/0  1\nPoison I 1/0  1\n")
 		runCallback("OnFrame")

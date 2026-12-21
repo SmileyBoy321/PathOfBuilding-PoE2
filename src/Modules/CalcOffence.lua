@@ -5693,7 +5693,7 @@ function calcs.offence(env, actor, activeSkill)
 				skillTypes = skillCfg.skillTypes,
 				summonSkillName = skillCfg.summonSkillName,
 				slotName = skillCfg.slotName,
-				flags = bor(ModFlag.Dot, ModFlag.Ailment, band(cfg.flags, ModFlag.WeaponMask), band(cfg.flags, ModFlag.Melee) ~= 0 and ModFlag.MeleeHit or 0),
+				flags = bor(ModFlag.Dot, ModFlag.Ailment, band(cfg.flags, bor(ModFlag.WeaponMask, ModFlag.Weapon)), band(cfg.flags, ModFlag.Melee) ~= 0 and ModFlag.MeleeHit or 0),
 				keywordFlags = bor(band(cfg.keywordFlags, bnot(KeywordFlag.Hit)), KeywordFlag[ailment], KeywordFlag.Ailment, KeywordFlag[ailmentDamageType .. "Dot"]),
 				skillCond = setmetatable({ ["CriticalStrike"] = true },critMetatable ),
 				skillDist = skillCfg.skillDist,
