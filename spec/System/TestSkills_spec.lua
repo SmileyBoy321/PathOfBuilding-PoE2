@@ -82,6 +82,22 @@ describe("TestSkills", function()
 		assert.is_true(output.ReloadTime > 0)
 	end)
 
+	it("keeps the firing skill's mana cost when the crossbow ammunition skill has none", function()
+		build.itemsTab:CreateDisplayItemFromRaw([[
+			Rarity: Normal
+			Gemini Crossbow
+		]])
+		build.itemsTab:AddDisplayItem()
+		build.skillsTab:PasteSocketGroup("Permafrost Bolts 10/0  1")
+		recalculate()
+
+		local group = build.skillsTab.socketGroupList[1]
+		assert.is_truthy(selectActiveSkillById(group, "PermafrostBoltsPlayer"))
+		local cost = data.skills.PermafrostBoltsPlayer.levels[10].cost.Mana
+		assert.is_true(cost > 0)
+		assert.are.equal(cost, build.calcsTab.mainOutput.ManaCost)
+	end)
+
 	it("parses Trarthan Ingenuity as a keystone", function()
 		local mods, extra = modLib.parseMod("Trarthan Ingenuity")
 		assert.is_nil(extra)
