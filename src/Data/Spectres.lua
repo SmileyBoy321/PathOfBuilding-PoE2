@@ -77,7 +77,7 @@ minions["Metadata/Monsters/LeagueAbyss/Lightless/MorayClanCasterSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -120,7 +120,7 @@ minions["Metadata/Monsters/LeagueAbyss/Lightless/CarrionWingAbyssSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 39,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -161,7 +161,7 @@ minions["Metadata/Monsters/LeagueAbyss/Lightless/SerpentClanCasterAbyssSpectre"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -202,7 +202,7 @@ minions["Metadata/Monsters/LeagueAbyss/Pit/PrimordialMonster2Spectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 34,
+	spectreReservation = 22,
 	companionReservation = 23.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -238,7 +238,7 @@ minions["Metadata/Monsters/LeagueAbyss/Pit/PrimordialMonster2LargeSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 53,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -274,7 +274,7 @@ minions["Metadata/Monsters/LeagueAbyss/Pit/PrimordialMonster3AbyssSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -355,7 +355,7 @@ minions["Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker2/KulemaksGraspSpectre"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -393,7 +393,7 @@ minions["Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker1/KulemaksGripSpectre"] 
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -434,7 +434,7 @@ minions["Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker3/KulemaksClutchSpectre"
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -475,7 +475,7 @@ minions["Metadata/Monsters/LeagueAbyss/Fodder/HuhuGrubLarvaeLargeAbyssSpectre"] 
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -514,7 +514,7 @@ minions["Metadata/Monsters/LeagueAbyss/Pit/FungalArtillery/FungalArtilleryAbyssS
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 6,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -551,7 +551,7 @@ minions["Metadata/Monsters/LeagueAbyss/Blackblood/CollectorSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -592,7 +592,7 @@ minions["Metadata/Monsters/LeagueAbyss/Blackblood/CretinSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -631,7 +631,7 @@ minions["Metadata/Monsters/LeagueAbyss/Blackblood/PaleEliteSpectre_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -673,7 +673,7 @@ minions["Metadata/Monsters/LeagueAbyss/Blackblood/RumCarrierSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -753,7 +753,7 @@ minions["Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleArmoured"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 31,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -793,7 +793,7 @@ minions["Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleArmouredDull"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 31,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -833,7 +833,7 @@ minions["Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleArmouredDull"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 47,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -872,7 +872,7 @@ minions["Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleArmouredTuskWide"] = 
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 47,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -916,7 +916,7 @@ minions["Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonFodder1_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 37,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -951,7 +951,7 @@ minions["Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonFodder2_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 54,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -985,7 +985,7 @@ minions["Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonFodder3_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 51,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1098,7 +1098,7 @@ minions["Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder1_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 43,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1138,7 +1138,7 @@ minions["Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder2_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 46,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1175,7 +1175,7 @@ minions["Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder3_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 41,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1215,7 +1215,7 @@ minions["Metadata/Monsters/LeagueHellscape/FleshFaction/HellscapeFleshFodder4_"]
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 32,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1334,7 +1334,7 @@ minions["Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder1_"] =
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 23,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1369,7 +1369,7 @@ minions["Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder2_"] =
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 56,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1408,7 +1408,7 @@ minions["Metadata/Monsters/LeagueHellscape/PaleFaction/HellscapePaleFodder3_"] =
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 41,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -1529,7 +1529,7 @@ minions["Metadata/Monsters/GoreCharger/GoreCharger"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 36,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1647,7 +1647,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrab"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 23,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1690,7 +1690,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabTropical"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 23,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1737,7 +1737,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabBigTropical"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1779,7 +1779,7 @@ minions["Metadata/Monsters/CrabMonsters/CrabCoconut"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 29,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1815,7 +1815,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabBig"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1854,7 +1854,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabPoison"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 23,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1898,7 +1898,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabBigPoison_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1938,7 +1938,7 @@ minions["Metadata/Monsters/ShellMonster/ShellMonster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -1982,7 +1982,7 @@ minions["Metadata/Monsters/ShellMonster/ShellMonsterPoison_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -2030,7 +2030,7 @@ minions["Metadata/Monsters/CrazedCannibalPicts/PictFemaleBow"] = {
 	critChance = 6,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 46,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2076,7 +2076,7 @@ minions["Metadata/Monsters/CrazedCannibalPicts/PictFemaleDaggerDagger"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 46,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2159,7 +2159,7 @@ minions["Metadata/Monsters/Sanctified/Floppy/SanctifiedFloppy"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 15,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -2352,7 +2352,7 @@ minions["Metadata/Monsters/Sanctified/Tentacle/SanctifiedTentacle"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 66,
+	spectreReservation = 55,
 	companionReservation = 36,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -2389,7 +2389,7 @@ minions["Metadata/Monsters/Sanctified/Writhing/SanctifiedWrithing"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -2480,7 +2480,7 @@ minions["Metadata/Monsters/Mutewind/MutewindBoy"] = {
 	weaponType1 = "One Hand Sword",
 	weaponType2 = "One Hand Sword",
 	baseMovementSpeed = 41,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2530,7 +2530,7 @@ minions["Metadata/Monsters/Mutewind/MutewindGirl"] = {
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 42,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2582,7 +2582,7 @@ minions["Metadata/Monsters/Mutewind/MutewindMan2HSpear"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 41,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2634,7 +2634,7 @@ minions["Metadata/Monsters/Mutewind/MutewindManDualSword"] = {
 	weaponType1 = "One Hand Sword",
 	weaponType2 = "One Hand Sword",
 	baseMovementSpeed = 45,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2686,7 +2686,7 @@ minions["Metadata/Monsters/Mutewind/MutewindManSpearShield_"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 41,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2742,7 +2742,7 @@ minions["Metadata/Monsters/Mutewind/MutewindWomanDualDaggerCorroded__"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 41,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2790,7 +2790,7 @@ minions["Metadata/Monsters/Mutewind/MutewindWomanDualSword"] = {
 	weaponType1 = "One Hand Sword",
 	weaponType2 = "One Hand Sword",
 	baseMovementSpeed = 41,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2842,7 +2842,7 @@ minions["Metadata/Monsters/Mutewind/MutewindWomanJavelin"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 46,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2898,7 +2898,7 @@ minions["Metadata/Monsters/Mutewind/MutewindWomanSpearCorrodedEliteSpectre_"] = 
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 54,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -2951,7 +2951,7 @@ minions["Metadata/Monsters/Mutewind/MutewindWomanSpearCorroded__"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 41,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3006,7 +3006,7 @@ minions["Metadata/Monsters/Mutewind/MutewindWomanSpearShield"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 37,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3139,7 +3139,7 @@ minions["Metadata/Monsters/TheCountsEliteGuardCorrupted/Ranged/CorruptedEliteRan
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -3181,7 +3181,7 @@ minions["Metadata/Monsters/TheCountsEliteGuardCorrupted/VariantA/CorruptedEliteS
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -3225,7 +3225,7 @@ minions["Metadata/Monsters/TheCountsEliteGuardCorrupted/VariantB/CorruptedEliteT
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 54,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -3265,7 +3265,7 @@ minions["Metadata/Monsters/TheCountsGuardEliteCorruptedMageLessCorrupted/Corrupt
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 42,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3350,7 +3350,7 @@ minions["Metadata/Monsters/ParasiteMonsters/OctopusParasite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 66,
+	spectreReservation = 55,
 	companionReservation = 36,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -3390,7 +3390,7 @@ minions["Metadata/Monsters/ParasiteMonsters/TurtleParasite__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -3428,7 +3428,7 @@ minions["Metadata/Monsters/ParasiteMonsters/AngerfishParasite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -3466,7 +3466,7 @@ minions["Metadata/Monsters/ParasiteMonsters/MantaRayParasite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -3507,7 +3507,7 @@ minions["Metadata/Monsters/BoneCultists/BoneCultist_Necromancer/BoneCultistNecro
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 14,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3547,7 +3547,7 @@ minions["Metadata/Monsters/BoneCultists/BoneCultist_Zealots/BoneCultistZealot01"
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 20,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3590,7 +3590,7 @@ minions["Metadata/Monsters/BoneCultists/BoneCultist_Zealots/BoneCultistZealot02"
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 20,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3632,7 +3632,7 @@ minions["Metadata/Monsters/BoneCultists/BoneCultist_Zealots/FarudinLocustWarlock
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 20,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3714,7 +3714,7 @@ minions["Metadata/Monsters/BoneCultists/BoneCultists_Savage/BoneCultists_Savage_
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 45,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -3851,7 +3851,7 @@ minions["Metadata/Monsters/RatMonster/RatMonster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 38,
-	spectreReservation = 40,
+	spectreReservation = 26,
 	companionReservation = 25.8,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -3891,7 +3891,7 @@ minions["Metadata/Monsters/RatMonster/RatMonsterPoison__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 38,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -3929,7 +3929,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Skeletons/ExpeditionSkeletonBow_"
 	critChance = 5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -3968,7 +3968,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Skeletons/ExpeditionSkeletonSword
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4007,7 +4007,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Skeletons/ExpeditionSkeletonSword
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4089,7 +4089,7 @@ minions["Metadata/Monsters/Skeletons/BoneRabble/BoneRabbleEagle"] = {
 	critChance = 5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4128,7 +4128,7 @@ minions["Metadata/Monsters/Skeletons/BoneRabble/BoneRabbleJaguar_"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4169,7 +4169,7 @@ minions["Metadata/Monsters/Skeletons/BoneRabble/BoneRabblePriest"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4209,7 +4209,7 @@ minions["Metadata/Monsters/Skeletons/BoneRabble/BoneRabbleSquire"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4251,7 +4251,7 @@ minions["Metadata/Monsters/Skeletons/FungalSkeletonOneHandSword"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4291,7 +4291,7 @@ minions["Metadata/Monsters/Skeletons/RetchSkeletonOneHandSword"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4327,7 +4327,7 @@ minions["Metadata/Monsters/Skeletons/Maraketh/MarakethSkeletonUnarmed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4372,7 +4372,7 @@ minions["Metadata/Monsters/Skeletons/Rusted/RustedSkeletonOneHandSwordShield"] =
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4409,7 +4409,7 @@ minions["Metadata/Monsters/SkeletonSoldier/Rusted/RustedSoldierOneHandSword"] = 
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -4540,7 +4540,7 @@ minions["Metadata/Monsters/TerracottaGuardians/TerracottaGuardianSceptre"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 16,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -4580,7 +4580,7 @@ minions["Metadata/Monsters/TerracottaGuardians/TerracottaGuardianSceptreAmbush__
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 16,
-	spectreReservation = 16,
+	spectreReservation = 10,
 	companionReservation = 13.8,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -4616,7 +4616,7 @@ minions["Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderSoldier"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 34,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -4666,7 +4666,7 @@ minions["Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderOfficer_"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Sword",
 	baseMovementSpeed = 43,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -4855,7 +4855,7 @@ minions["Metadata/Monsters/VaalMonsters/ViperLegionnaire/ViperLegionnaireBow_"] 
 	critChance = 5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 39,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -4904,7 +4904,7 @@ minions["Metadata/Monsters/Werewolves/WerewolfMoonClan1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 42,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -4940,7 +4940,7 @@ minions["Metadata/Monsters/Werewolves/WerewolfPack1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -4979,7 +4979,7 @@ minions["Metadata/Monsters/Werewolves/WerewolfProwler1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5020,7 +5020,7 @@ minions["Metadata/Monsters/Werewolves/WerewolfProwlerRed1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5058,7 +5058,7 @@ minions["Metadata/Monsters/Wolves/Wolf1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 30,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5094,7 +5094,7 @@ minions["Metadata/Monsters/Monkeys/MonkeyJungle"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5132,7 +5132,7 @@ minions["Metadata/Monsters/BloodChieftain/MonkeyChiefJungle"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 36,
-	spectreReservation = 76,
+	spectreReservation = 74,
 	companionReservation = 39.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5174,7 +5174,7 @@ minions["Metadata/Monsters/Spiker/Spiker3_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5213,7 +5213,7 @@ minions["Metadata/Monsters/Spiker/Spiker3SanctumTrial__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5295,7 +5295,7 @@ minions["Metadata/Monsters/StonebackRhoa/BrambleRhoa"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5336,7 +5336,7 @@ minions["Metadata/Monsters/Wraith/WraithSpookyColdSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -5379,7 +5379,7 @@ minions["Metadata/Monsters/Wraith/WraithSpookyLightningSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -5415,7 +5415,7 @@ minions["Metadata/Monsters/FungusZombie/FungusZombieMedium"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 9,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -5497,7 +5497,7 @@ minions["Metadata/Monsters/MudGolem/MudGolem"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 14,
-	spectreReservation = 72,
+	spectreReservation = 68,
 	companionReservation = 38.4,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -5534,7 +5534,7 @@ minions["Metadata/Monsters/MudGolem/SandGolem"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 14,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -5571,7 +5571,7 @@ minions["Metadata/Monsters/Zombies/Lumberjack/LumberingDrownedUnarmed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -5607,7 +5607,7 @@ minions["Metadata/Monsters/Zombies/Lumberjack/LumberingDrownedDryUnarmed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -5643,7 +5643,7 @@ minions["Metadata/Monsters/Urchins/SlingUrchin1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -5768,7 +5768,7 @@ minions["Metadata/Monsters/HuhuGrub/HuhuGrubLarvaeSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 34,
+	spectreReservation = 22,
 	companionReservation = 23.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -5807,7 +5807,7 @@ minions["Metadata/Monsters/Stalker/Stalker"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 52,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -5895,7 +5895,7 @@ minions["Metadata/Monsters/BloodMonsters/BloodCarrier1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -5935,7 +5935,7 @@ minions["Metadata/Monsters/BloodMonsters/BloodCretin1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -5978,7 +5978,7 @@ minions["Metadata/Monsters/BloodMonsters/BloodCollector1__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -6144,7 +6144,7 @@ minions["Metadata/Monsters/Mercenary/Infected/InfectedMercenaryAxe__"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 28,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6189,7 +6189,7 @@ minions["Metadata/Monsters/Crow/CrowCarrion"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -6266,7 +6266,7 @@ minions["Metadata/Monsters/Ghouls/GhoulCommander"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 65,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -6304,7 +6304,7 @@ minions["Metadata/Monsters/Ghouls/Ghoul"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -6340,7 +6340,7 @@ minions["Metadata/Monsters/Zombies/Fungal/FungalArtillery1__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 8,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -6383,7 +6383,7 @@ minions["Metadata/Monsters/Wretches/CoffinWretch1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 15,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6420,7 +6420,7 @@ minions["Metadata/Monsters/Wretches/StatueWretch"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Mace",
 	baseMovementSpeed = 8,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6501,7 +6501,7 @@ minions["Metadata/Monsters/Frog/PaleFrog1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -6536,7 +6536,7 @@ minions["Metadata/Monsters/BoneStalker/TombStalker1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -6576,7 +6576,7 @@ minions["Metadata/Monsters/Sentinels/TendrilSentinel1__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -6618,7 +6618,7 @@ minions["Metadata/Monsters/Wolves/RottenWolf1_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 30,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -6656,7 +6656,7 @@ minions["Metadata/Monsters/Wolves/FungalWolf1_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 60,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -6692,7 +6692,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonUnarmed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6737,7 +6737,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonUnarmedHusbandWife"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6783,7 +6783,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonUnarmedStance2"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6829,7 +6829,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSword__"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6875,7 +6875,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordHusbandWife"
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6922,7 +6922,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordShield"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -6970,7 +6970,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonOneHandSwordShieldHusban
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7019,7 +7019,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonBowHusbandWife"] = {
 	critChance = 5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7066,7 +7066,7 @@ minions["Metadata/Monsters/Skeletons/Basic/GraveSkeletonCasterColdHusbandWife"] 
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7114,7 +7114,7 @@ minions["Metadata/Monsters/SnakeFlowerMan/BloomSerpent1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -7153,7 +7153,7 @@ minions["Metadata/Monsters/Zombies/Farmer/FarmerZombieMedium"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7191,7 +7191,7 @@ minions["Metadata/Monsters/Zombies/Burned/BurnedLumberjackUnarmed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7229,7 +7229,7 @@ minions["Metadata/Monsters/Monkeys/Bramble/BrambleMonkey1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -7267,7 +7267,7 @@ minions["Metadata/Monsters/RisenArbalest__"] = {
 	critChance = 5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 8,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7318,7 +7318,7 @@ minions["Metadata/Monsters/Bugbot/BugbotRockyNoEmerge"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 31,
-	spectreReservation = 34,
+	spectreReservation = 22,
 	companionReservation = 23.1,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -7359,7 +7359,7 @@ minions["Metadata/Monsters/FaridunLizards/FaridunLizard_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -7396,7 +7396,7 @@ minions["Metadata/Monsters/FaridunLizards/FaridunLizard_Armoured_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -7432,7 +7432,7 @@ minions["Metadata/Monsters/Parasites/FishParasite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 23,
-	spectreReservation = 34,
+	spectreReservation = 22,
 	companionReservation = 23.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -7473,7 +7473,7 @@ minions["Metadata/Monsters/Parasites/PirateFishParasite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 23,
-	spectreReservation = 34,
+	spectreReservation = 22,
 	companionReservation = 23.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -7510,7 +7510,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Zombies/ExpeditionBasicZombie"] =
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 9,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7549,7 +7549,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Zombies/ExpeditionZombieLarge"] =
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 9,
-	spectreReservation = 72,
+	spectreReservation = 68,
 	companionReservation = 38.4,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7591,7 +7591,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/MercurialArmour/MercurialArmourCa
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -7634,7 +7634,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/MercurialArmour/MercurialArmourAx
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 37,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -7677,7 +7677,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Urchin/ExpeditionUrchin"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7723,7 +7723,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Arbalest/ExpeditionArbalest"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 8,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7809,7 +7809,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/VaalArmour/ExpeditionArmourCaster
 	critChance = 5,
 	weaponType1 = "Staff",
 	baseMovementSpeed = 47,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7856,7 +7856,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Golemancer/ExpeditionGolemancer"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7895,7 +7895,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/BoneCultist/ExpeditionBoneCultist
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 20,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7936,7 +7936,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/RatMonster/ExpeditionRat"] = {
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 38,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -7970,7 +7970,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/ScytheHand/ExpeditionScytheHand_"
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8015,7 +8015,7 @@ minions["Metadata/Monsters/TwigMonsters/canopy/TwigMonster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -8098,7 +8098,7 @@ minions["Metadata/Monsters/DemonSpiders/MeleeSpider"] = {
 	accuracy = 1,
 	critChance = 8,
 	baseMovementSpeed = 20,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -8138,7 +8138,7 @@ minions["Metadata/Monsters/DemonSpiders/SpiderSabre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -8344,7 +8344,7 @@ minions["Metadata/Monsters/MaggotHusks/MaggotHusk"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 9,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8381,7 +8381,7 @@ minions["Metadata/Monsters/SerpentClanMonster/SerpentClan1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -8471,7 +8471,7 @@ minions["Metadata/Monsters/HyenaMonster/HyenaMonster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 50,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -8562,7 +8562,7 @@ minions["Metadata/Monsters/VultureRegurgitator/VultureRegurgitator_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -8647,7 +8647,7 @@ minions["Metadata/Monsters/SandLeaper02/DesertLeaper1_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 56,
-	spectreReservation = 34,
+	spectreReservation = 22,
 	companionReservation = 23.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -8695,7 +8695,7 @@ minions["Metadata/Monsters/SkeletonGolemancer/SkeletonGolemancer"] = {
 	weaponType1 = "One Hand Mace",
 	weaponType2 = "One Hand Mace",
 	baseMovementSpeed = 32,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8740,7 +8740,7 @@ minions["Metadata/Monsters/SandGolemancer/SandGolemancer"] = {
 	weaponType1 = "One Hand Mace",
 	weaponType2 = "One Hand Mace",
 	baseMovementSpeed = 32,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8787,7 +8787,7 @@ minions["Metadata/Monsters/MarAcolyte/MarAcolyte"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -8829,7 +8829,7 @@ minions["Metadata/Monsters/WingedFiend/WingedFiend"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 19,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -8867,7 +8867,7 @@ minions["Metadata/Monsters/SkeletonSnake"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8907,7 +8907,7 @@ minions["Metadata/Monsters/PitifulFabrications/PitifulFabrication01"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8950,7 +8950,7 @@ minions["Metadata/Monsters/PitifulFabrications/Canopy/PitifulFabrication02"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 19,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -8998,7 +8998,7 @@ minions["Metadata/Monsters/PitifulFabrications/PitifulFabrication02"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 19,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9040,7 +9040,7 @@ minions["Metadata/Monsters/PitifulFabrications/PitifulFabrication03_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9080,7 +9080,7 @@ minions["Metadata/Monsters/Skeletons/TitanGrotto/SkeletonTitanGrottoUnarmed_"] =
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9118,7 +9118,7 @@ minions["Metadata/Monsters/Skeletons/TitanGrotto/SkeletonTitanGrottoSword_"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9155,7 +9155,7 @@ minions["Metadata/Monsters/Skeletons/TitanGrotto/SkeletonTitanGrottoCaster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9196,7 +9196,7 @@ minions["Metadata/Monsters/PorcupineAnt/PorcupineAntSmall"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 21,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9238,7 +9238,7 @@ minions["Metadata/Monsters/PorcupineAnt/PorcupineAntMedium"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 26,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9280,7 +9280,7 @@ minions["Metadata/Monsters/PorcupineAnt/PorcupineAntLarge"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 34,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9321,7 +9321,7 @@ minions["Metadata/Monsters/CaveDweller/CaveDweller"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9368,7 +9368,7 @@ minions["Metadata/Monsters/MineBat/MineBatDesertCaveNoEmerge"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 26,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9407,7 +9407,7 @@ minions["Metadata/Monsters/SummonedPhantasm/DesertPhantasm"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9453,7 +9453,7 @@ minions["Metadata/Monsters/Kinarha/KinarhaSpectre"] = {
 	critChance = 7,
 	weaponType1 = "Claw",
 	baseMovementSpeed = 41,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -9488,7 +9488,7 @@ minions["Metadata/Monsters/Zombies/Maraketh/MarakethZombie"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9530,7 +9530,7 @@ minions["Metadata/Monsters/PlagueMorphs/PlagueMorph1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -9568,7 +9568,7 @@ minions["Metadata/Monsters/PlagueSwarm/PlagueSwarm"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 50,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9606,7 +9606,7 @@ minions["Metadata/Monsters/PlagueNymph/PlagueNymph_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 25,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9686,7 +9686,7 @@ minions["Metadata/Monsters/BrainWorm/DuneLurker_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 72,
+	spectreReservation = 68,
 	companionReservation = 38.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9729,7 +9729,7 @@ minions["Metadata/Monsters/WingedCreature/WingedCreature"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9773,7 +9773,7 @@ minions["Metadata/Monsters/MantisRat/MantisRat"] = {
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 36,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -9814,7 +9814,7 @@ minions["Metadata/Monsters/MudGolem/MarshBruiser"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 12,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -9849,7 +9849,7 @@ minions["Metadata/Monsters/BogBodies/BogCorpseUnarmed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9888,7 +9888,7 @@ minions["Metadata/Monsters/BogBodies/BogCorpseOneHandAxe"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -9971,7 +9971,7 @@ minions["Metadata/Monsters/VaalSavage/CannibalTribeSpearThrower"] = {
 	critChance = 5,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 51,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10017,7 +10017,7 @@ minions["Metadata/Monsters/VaalSavage/CannibalTribeSpearMelee"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 51,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10056,7 +10056,7 @@ minions["Metadata/Monsters/VaalSavage/CannibalTribeDagger"] = {
 	critChance = 8,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 51,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10141,7 +10141,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageStalker"] = {
 	weaponType1 = "Two Hand Mace",
 	weaponType2 = "Two Hand Mace",
 	baseMovementSpeed = 46,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10189,7 +10189,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageSpearThrower_"] = {
 	critChance = 6,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 51,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10239,7 +10239,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageSpearMelee"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 51,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10280,7 +10280,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageBeastMaster"] = {
 	critChance = 6,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 13,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10320,7 +10320,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageDagger_"] = {
 	critChance = 6,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 51,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10410,7 +10410,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageBrute"] = {
 	critChance = 6,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 15,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10453,7 +10453,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageDelinquent"] = {
 	critChance = 5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 30,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10489,7 +10489,7 @@ minions["Metadata/Monsters/VaalSavage/VaalSavageTorchbearer"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 46,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10569,7 +10569,7 @@ minions["Metadata/Monsters/PlagueSwarm/BloodDrone"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 50,
-	spectreReservation = 29,
+	spectreReservation = 19,
 	companionReservation = 21,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -10607,7 +10607,7 @@ minions["Metadata/Monsters/IgguranRaider/BladeStalkerPale"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 53,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10647,7 +10647,7 @@ minions["Metadata/Monsters/IgguranRaider/BladeStalker"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 53,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10684,7 +10684,7 @@ minions["Metadata/Monsters/Anchorite/AnchoriteSpawn_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10727,7 +10727,7 @@ minions["Metadata/Monsters/Anchorite/AnchoriteFlathead"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 8,
-	spectreReservation = 48,
+	spectreReservation = 31,
 	companionReservation = 29.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10773,7 +10773,7 @@ minions["Metadata/Monsters/Anchorite/AnchoriteMother"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 12,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -10816,7 +10816,7 @@ minions["Metadata/Monsters/BaneSapling/BaneSapling"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -10898,7 +10898,7 @@ minions["Metadata/Monsters/ChawMongrel/ChawMongrel"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -10936,7 +10936,7 @@ minions["Metadata/Monsters/ZombieTreasureHunters/IllFatedExplorer1"] = {
 	critChance = 6.5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 8,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -10981,7 +10981,7 @@ minions["Metadata/Monsters/NettleAnt/NettleAntSummoned"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 39,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11056,7 +11056,7 @@ minions["Metadata/Monsters/SerpentHusk/SerpentHusk__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11100,7 +11100,7 @@ minions["Metadata/Monsters/GutViper/GutViper"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11139,7 +11139,7 @@ minions["Metadata/Monsters/SpittingSnake/SpittingSnake"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11180,7 +11180,7 @@ minions["Metadata/Monsters/ConstrictorCorpse/ConstrictorCorpse"] = {
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 8,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -11221,7 +11221,7 @@ minions["Metadata/Monsters/ConstrictorCorpse/ConstrictorCorpseRanged_"] = {
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 8,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -11269,7 +11269,7 @@ minions["Metadata/Monsters/SpiderMonkey/SpiderMonkey"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11319,7 +11319,7 @@ minions["Metadata/Monsters/GoreCharger/GoreCharger"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 36,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11360,7 +11360,7 @@ minions["Metadata/Monsters/CrazedCannibalPicts/PictMaleAxe"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 13,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -11401,7 +11401,7 @@ minions["Metadata/Monsters/CrazedCannibalPicts/PictBigMale"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Axe",
 	baseMovementSpeed = 16,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -11447,7 +11447,7 @@ minions["Metadata/Monsters/WereCat/TigerChimeral"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 81,
-	spectreReservation = 72,
+	spectreReservation = 68,
 	companionReservation = 38.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11486,7 +11486,7 @@ minions["Metadata/Monsters/Taniwha/RiverTaniwhaNoJank"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -11606,7 +11606,7 @@ minions["Metadata/Monsters/VaalConstructs/Pyramid/VaalConstructPyramidAncientAct
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -11648,7 +11648,7 @@ minions["Metadata/Monsters/VaalConstructs/Pyramid/VaalConstructPyramidSpawned"] 
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -11690,7 +11690,7 @@ minions["Metadata/Monsters/VaalConstructs/Golem/VaalConstructGolem"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -11728,7 +11728,7 @@ minions["Metadata/Monsters/VaalConstructs/Golem/VaalConstructGolemAncient"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -11768,7 +11768,7 @@ minions["Metadata/Monsters/VaalConstructs/Skitterbot/VaalConstructSkitterbot"] =
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -11807,7 +11807,7 @@ minions["Metadata/Monsters/VaalMonsters/Machinarium/VaalGuards/UndeadGuardDagger
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 51,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -11846,7 +11846,7 @@ minions["Metadata/Monsters/VaalMonsters/Machinarium/VaalGuards/UndeadGuardMortar
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -11888,7 +11888,7 @@ minions["Metadata/Monsters/Cenobite/CenobiteHighborn/CenobiteHighborn"] = {
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 11,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -11928,7 +11928,7 @@ minions["Metadata/Monsters/Cenobite/CenobiteHighborn/CenobitePawn"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 25,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -11967,7 +11967,7 @@ minions["Metadata/Monsters/Cenobite/CenobiteLeash/CenobiteLeash"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 25,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12013,7 +12013,7 @@ minions["Metadata/Monsters/Cenobite/CenobiteSlam/CenobiteSlam"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 10,
-	spectreReservation = 76,
+	spectreReservation = 74,
 	companionReservation = 39.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12051,7 +12051,7 @@ minions["Metadata/Monsters/Cenobite/CenobiteStoneThrower/CenobiteStoneThrower"] 
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 39,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12094,7 +12094,7 @@ minions["Metadata/Monsters/Cenobite/CenobiteSwarmUgly/CenobiteSwarm"] = {
 	weaponType1 = "One Hand Mace",
 	weaponType2 = "One Hand Axe",
 	baseMovementSpeed = 37,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12181,7 +12181,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersBlood"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12222,7 +12222,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersChaos"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12262,7 +12262,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersCold_"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12302,7 +12302,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersFire"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12343,7 +12343,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotSpearLightning"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12385,7 +12385,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersLightning"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12422,7 +12422,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalZealotDaggersBannerPatrolSpe
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12459,7 +12459,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/VaalGuardClawsLiving"] = {
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 11,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12634,7 +12634,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/VaalShapeshifter_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12679,7 +12679,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/VaalEagleKnightLiving"] = {
 	weaponType1 = "One Hand Axe",
 	weaponType2 = "One Hand Axe",
 	baseMovementSpeed = 11,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12713,7 +12713,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/VaalArchivistLiving"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 6,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -12766,7 +12766,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/Beasts/VaalJaguar"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -12804,7 +12804,7 @@ minions["Metadata/Monsters/Procession/ProcessionAxeShield"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 35,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -12842,7 +12842,7 @@ minions["Metadata/Monsters/Procession/ProcessionSpear_"] = {
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 41,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -12878,7 +12878,7 @@ minions["Metadata/Monsters/Procession/ProcessionDagger"] = {
 	critChance = 8,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 41,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -12914,7 +12914,7 @@ minions["Metadata/Monsters/Procession/ProcessionBow"] = {
 	critChance = 6,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 35,
-	spectreReservation = 66,
+	spectreReservation = 55,
 	companionReservation = 36,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -12954,7 +12954,7 @@ minions["Metadata/Monsters/Procession/ProcessionBannerSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 31,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -12994,7 +12994,7 @@ minions["Metadata/Monsters/GoldenOnes/GoldenOnesTwoHandSword"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -13032,7 +13032,7 @@ minions["Metadata/Monsters/DrownedCrew/DrownedCrewGhost"] = {
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 44,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -13118,7 +13118,7 @@ minions["Metadata/Monsters/LiquidElementals/LiquidElementalBlood"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13155,7 +13155,7 @@ minions["Metadata/Monsters/BloodBathers/BloodBatherDualWield/BloodBatherDualWiel
 	weaponType1 = "One Hand Sword",
 	weaponType2 = "One Hand Mace",
 	baseMovementSpeed = 36,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -13242,7 +13242,7 @@ minions["Metadata/Monsters/BloodCultistDrones/BloodBatherMage"] = {
 	critChance = 5,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 36,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -13280,7 +13280,7 @@ minions["Metadata/Monsters/AscendancyBatMonster/AscendancyBat"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -13315,7 +13315,7 @@ minions["Metadata/Monsters/VaalConstructs/Ball/VaalBowlingBall"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13353,7 +13353,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/VaalAxeThrower_"] = {
 	weaponType1 = "One Hand Axe",
 	weaponType2 = "One Hand Axe",
 	baseMovementSpeed = 46,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -13521,7 +13521,7 @@ minions["Metadata/Monsters/VaalHumanoids/VaalHumanoidShieldLegs/VallHumanoidShie
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13567,7 +13567,7 @@ minions["Metadata/Monsters/VaalHumanoids/VaalHumanoidSwordShield/VaalHumanoidSwo
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 32,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13606,7 +13606,7 @@ minions["Metadata/Monsters/VaalHumanoids/VaalHumanoidCannon/VaalHumanoidCannonFi
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 45,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13650,7 +13650,7 @@ minions["Metadata/Monsters/VaalHumanoids/VaalHumanoidCannon/VaalHumanoidCannonLi
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 45,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13688,7 +13688,7 @@ minions["Metadata/Monsters/VaalHumanoids/VaalHumanoidBladeHands/VaalHumanoidBlad
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 64,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13732,7 +13732,7 @@ minions["Metadata/Monsters/VaalHumanoids/VaalHumanoidStalker/VaalHumanoidStalker
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 64,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -13772,7 +13772,7 @@ minions["Metadata/Monsters/RootedGuys/RootedGuy04/RaisedBranchMonster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 14,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -13808,7 +13808,7 @@ minions["Metadata/Monsters/Baron/BaronWerewolfSummon"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 42,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -13891,7 +13891,7 @@ minions["Metadata/Monsters/FallenGods/FallenGodsStalkerFoundry_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 56,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -13932,7 +13932,7 @@ minions["Metadata/Monsters/FallenGods/FallenGodsCrawlerFoundry_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 50,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -13972,7 +13972,7 @@ minions["Metadata/Monsters/FallenGods/FallenHooksFoundry"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 43,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -14052,7 +14052,7 @@ minions["Metadata/Monsters/SpinningWheelHag/SpinningWheelHag"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -14087,7 +14087,7 @@ minions["Metadata/Monsters/RabidFeralDogMonster/RabidDog"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 8,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -14126,7 +14126,7 @@ minions["Metadata/Monsters/KaruiBoar/ExplosivePig"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 36,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -14165,7 +14165,7 @@ minions["Metadata/Monsters/Ghouls/FarudinCrawler"] = {
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 51,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -14207,7 +14207,7 @@ minions["Metadata/Monsters/DrudgeMiners/DrudgeBedrockBlaster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 6,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -14376,7 +14376,7 @@ minions["Metadata/Monsters/VaseMonster/VaseMonsterSpectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -14418,7 +14418,7 @@ minions["Metadata/Monsters/UndeadMarakethPriest/UndeadMarakethPriest"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -14461,7 +14461,7 @@ minions["Metadata/Monsters/Zombies/CourtGuardZombieAxe"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -14497,7 +14497,7 @@ minions["Metadata/Monsters/ChaosGodRangedFodder/ChaosGodRangedFodder_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -14534,7 +14534,7 @@ minions["Metadata/Monsters/ChaosGodJaguar/ChaosGodJaguar_"] = {
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 37,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -14781,7 +14781,7 @@ minions["Metadata/Monsters/Breach/BreachFodderCorruptedEliteRanger"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -14822,7 +14822,7 @@ minions["Metadata/Monsters/Breach/BreachFodderCorruptedEliteToothy__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 54,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -14953,7 +14953,7 @@ minions["Metadata/Monsters/Breach/Monsters/FingerDemon/FingerDemon"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 49,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -14990,7 +14990,7 @@ minions["Metadata/Monsters/Breach/Monsters/HandSpider/HandSpider"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -15027,7 +15027,7 @@ minions["Metadata/Monsters/Breach/Monsters/FingersBat/FingersBat"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 58,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -15066,7 +15066,7 @@ minions["Metadata/Monsters/Breach/BreachFodderDemonicSpikeThrower"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -15189,7 +15189,7 @@ minions["Metadata/Monsters/LeagueRitual/DryadFaction/FungalZombie/DruidicFungusZ
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 9,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -15227,7 +15227,7 @@ minions["Metadata/Monsters/LeagueRitual/DryadFaction/SplitMonster/SplitMonsterSp
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 45,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -15265,7 +15265,7 @@ minions["Metadata/Monsters/LeagueRitual/DryadFaction/HooksMonster/HooksMonster"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 43,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -15346,7 +15346,7 @@ minions["Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/TwigMonsterMele
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -15386,7 +15386,7 @@ minions["Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/TwigMonsterCast
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -15427,7 +15427,7 @@ minions["Metadata/Monsters/LeagueRitual/DryadFaction/RootMonster/TwigMonsterCast
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -15465,7 +15465,7 @@ minions["Metadata/Monsters/LeagueRitual/DemonFaction/CaveDweller_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -15508,7 +15508,7 @@ minions["Metadata/Monsters/LeagueRitual/DemonFaction/PrimordialMonster3_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -15545,7 +15545,7 @@ minions["Metadata/Monsters/LeagueRitual/DemonFaction/DemonRhoa"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -15584,7 +15584,7 @@ minions["Metadata/Monsters/LeagueRitual/DemonFaction/DemonRat"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 38,
-	spectreReservation = 40,
+	spectreReservation = 26,
 	companionReservation = 25.8,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -15705,7 +15705,7 @@ minions["Metadata/Monsters/LeagueRitual/DemonFaction/DemonMonkey"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -15741,7 +15741,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedDaggersBloodUltimatium
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 52,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -15777,7 +15777,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickBloodUltimat
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 44,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -15814,7 +15814,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickChaosUltimat
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 44,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -15851,7 +15851,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickColdUltimati
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 44,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -15888,7 +15888,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickFireUltimati
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 44,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -15925,7 +15925,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedKnifestickLightning__U
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 44,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -15963,7 +15963,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearBloodUltimatium"]
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -16002,7 +16002,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearChaosUltimatium"]
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -16041,7 +16041,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearColdUltimatium"] 
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -16080,7 +16080,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearFireUltimatium"] 
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -16120,7 +16120,7 @@ minions["Metadata/Monsters/VaalMonsters/Zealots/VaalFlayedSpearLightningUltimati
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -16242,7 +16242,7 @@ minions["Metadata/Monsters/DrownedCrew/DrownedCrewSword_"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 8,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16323,7 +16323,7 @@ minions["Metadata/Monsters/DrownedCrawler/DrownedCrawler__"] = {
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 62,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16407,7 +16407,7 @@ minions["Metadata/Monsters/ManOWar/ManoWar"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 76,
+	spectreReservation = 74,
 	companionReservation = 39.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16450,7 +16450,7 @@ minions["Metadata/Monsters/Pirates/PirateCannon"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 8,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16491,7 +16491,7 @@ minions["Metadata/Monsters/Pirates/PirateBarrel"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16581,7 +16581,7 @@ minions["Metadata/Monsters/GullMen/GullMen"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 37,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -16619,7 +16619,7 @@ minions["Metadata/Monsters/GullCarrion/GullCarrion"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -16653,7 +16653,7 @@ minions["Metadata/Monsters/WingedFiend/CrawGull"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 19,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -16690,7 +16690,7 @@ minions["Metadata/Monsters/Skeletons/FleshPicked/FleshPickedSkeletonNoEmerge"] =
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16728,7 +16728,7 @@ minions["Metadata/Monsters/HarpyMonster/RavenHarpyShrikeIsland"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -16766,7 +16766,7 @@ minions["Metadata/Monsters/HarpyMonster/GullHarpy"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -16844,7 +16844,7 @@ minions["Metadata/Monsters/PrisonTorturerZombieMonster/ZombieTorturer"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 41,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16884,7 +16884,7 @@ minions["Metadata/Monsters/NecromancerRemakeBook/SpinedNecromancer"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 26,
-	spectreReservation = 76,
+	spectreReservation = 74,
 	companionReservation = 39.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16928,7 +16928,7 @@ minions["Metadata/Monsters/SkeletonProwler/SkeletonProwler_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -16966,7 +16966,7 @@ minions["Metadata/Monsters/RatMonster/RatMonsterPrison"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 38,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17003,7 +17003,7 @@ minions["Metadata/Monsters/Zombies/UpperPrison/PrisonZombieUnarmed_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 7,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17040,7 +17040,7 @@ minions["Metadata/Monsters/PaleWalker/PaleWalkerWave"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17078,7 +17078,7 @@ minions["Metadata/Monsters/PaleWalker/PaleWalkerMirage"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17116,7 +17116,7 @@ minions["Metadata/Monsters/PaleWalker/PaleWalkerShield_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17154,7 +17154,7 @@ minions["Metadata/Monsters/PrisonStalker/UpperPrisonStalker"] = {
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 52,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17235,7 +17235,7 @@ minions["Metadata/Monsters/Skeletons/DrownedSkeleton/DrownedSkeleton_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17272,7 +17272,7 @@ minions["Metadata/Monsters/RumCarrier/PaleCrawler_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 40,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17316,7 +17316,7 @@ minions["Metadata/Monsters/PaleFishman/PaleFisherman"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 12,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -17447,7 +17447,7 @@ minions["Metadata/Monsters/StonebackRhoa/StonebackRhoa"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -17488,7 +17488,7 @@ minions["Metadata/Monsters/StonebackRhoa/GoblinStonebackRhoa"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -17524,7 +17524,7 @@ minions["Metadata/Monsters/Goblins/GoblinStabber"] = {
 	critChance = 6,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 40,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17565,7 +17565,7 @@ minions["Metadata/Monsters/Goblins/GoblinStabberNoSkull"] = {
 	critChance = 6,
 	weaponType1 = "Dagger",
 	baseMovementSpeed = 40,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17607,7 +17607,7 @@ minions["Metadata/Monsters/Goblins/GoblinSpearman/GoblinSpearman"] = {
 	critChance = 6,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 32,
-	spectreReservation = 40,
+	spectreReservation = 26,
 	companionReservation = 25.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17649,7 +17649,7 @@ minions["Metadata/Monsters/Goblins/GoblinStiltsFighter/GoblinStiltsFighter"] = {
 	critChance = 6,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 32,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17695,7 +17695,7 @@ minions["Metadata/Monsters/Goblins/GoblinDrummer/GoblinDrummer"] = {
 	weaponType1 = "One Hand Mace",
 	weaponType2 = "One Hand Mace",
 	baseMovementSpeed = 37,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17739,7 +17739,7 @@ minions["Metadata/Monsters/Goblins/GoblinTusker/GoblinTusker"] = {
 	weaponType1 = "Spear",
 	weaponType2 = "Spear",
 	baseMovementSpeed = 32,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17823,7 +17823,7 @@ minions["Metadata/Monsters/HarpyMonster/MagmaHarpy/MagmaHarpy"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -17866,7 +17866,7 @@ minions["Metadata/Monsters/Goblins/GoblinMiner/GoblinMinerMining"] = {
 	critChance = 6,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 46,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17903,7 +17903,7 @@ minions["Metadata/Monsters/Goblins/GoblinMiner/GoblinMinerTorch"] = {
 	critChance = 6,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 46,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -17940,7 +17940,7 @@ minions["Metadata/Monsters/ElectricStingray/ElectricStingray_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -17978,7 +17978,7 @@ minions["Metadata/Monsters/JellfishNettler/JellyfishNettlerSmall"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 29,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -18016,7 +18016,7 @@ minions["Metadata/Monsters/JellfishNettler/JellyfishNettlerBig"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 42,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -18058,7 +18058,7 @@ minions["Metadata/Monsters/TentacleDemonFemale/TentacleWhipper"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 13,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18152,7 +18152,7 @@ minions["Metadata/Monsters/CarrionWing/CarrionWing_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 39,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -18194,7 +18194,7 @@ minions["Metadata/Monsters/BrineMaiden/BrineMaiden"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -18270,7 +18270,7 @@ minions["Metadata/Monsters/KaruiTuatara/KaruiTuatara_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -18311,7 +18311,7 @@ minions["Metadata/Monsters/KaruiSoulCaster/KaruiSoulCaster_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 43,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18357,7 +18357,7 @@ minions["Metadata/Monsters/FallenKarui/FallenKaruiArcher_______"] = {
 	critChance = 5.5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 32,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18401,7 +18401,7 @@ minions["Metadata/Monsters/FallenKarui/FallenKaruiShieldAxe"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 41,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18443,7 +18443,7 @@ minions["Metadata/Monsters/FallenKarui/FallenKaruiTwoHandAxe"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Axe",
 	baseMovementSpeed = 37,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18484,7 +18484,7 @@ minions["Metadata/Monsters/FallenKarui/FallenKaruiOneHandMace"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 37,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18523,7 +18523,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneNgamahu/FirebreatherStandal
 	critChance = 5,
 	weaponType1 = "None",
 	baseMovementSpeed = 11,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18559,7 +18559,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneNgamahu/BlackbarkDemolisher
 	critChance = 5,
 	weaponType1 = "Two Hand Axe",
 	baseMovementSpeed = 32,
-	spectreReservation = 72,
+	spectreReservation = 68,
 	companionReservation = 38.4,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18597,7 +18597,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneTasalio/SpearfisherStandalo
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 43,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18636,7 +18636,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneTasalio/RiptideStandalone"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18672,7 +18672,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneTasalio/TrawlerStandalone_"
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 39,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18714,7 +18714,7 @@ minions["Metadata/Monsters/PlagueSwarm/TwilightOrderPlagueSwarm"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 50,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -18788,7 +18788,7 @@ minions["Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Cleaver/Excavat
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18867,7 +18867,7 @@ minions["Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Orb/ExcavatorOr
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18906,7 +18906,7 @@ minions["Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Raptor/Excavato
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 9,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -18943,7 +18943,7 @@ minions["Metadata/Monsters/TwilightOrder/TwilightOrderExcavators/Sceptre/Excavat
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19027,7 +19027,7 @@ minions["Metadata/Monsters/KelpDreg/KelpDregSword"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -19065,7 +19065,7 @@ minions["Metadata/Monsters/KelpDreg/KelpDregCrossbowSniper"] = {
 	critChance = 5,
 	weaponType1 = "Crossbow",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -19104,7 +19104,7 @@ minions["Metadata/Monsters/KelpDreg/KelpDregCrossbowEnsarer"] = {
 	critChance = 5,
 	weaponType1 = "Crossbow",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -19139,7 +19139,7 @@ minions["Metadata/Monsters/KelpDreg/KelpDregCrossbowIceShot"] = {
 	critChance = 5,
 	weaponType1 = "Crossbow",
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -19177,7 +19177,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverDrunk"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 24,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19222,7 +19222,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverHook"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19262,7 +19262,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverSpear"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 39,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19302,7 +19302,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverKarui1HAxe_"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Axe",
 	baseMovementSpeed = 40,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19343,7 +19343,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverKarui2HAxe"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Axe",
 	baseMovementSpeed = 16,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19387,7 +19387,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverKarui1HMace"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Mace",
 	baseMovementSpeed = 40,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19427,7 +19427,7 @@ minions["Metadata/Monsters/BloodFeverKarui/BloodFeverBoar"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 36,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -19510,7 +19510,7 @@ minions["Metadata/Monsters/KaruiWarriorHorn/KaruiWarriorHorn_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 13,
-	spectreReservation = 72,
+	spectreReservation = 68,
 	companionReservation = 38.4,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19598,7 +19598,7 @@ minions["Metadata/Monsters/TwilightOrderStigmata/TwilightOrderStigmataAxe_"] = {
 	critChance = 5,
 	weaponType1 = "Two Hand Axe",
 	baseMovementSpeed = 45,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19644,7 +19644,7 @@ minions["Metadata/Monsters/TwilightOrderStigmata/TwilightOrderStigmataMace_"] = 
 	critChance = 5,
 	weaponType1 = "Two Hand Mace",
 	baseMovementSpeed = 42,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19693,7 +19693,7 @@ minions["Metadata/Monsters/TwilightOrderStigmata/TwilightOrderStigmataArcher_"] 
 	critChance = 5.5,
 	weaponType1 = "Bow",
 	baseMovementSpeed = 32,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19739,7 +19739,7 @@ minions["Metadata/Monsters/TwilightOrderSorceror/TwilightOrderSorcerer"] = {
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 13,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19781,7 +19781,7 @@ minions["Metadata/Monsters/TwilightOrderCleric/TwilightOrderCleric"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19824,7 +19824,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneTawhoa/Boar/TawhoaBoarStand
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -19858,7 +19858,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneTawhoa/Tuatata/TawhoaTuatar
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -19891,7 +19891,7 @@ minions["Metadata/Monsters/LeagueAncestral/StandaloneTawhoa/MedicineWoman/Tawhoa
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -19930,7 +19930,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Smithy/ProcessionSwordShieldIncurs
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 32,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -19966,7 +19966,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidCannonFire
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 45,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -20008,7 +20008,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidCannonLigh
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 45,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -20042,7 +20042,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Thaumaturge/MonkeyExperiment"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20079,7 +20079,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Thaumaturge/GoreChargerExperiment"
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 36,
-	spectreReservation = 74,
+	spectreReservation = 71,
 	companionReservation = 39,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20117,7 +20117,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Thaumaturge/SpittingSnakeExperimen
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 17,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20155,7 +20155,7 @@ minions["Metadata/Monsters/PrecursorDrillSphere/DrillSphere"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 23,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -20195,7 +20195,7 @@ minions["Metadata/Monsters/PrecursorCannisterMover/PrecursorCannisterMover"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -20276,7 +20276,7 @@ minions["Metadata/Monsters/PrecursorRaptorDefender/RaptorDefender_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 76,
+	spectreReservation = 74,
 	companionReservation = 39.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -20318,7 +20318,7 @@ minions["Metadata/Monsters/PrecursorCentipedeTrain/PrecursorCentipedeTrainHead"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 74,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -20392,7 +20392,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/BaneSaplin
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 19,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20427,7 +20427,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/HoneyAntEx
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 21,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20463,7 +20463,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/AntFaction/NettleAntE
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 39,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20537,7 +20537,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/ArachnidFaction/Tumou
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 38,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -20574,7 +20574,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/CrustaceanFaction/Ang
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20609,7 +20609,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/CrustaceanFaction/She
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 22,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20649,7 +20649,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/IceCa
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -20689,7 +20689,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/MassG
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -20724,7 +20724,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/ParasiteFaction/Manta
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20758,7 +20758,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/ParasiteFaction/Octop
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -20869,7 +20869,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph1Ex
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -20902,7 +20902,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph2Ex
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -20935,7 +20935,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph3Ex
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -20968,7 +20968,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueMorph4Ex
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21002,7 +21002,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/PlagueNymphExp
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 25,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -21038,7 +21038,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/TumourStatue2E
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 28,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21072,7 +21072,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/Fodder/TumourStatueSn
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21108,7 +21108,7 @@ minions["Metadata/Monsters/CorpseWheel/PlagueCorpseWheel"] = {
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 30,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -21144,7 +21144,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanTrapper"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21180,7 +21180,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanVillager"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 41,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21213,7 +21213,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanCaster"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 8,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21251,7 +21251,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanVaulter"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 28,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21285,7 +21285,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanKina"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 12,
-	spectreReservation = 46,
+	spectreReservation = 30,
 	companionReservation = 28.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21320,7 +21320,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanHarpooner"] = {
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 41,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21355,7 +21355,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanBirdFisherman"] = {
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 31,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21389,7 +21389,7 @@ minions["Metadata/Monsters/BloodClan/BloodClanBird"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -21426,7 +21426,7 @@ minions["Metadata/Monsters/VaalConstructs/Monkey/VaalConstructMonkey"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -21460,7 +21460,7 @@ minions["Metadata/Monsters/VaalConstructs/Monkey/VaalConstructMonkeyHead"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 0,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -21495,7 +21495,7 @@ minions["Metadata/Monsters/VaalMonsters/ViperNapuatzi/ViperNapuatziSnakeMinion"]
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -21531,7 +21531,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/Minions/VaalJaguarMinion"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 30,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -21567,7 +21567,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/Minions/VaalSnakeMinion"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -21601,7 +21601,7 @@ minions["Metadata/Monsters/VaalMonsters/Living/Minions/VaalMonkeyMinion_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -21636,7 +21636,7 @@ minions["Metadata/Monsters/SerpentHusk/snakes/SerpentHuskSnake"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 18,
-	spectreReservation = 29,
+	spectreReservation = 19,
 	companionReservation = 21,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -21669,7 +21669,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumMinion1"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 44,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21704,7 +21704,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumMinion2"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 40,
+	spectreReservation = 26,
 	companionReservation = 25.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21738,7 +21738,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumMinion3"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 10,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21779,7 +21779,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumMinion4"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21814,7 +21814,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumMinion5_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 35,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21851,7 +21851,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumMinion6_"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 40,
+	spectreReservation = 26,
 	companionReservation = 25.8,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21883,7 +21883,7 @@ minions["Metadata/Monsters/LeagueDelirium/DeliriumDemonColdIceSpear"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 0,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -21947,7 +21947,7 @@ minions["Metadata/Monsters/LeagueAbyss/Fodder/PaleWalker3/KulemaksClutch_Strongb
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -21988,7 +21988,7 @@ minions["Metadata/Monsters/SkeletonSnake/SandSkeletonSnake"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -22022,7 +22022,7 @@ minions["Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionDisgust"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 96,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -22058,7 +22058,7 @@ minions["Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionFury"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 80,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -22096,7 +22096,7 @@ minions["Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionMalice"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 96,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -22131,7 +22131,7 @@ minions["Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionRage"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 96,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -22167,7 +22167,7 @@ minions["Metadata/Monsters/DeliriumTangmazu/Minions/DeliriumMinionSpite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 96,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Demon",
 	spawnLocation = {
@@ -22281,7 +22281,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/CommanderNew/VaalGuardClawsIncursi
 	weaponType1 = "Dagger",
 	weaponType2 = "Dagger",
 	baseMovementSpeed = 11,
-	spectreReservation = 51,
+	spectreReservation = 34,
 	companionReservation = 30.6,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -22324,7 +22324,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/CommanderNew/VaalGuardSpearIncursi
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 11,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -22366,7 +22366,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/CommanderOld/UndeadVaalGuardSpearI
 	critChance = 5,
 	weaponType1 = "Spear",
 	baseMovementSpeed = 30,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -22446,7 +22446,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidBladeHands
 	accuracy = 1,
 	critChance = 6,
 	baseMovementSpeed = 64,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -22488,7 +22488,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Transcended/VaalHumanoidStalkerInc
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 64,
-	spectreReservation = 60,
+	spectreReservation = 47,
 	companionReservation = 34.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -22531,7 +22531,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/ViperLegionnaire/ViperLegionnaireS
 	critChance = 5,
 	weaponType1 = "One Hand Sword",
 	baseMovementSpeed = 46,
-	spectreReservation = 71,
+	spectreReservation = 64,
 	companionReservation = 37.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -22569,7 +22569,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Constructs/VaalConstructPyramidInc
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 16,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -22611,7 +22611,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Constructs/VaalConstructSkitterbot
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Construct",
 	spawnLocation = {
@@ -22653,7 +22653,7 @@ minions["Metadata/Monsters/LeagueIncursionNew/Thaumaturge/VaalThaumaturgeSpear"]
 	critChance = 5,
 	weaponType1 = "Warstaff",
 	baseMovementSpeed = 11,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Humanoid",
 	spawnLocation = {
@@ -22782,7 +22782,7 @@ minions["Metadata/Monsters/LeagueExpeditionNew/Expedition2/HumanoidFaction/Golde
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 53,
+	spectreReservation = 37,
 	companionReservation = 31.2,
 	monsterCategory = "Undead",
 	spawnLocation = {
@@ -24514,7 +24514,7 @@ minions["Metadata/Monsters/Monkeys/MonkeyJungleTamed"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 36,
+	spectreReservation = 23,
 	companionReservation = 24,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24550,7 +24550,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabBigElite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24590,7 +24590,7 @@ minions["Metadata/Monsters/QuillCrab/QuillCrabBigPoisonElite"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 27,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24630,7 +24630,7 @@ minions["Metadata/Monsters/HuhuGrub/HuhuGrubLarvaeRanged1Spectre"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24768,7 +24768,7 @@ minions["Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleArmouredDullSanctumSco
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 31,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24808,7 +24808,7 @@ minions["Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleArmouredTuskWideSanct
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 47,
-	spectreReservation = 67,
+	spectreReservation = 58,
 	companionReservation = 36.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24850,7 +24850,7 @@ minions["Metadata/Monsters/EtchedBeetles/LargeEtchedBeetleBossMinion"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 47,
-	spectreReservation = 44,
+	spectreReservation = 28,
 	companionReservation = 27.6,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24888,7 +24888,7 @@ minions["Metadata/Monsters/HyenaMonster/HyenaMonsterHighAggro"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 50,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -24977,7 +24977,7 @@ minions["Metadata/Monsters/PorcupineAnt/PorcupineAntMediumSanctumTrial"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 26,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25019,7 +25019,7 @@ minions["Metadata/Monsters/PorcupineAnt/PorcupineAntLargeSanctumTrial"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 34,
-	spectreReservation = 57,
+	spectreReservation = 42,
 	companionReservation = 32.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25060,7 +25060,7 @@ minions["Metadata/Monsters/CaveDweller/CaveDwellerSanctumTrial__"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 33,
-	spectreReservation = 62,
+	spectreReservation = 50,
 	companionReservation = 34.8,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25107,7 +25107,7 @@ minions["Metadata/Monsters/PlagueNymph/PlagueNymphFoundry"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 25,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25150,7 +25150,7 @@ minions["Metadata/Monsters/ChawMongrel/ChawMongrelLeashBoss"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 48,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25256,7 +25256,7 @@ minions["Metadata/Monsters/ParasiteMonsters/ParasiteMonster01"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 12,
-	spectreReservation = 42,
+	spectreReservation = 27,
 	companionReservation = 26.7,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25293,7 +25293,7 @@ minions["Metadata/Monsters/ParasiteMonsters/ParasiteMonster02"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 32,
-	spectreReservation = 38,
+	spectreReservation = 24,
 	companionReservation = 24.9,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25330,7 +25330,7 @@ minions["Metadata/Monsters/MorayClanMonster/MorayClan"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 46,
-	spectreReservation = 50,
+	spectreReservation = 32,
 	companionReservation = 30,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25366,7 +25366,7 @@ minions["Metadata/Monsters/Baron/BaronWerewolfProwlerSummon"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 37,
-	spectreReservation = 64,
+	spectreReservation = 53,
 	companionReservation = 35.4,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25407,7 +25407,7 @@ minions["Metadata/Monsters/RabidFeralDogMonster/RabidDogLargeFarmlandsNoName"] =
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 11,
-	spectreReservation = 55,
+	spectreReservation = 39,
 	companionReservation = 32.1,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25445,7 +25445,7 @@ minions["Metadata/Monsters/PlagueNymph/TwilightOrderPlagueNymph"] = {
 	accuracy = 1,
 	critChance = 5,
 	baseMovementSpeed = 25,
-	spectreReservation = 59,
+	spectreReservation = 44,
 	companionReservation = 33.3,
 	monsterCategory = "Beast",
 	spawnLocation = {
@@ -25523,6 +25523,1738 @@ minions["Metadata/Monsters/MudBurrower/DevourerDuo/DevourerBossDuoHeadMinion"] =
 		-- set_corpse_cannot_be_destroyed [set_corpse_cannot_be_destroyed = 1]
 		mod("StunDuration", "OVERRIDE", 4, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 4000]
 		-- set_use_boss_incremental_stats [set_use_boss_incremental_stats = 1]
+	},
+}
+minions["Metadata/Monsters/MarakethWarriors/MarakethWarriorBow_"] = {
+	name = "Maraketh Marksman",
+	monsterTags = { "Arrow_onhit_audio", "fast_movement", "human", "humanoid", "not_int", "not_str", "red_blood", },
+	life = 1.35,
+	baseDamageIgnoresAttackSpeed = true,
+	evasion = 0.3,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.35,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 60,
+	accuracy = 1,
+	critChance = 5,
+	weaponType1 = "Bow",
+	baseMovementSpeed = 39,
+	spectreReservation = 50,
+	companionReservation = 34.8,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Asala's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MPWMarakethWarriorAsalaBowBasicShot",
+		"MPWMarakethWarriorAsalaBowTornadoShot",
+		"MarakethWarriorAsalaBowTornado",
+		"GAMarakethWarriorAsalaBowTornadoShotImpact",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.4, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2400]
+	},
+}
+minions["Metadata/Monsters/GimpDogman/GimpDogman"] = {
+	name = "Subservant",
+	monsterTags = { "human", "humanoid", "red_blood", "Unarmed_onhit_audio", "very_slow_movement", },
+	life = 1,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 11,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 11,
+	spectreReservation = 32,
+	companionReservation = 30,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Cabaret (Map)",
+		"Den of Pleasure (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"DATTGimpDogmanLeapSlam",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.7, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2700]
+	},
+}
+minions["Metadata/Monsters/MamaMonster/MamaBaby"] = {
+	name = "Malevolent Newborn",
+	monsterTags = { "humanoid", "medium_movement", "red_blood", "Unarmed_onhit_audio", "undead", },
+	life = 0.3,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 0.3,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 6,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 29,
+	spectreReservation = 13,
+	companionReservation = 16.2,
+	monsterCategory = "Undead",
+	spawnLocation = {
+		"Slums of Theopolis (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GSMamaBabyExplode",
+	},
+	modList = {
+	},
+}
+minions["Metadata/Monsters/CountesDreamScriptureAngel/CountessDreamAngel"] = {
+	name = "Seraph of Blind Faith",
+	monsterTags = { "demon", "humanoid", "not_dex", "not_str", "red_blood", "Sword2H_onhit_audio", "very_slow_movement", },
+	life = 3,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.4,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 3,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 50,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 20,
+	spectreReservation = 113,
+	companionReservation = 51.9,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Oriana's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"GACountessDreamAngelSwordBlast",
+		"GTCountessDreamAngelHolyBeams",
+		"GSCountessDreamAngelHolyBeamSmall",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.7, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2700]
+	},
+}
+minions["Metadata/Monsters/FallenGods/FallenGodsSplit"] = {
+	name = "Forgotten Cloven",
+	monsterTags = { "demon", "fast_movement", "MonsterStab_onhit_audio", "red_blood", },
+	life = 1.5,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.43,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 45,
+	spectreReservation = 58,
+	companionReservation = 36.6,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Eternal Pantheon (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"EASFallenGodSplitLeft",
+		"EASFallenGodSplitRight",
+		"MeleeAtAnimationSpeedComboTEMP2",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3.2, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3200]
+	},
+}
+minions["Metadata/Monsters/Dominatrix/Dominatrix"] = {
+	name = "Twisted Mistress",
+	monsterTags = { "human", "humanoid", "red_blood", "Slice1HMetal_onhit_audio", "very_slow_movement", },
+	life = 1.5,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.5,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 30,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 15,
+	spectreReservation = 58,
+	companionReservation = 36.6,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Cabaret (Map)",
+		"Den of Pleasure (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"MeleeAtAnimationSpeedComboTEMP",
+	},
+	modList = {
+		-- MonsterMaimOnHitChance3 [maim_on_hit_% = 15]
+		mod("StunDuration", "OVERRIDE", 2.666, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2666]
+	},
+}
+minions["Metadata/Monsters/GladiatorsUndead/GladiatorUndead01/GladiatorHorn__"] = {
+	name = "Flamehorn Gladiator",
+	monsterTags = { "gladiator", "humanoid", "medium_movement", "not_int", "StaffWood_onhit_audio", "zombie", },
+	life = 1,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.25,
+	evasion = 0.2,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 9,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 34,
+	spectreReservation = 32,
+	companionReservation = 30,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"The Grand Arena (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"EGGladiatorFireBuffAllies",
+		"MeleeAtAnimationSpeed",
+		"GSGladiatorFireHorn",
+		"EASGladiatorHornBlow",
+		"EGGladiatorFireBuffAllies",
+		"MAASUndeadGladiatorFireHorn",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3.333, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3333]
+	},
+}
+minions["Metadata/Monsters/TwilightOrderExecratus/ExecratusExecutioner"] = {
+	name = "Execratus Executioner",
+	monsterTags = { "fast_movement", "human", "humanoid", "not_dex", "not_int", "red_blood", "Sword1H_onhit_audio", },
+	life = 2.5,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.5,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.5,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 46,
+	spectreReservation = 99,
+	companionReservation = 47.4,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Neglected Lighthouse (Map)",
+		"The Procession Hall (Act 5)",
+		"Found in Maps",
+		"Twilight Watchtower (Act 5)",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"MASExtraAttackDistance12",
+		"MASExtraAttackDistance6",
+		"DTTExecratusExecutionerDash",
+		"DTTExecratusExecutionerDash2",
+		"GAExecratusExecutionerDashSlam",
+		"MASExecratusCleave",
+		"MPSExecratusExecutionerHolyBlast",
+		"ExecratusExecutionerMeleeCombo",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.42, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2420]
+	},
+}
+minions["Metadata/Monsters/ChimeraCreature/ChimeraCreature"] = {
+	name = "Chained Chimera",
+	monsterTags = { "beast", "gladiator", "red_blood", "slow_movement", "Unarmed_onhit_audio", },
+	life = 2.8,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 75,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 50,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.52,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 25,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 26,
+	spectreReservation = 108,
+	companionReservation = 50.1,
+	monsterCategory = "Beast",
+	spawnLocation = {
+		"The Grand Arena (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"DTTChimeraCreatureFlameLeap",
+		"MPSChimeraCreatureFlakCannon",
+		"GSChimeraCreatureFlameLeapCone",
+		"GSChimeraCreatureFlakCannonExplosion",
+		"GAChimeraDownwardFlamebreath",
+		"GSChimeraDownwardFlamebreathNova",
+		"GSChimeraCreatureTailExplosion",
+		"MPSChimeraCreatureTailExplosion",
+		"GSChimeraCreatureTailExplosionImpact",
+		"GSChimeraCreatureTailExplosionImpactTerrain",
+		"TriggerIgniteOilGroundChimeraCreature",
+		"GSChimeraCreatureGasExplode",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.8, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2800]
+	},
+}
+minions["Metadata/Monsters/CactusMonster/CactusMonster"] = {
+	name = "Parasitic Cacti",
+	monsterTags = { "beast", "Stab1HMetal_onhit_audio", "very_slow_movement", },
+	life = 0.85,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = -30,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = -30,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 0.85,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 16,
+	spectreReservation = 28,
+	companionReservation = 27.6,
+	monsterCategory = "Beast",
+	spawnLocation = {
+		"Gardens of Cecilia (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GTCactusMonsterProjFront",
+		"GTCactusMonsterProjLeft",
+		"GTCactusMonsterProjRight",
+		"GPACactusSpikeShots",
+		"MPWCactusSpikeShots",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.166, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2166]
+	},
+}
+minions["Metadata/Monsters/Doryani/Colossus/ColossusDoryanisDream"] = {
+	name = "Foreboding Colossus",
+	monsterTags = { "construct", "demon", "Mace2HMetal_onhit_audio", "not_dex", "not_int", "red_blood", "very_slow_movement", },
+	life = 3.25,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.6,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 3.25,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 23,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 17,
+	spectreReservation = 121,
+	companionReservation = 54,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Doryani's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GADoryaniColossus",
+		"GTDoryaniColossusEyeBeams",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.3, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2300]
+	},
+}
+minions["Metadata/Monsters/Doryani/SocketedHead/SocketedHeadDoryanisDream_"] = {
+	name = "Restless Screamer",
+	monsterTags = { "construct", "demon", "medium_movement", "not_dex", "not_str", "red_blood", "Unarmed_onhit_audio", },
+	life = 1.4,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.12,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.4,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 30,
+	spectreReservation = 53,
+	companionReservation = 35.4,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Doryani's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"GSSocketedHeadDoryaniScreech",
+		"MMSSocketedHeadDoryaniBouncingLightning",
+		"SGLSocketedHeadDoryaniLaser",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.833, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2833]
+	},
+}
+minions["Metadata/Monsters/CorruptedNeedleback/BeastNeedleback"] = {
+	name = "Malignant Ridgeshell",
+	monsterTags = { "beast", "Beast_onhit_audio", "demon", "not_dex", "not_int", "red_blood", "slow_movement", },
+	life = 1.3,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.25,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.3,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 22,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 20,
+	spectreReservation = 47,
+	companionReservation = 34.2,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Domain of the Beast (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"MPANeedlebackBeastNova",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.6, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2600]
+	},
+}
+minions["Metadata/Monsters/LeagueHellscape/DemonFaction/BeastFlyingMageCreature"] = {
+	name = "Horned Bloodweaver",
+	monsterTags = { "demon", "humanoid", "medium_movement", "not_dex", "not_str", "red_blood", },
+	life = 1.75,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.33,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.75,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 37,
+	spectreReservation = 74,
+	companionReservation = 39.6,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Domain of the Beast (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MPSBeastFlyingMageCreatureBasicProjectile",
+		"GSBeastFlyingMageUpheaval",
+		"EASFlyingMageCreatureBeam",
+		"GSFlyingMageCreatureBeam",
+		"GTFlyingMageCreatureUpheaval",
+		"GTFlyingMageCreatureUpheavalReverse",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.833, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2833]
+	},
+}
+minions["Metadata/Monsters/TheScientist4/Scientist4_"] = {
+	name = "Gemling Sniper",
+	monsterTags = { "Arrow_onhit_audio", "fast_movement", "human", "humanoid", "not_int", "not_str", "red_blood", "templar", },
+	life = 1.7,
+	baseDamageIgnoresAttackSpeed = true,
+	evasion = 0.35,
+	fireResist = 0,
+	coldResist = 30,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 30,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.7,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 62,
+	accuracy = 1,
+	critChance = 5,
+	weaponType1 = "Bow",
+	baseMovementSpeed = 46,
+	spectreReservation = 71,
+	companionReservation = 39,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Estate of the High Templar (Act 5)",
+		"Fallen Estates (Act 5)",
+		"Garrisoned Estate (Act 5)",
+		"Gemling Sanctum (Map)",
+		"Guarded Manse (Map)",
+		"Heretical Temple (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MPWScientist4IceShot",
+		"SSMScientist4IceWall",
+		"GTScientist4IceWall",
+		"MPWScientist4Snipe",
+		"EDSScientist4IceWall",
+		"GAScientist4IceWallShatter",
+		"EGScientist4WallExplode",
+		"GTScientist4IceWallLinear",
+		"GAScientist4IceShotShards",
+		"GAScientist4IceShotShardsWall",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.433, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2433]
+	},
+}
+minions["Metadata/Monsters/TheLieutenantMage/TheLieutenantMage_"] = {
+	name = "Gemling Mage",
+	monsterTags = { "cultist", "human", "humanoid", "not_dex", "not_str", "red_blood", "StaffMetal_onhit_audio", "very_slow_movement", },
+	life = 2.25,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.66,
+	fireResist = 30,
+	coldResist = 30,
+	lightningResist = 30,
+	chaosResist = 0,
+	companionFireResist = 30,
+	companionColdResist = 30,
+	companionLightningResist = 30,
+	companionChaosResist = 0,
+	damage = 2.25,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 15,
+	spectreReservation = 91,
+	companionReservation = 45,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Estate Hideout (Map)",
+		"Estate of the High Templar (Act 5)",
+		"Garrisoned Estate (Act 5)",
+		"Gemling Sanctum (Map)",
+		"Heretical Temple (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"EASVoidMageArmageddonBrand",
+		"GSVoidMageArmageddonBrandTrigger",
+		"VoidMageElementalWeakness",
+		"GSVoidMageLightningSlam",
+		"MPSVoidMageFrostbolt",
+		"VoidMageSoulRend",
+		"GTLieutenantMageFireStorm",
+		"GSLieutenantMageFireStorm",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.133, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2133]
+	},
+}
+minions["Metadata/Monsters/LeagueHellscape/DemonFaction/HellscapeDemonBoss_Beast"] = {
+	name = "Dread Abomination",
+	monsterTags = { "beast", "Beast_onhit_audio", "cannot_be_monolith", "demon", "not_dex", "not_int", "red_blood", "very_fast_movement", },
+	life = 2.75,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.7,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.75,
+	damageSpread = 0.2,
+	attackTime = 2.25,
+	attackRange = 24,
+	accuracy = 1,
+	critChance = 5,
+	weaponType1 = "Two Hand Axe",
+	baseMovementSpeed = 55,
+	spectreReservation = 106,
+	companionReservation = 49.5,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Domain of the Beast (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"GAHellscapeDemonBeastMelee",
+		"MPSBeastHellscapeDemonBossSpray",
+		"EAAHellscapeDemonBeastFissureSlam",
+		"GAHellscapeDemonBeastFissureSlam",
+		"GAHellscapeDemonBeastFissureDamage",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 5.033, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 5033]
+	},
+}
+minions["Metadata/Monsters/AsalaCentaur"] = {
+	name = "Bestial Worshipper",
+	monsterTags = { "demon", "fast_movement", "red_blood", "Sword1H_onhit_audio", },
+	life = 2.25,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.25,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 17,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 38,
+	spectreReservation = 91,
+	companionReservation = 45,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GAAsalaCentaurLacerate",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.5, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2500]
+	},
+}
+minions["Metadata/Monsters/SpectacularDemonBeast"] = {
+	name = "Aperture of Nightmare",
+	monsterTags = { "beast", "Beast_onhit_audio", "demon", "not_dex", "not_int", "red_blood", "very_slow_movement", },
+	life = 2.75,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.4,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.75,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 16,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 12,
+	spectreReservation = 106,
+	companionReservation = 49.5,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Domain of the Beast (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"MAASSpectacularDemonBeastSweepSlam",
+		"GASpectacularDemonBeastSlam",
+		"EASSpectacularDemonBeastEyeBlast",
+		"GSSpectacularDemonBeastEyeBlastAoE",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.5, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2500]
+	},
+}
+minions["Metadata/Monsters/CyclopsSpiderBoss/CyclopsSpiderBeast"] = {
+	name = "Wicked Amalgam",
+	monsterTags = { "Beast_onhit_audio", "demon", "not_dex", "not_int", "red_blood", "slow_movement", "spider", },
+	life = 2.5,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.5,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.5,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 25,
+	spectreReservation = 99,
+	companionReservation = 47.4,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Corrupted Expanse (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeedComboTEMP",
+		"DTTCyclopsSpiderBeast",
+		"GACyclopsSpiderBeastLeap",
+		"GACyclopsSpiderBeastSlam",
+		"GACyclopsSpiderBeastUpheaval",
+		"EAACyclopsSpiderBeastUpheaval",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.666, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2666]
+	},
+}
+minions["Metadata/Monsters/Overmind/FleshOvermind"] = {
+	name = "Tangible Impulse",
+	monsterTags = { "demon", "not_dex", "not_str", "red_blood", "slow_movement", },
+	life = 2.75,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.4,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.75,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 35,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 27,
+	spectreReservation = 106,
+	companionReservation = 49.5,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Nexus of Nightmare (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"GAFleshOvermindMeleeImpact",
+		"TBFleshOvermindEyeBlast",
+		"GSFleshOvermindEyeBlastExplosion",
+		"EASFleshOvermindEyeBlast",
+		"GSFleshOvermindEyeBlastBeamDamage",
+		"MDFleshOvermindChargeBeam",
+		"GSFleshOvermindChargeBeamImpact",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3000]
+	},
+}
+minions["Metadata/Monsters/GorillaDemon/GorillaDemon"] = {
+	name = "Primitive Instinct",
+	monsterTags = { "beast", "Beast_onhit_audio", "demon", "not_dex", "not_int", "red_blood", "slow_movement", },
+	life = 2,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.5,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 25,
+	spectreReservation = 84,
+	companionReservation = 42.3,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Nexus of Nightmare (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GAGorillaDemonSunder",
+		"GAGorillaDemonLeapImpact",
+		"DTTGorillaDemonLeapSlam",
+		"EASGorillaDemonBuff",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.933, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2933]
+	},
+}
+minions["Metadata/Monsters/CountesHands/CountessHands1"] = {
+	name = "Hands of the Forsaken",
+	monsterTags = { "demon", "not_str", "slow_movement", "SpearMetal_onhit_audio", },
+	life = 1.1,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.06,
+	evasion = 0.2,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.1,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 24,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 28,
+	spectreReservation = 37,
+	companionReservation = 31.2,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Oriana's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GACountessHands1SpearSlam",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.033, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2033]
+	},
+}
+minions["Metadata/Monsters/SewersMonsterCockroach/SewerCockroach"] = {
+	name = "Giant Cockroach",
+	monsterTags = { "fast_movement", "insect", "not_int", "not_str", "Slice1HMetal_onhit_audio", },
+	life = 0.7,
+	baseDamageIgnoresAttackSpeed = true,
+	evasion = 0.25,
+	fireResist = -30,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = -30,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 0.7,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 10,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 41,
+	spectreReservation = 24,
+	companionReservation = 24.9,
+	spawnLocation = {
+		"Septic (Map)",
+		"The Cisterns (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeedChaos",
+		"WalkEmergeSewerCockroach",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 1.9, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 1900]
+	},
+}
+minions["Metadata/Monsters/CockroachMan/CockroachMan"] = {
+	name = "Ghastly Imitator",
+	monsterTags = { "humanoid", "insect", "medium_movement", "Sword1H_onhit_audio", },
+	life = 2,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.6,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 15,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 35,
+	spectreReservation = 84,
+	companionReservation = 42.3,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Septic (Map)",
+		"The Cisterns (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeedComboTEMP",
+		"MASExtraAttackDistance6",
+		"TCCockroachManCharge",
+		"GSCockroachManBugRelease",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.666, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2666]
+	},
+}
+minions["Metadata/Monsters/TheScientist2/Scientist2_"] = {
+	name = "Gemling Militant",
+	monsterTags = { "fast_movement", "human", "humanoid", "not_dex", "not_int", "red_blood", "Sword1H_onhit_audio", "templar", },
+	life = 1.4,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.17,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.4,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 13,
+	accuracy = 1,
+	critChance = 5,
+	weaponType1 = "Dagger",
+	baseMovementSpeed = 48,
+	spectreReservation = 53,
+	companionReservation = 35.4,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Estate Hideout (Map)",
+		"Estate of the High Templar (Act 5)",
+		"Fallen Estates (Act 5)",
+		"Garrisoned Estate (Act 5)",
+		"Gemling Sanctum (Map)",
+		"Guarded Manse (Map)",
+		"Heretical Temple (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"GAGemlingSwordsmanCleave",
+		"GAGemlingSwordsmanPuncture",
+		"GAGemlingSwordsmanSwordSlash",
+		"GAGemlingSwordsmanCleave2",
+		"MeleeAtAnimationSpeedComboTEMP",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.333, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2333]
+	},
+}
+minions["Metadata/Monsters/TheLieutenantBrute/LieutenantBrute_"] = {
+	name = "Gemling Lieutenant",
+	monsterTags = { "human", "humanoid", "not_dex", "not_int", "red_blood", "slow_movement", "Sword1H_onhit_audio", "templar", },
+	life = 2.25,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.66,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.25,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 18,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 22,
+	spectreReservation = 91,
+	companionReservation = 45,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Domicile (Map)",
+		"Estate of the High Templar (Act 5)",
+		"Fallen Estates (Act 5)",
+		"Garrisoned Estate (Act 5)",
+		"Gemling Sanctum (Map)",
+		"Heretical Temple (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"LieutenantBruteShieldCrushMain",
+		"LieutenantBruteShieldCrushSecondaryLeft",
+		"LieutenantBruteShieldCrushSecondaryRight",
+		"TCLieutenantBruteCharge",
+		"GTLieutenantBruteChargeSlam",
+		"GALieutenantBruteSunder",
+		"GALieutenantBruteShieldCrushLong",
+		"EASLieutenantBruteShieldCrushMain",
+	},
+	modList = {
+		mod("BlockChance", "BASE", 20, 0, 0), -- MonsterAttackBlock30Bypass20 [monster_base_block_% = 20]
+		mod("BlockEffect", "BASE", 10, 0, 0), -- MonsterAttackBlock30Bypass20 [base_block_%_damage_taken = 10]
+		mod("StunDuration", "OVERRIDE", 3.166, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3166]
+	},
+}
+minions["Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderAssassin"] = {
+	name = "Twilight Order Assassin",
+	monsterTags = { "fast_movement", "human", "humanoid", "not_int", "not_str", "red_blood", "Unarmed_onhit_audio", },
+	life = 1.15,
+	baseDamageIgnoresAttackSpeed = true,
+	evasion = 0.5,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.27,
+	damageSpread = 0.2,
+	attackTime = 2.25,
+	attackRange = 7,
+	accuracy = 1,
+	critChance = 8,
+	weaponType1 = "Dagger",
+	baseMovementSpeed = 41,
+	spectreReservation = 39,
+	companionReservation = 32.1,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Noble Terraces (Act 5)",
+		"Oriath Harbour (Act 5)",
+		"Square of the Saviour (Act 5)",
+		"The Procession Hall (Act 5)",
+		"Found in Maps",
+		"Twilight Watchtower (Act 5)",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeedComboTEMP",
+		"TwilightDodgeLeft",
+		"TwilightDodgeRight",
+		"TwilightDodgeBack",
+		"TwilightTeleport",
+		"MPWTwilightShurikenSpin",
+		"MPWTwilightShurikenStraight",
+		"GATwilightAssassinReave",
+		"GATwilightAssassinTeleport",
+		"GATwilightOrderAssassinCloneDamage",
+		"GATwilightOrderAssassinCloneAttack",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3.333, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3333]
+	},
+}
+minions["Metadata/Monsters/GinsengBabies/GinsengBabySmall"] = {
+	name = "Rootmaw Bulb",
+	monsterTags = { "beast", "medium_movement", "Unarmed_onhit_audio", },
+	life = 0.65,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = -30,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = -30,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 0.65,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 15,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 32,
+	spectreReservation = 23,
+	companionReservation = 24,
+	monsterCategory = "Beast",
+	spawnLocation = {
+		"Gardens of Cecilia (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"WalkEmergeGinseng",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.4, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2400]
+	},
+}
+minions["Metadata/Monsters/JadeWomanCaster/JadeWomanHalberd"] = {
+	name = "Preserved Warmaster",
+	monsterTags = { "human", "humanoid", "karui", "medium_movement", "not_dex", "not_int", "Sword2H_onhit_audio", },
+	life = 2.75,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.5,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.75,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 11,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 32,
+	spectreReservation = 106,
+	companionReservation = 49.5,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Morukoa Castle",
+		"Tavakai's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GAJadeWomanHalberdStab",
+		"GAJadeWomanFlipSlam",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.2, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2200]
+	},
+}
+minions["Metadata/Monsters/GladiatorPitbullRemake/GladiatorPitbull"] = {
+	name = "Pit Hound",
+	monsterTags = { "beast", "fast_movement", "gladiator", "humanoid", "not_dex", "not_int", "red_blood", "Unarmed_onhit_audio", "zombie", },
+	life = 1.3,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.3,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.3,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 17,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 38,
+	spectreReservation = 47,
+	companionReservation = 34.2,
+	monsterCategory = "Beast",
+	spawnLocation = {
+		"Amphitheatre (Map)",
+		"Circuit (Map)",
+		"The Grand Arena (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"TCGladiatorPitbull",
+		"GAGladiatorPitbullComboSlam",
+		"GladiatorPitbullHeadbutt",
+		"GladiatorPitbullComboAttack",
+		"EASGladiatorPitbullSandToss",
+		"EGGladiatorPitbullSandToss",
+		"GAGladiatorPitbullLungeSlam",
+		"GAGladiatorPitbullSandToss",
+		"GAPitbullDashDamage",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.5, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2500]
+	},
+}
+minions["Metadata/Monsters/VirginMother/VirginMother"] = {
+	name = "Mother of Utopia",
+	monsterTags = { "demon", "fast_movement", "humanoid", "not_dex", "not_str", "red_blood", },
+	life = 2.25,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.3,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.25,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 16,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 41,
+	spectreReservation = 91,
+	companionReservation = 45,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Oriana's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"MeleeAtAnimationSpeedComboTEMP",
+		"MPSVirginMotherBasicProjectile",
+		"GSVirginMotherGlassGroundExplode",
+		"VirginMotherTeleport",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3000]
+	},
+}
+minions["Metadata/Monsters/MarakethWarriors/MarakethWarriorSquare_LandmarkAlly"] = {
+	name = "Maraketh Warrior",
+	monsterTags = { "fast_movement", "human", "humanoid", "red_blood", "Slice1HMetal_onhit_audio", },
+	life = 0.41,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.35,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 9,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 46,
+	spectreReservation = 50,
+	companionReservation = 34.8,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+	},
+	skillList = {
+		"MeleeAtAnimationSpeedComboTEMP",
+		"MPWMarakethWarriorBowAttack",
+	},
+	modList = {
+		-- IsTikiTotem [is_tiki_totem = 1]
+	},
+}
+minions["Metadata/Monsters/MarakethWarriors/MarakethWarriorClaws_"] = {
+	name = "Maraketh Assassin",
+	monsterTags = { "fast_movement", "human", "humanoid", "not_int", "not_str", "red_blood", "Slice1HMetal_onhit_audio", },
+	life = 1.35,
+	baseDamageIgnoresAttackSpeed = true,
+	evasion = 0.5,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.35,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 9,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 46,
+	spectreReservation = 50,
+	companionReservation = 34.8,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeedComboTEMP",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.466, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2466]
+	},
+}
+minions["Metadata/Monsters/Doryani/FloatingSeedpod/FloatingSeedpodDoryanisDream"] = {
+	name = "Gleaming Delusion",
+	monsterTags = { "construct", "demon", "fast_movement", "medium_movement", "not_dex", "not_str", "red_blood", "Unarmed_onhit_audio", },
+	life = 1,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.12,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 30,
+	spectreReservation = 32,
+	companionReservation = 30,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Doryani's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"GPSSeedpodProjectile",
+		"MPSSeedpodDoryaniLightningBeam",
+		"EASSeedpodDoryaniBuff",
+		"TBSeedpodDoryaniBuffBeam",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3000]
+	},
+}
+minions["Metadata/Monsters/TheScientists5/Scientist5_"] = {
+	name = "Gemling Shieldbearer",
+	monsterTags = { "human", "humanoid", "not_dex", "not_int", "red_blood", "Sword1H_onhit_audio", "templar", "very_fast_movement", },
+	life = 1.7,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.35,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.7,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 18,
+	accuracy = 1,
+	critChance = 5,
+	weaponType1 = "One Hand Sword",
+	baseMovementSpeed = 49,
+	spectreReservation = 71,
+	companionReservation = 39,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Domicile (Map)",
+		"Estate of the High Templar (Act 5)",
+		"Fallen Estates (Act 5)",
+		"Garrisoned Estate (Act 5)",
+		"Guarded Manse (Map)",
+		"Heretical Temple (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GSScientist5ShieldBurst",
+		"GAScientist5SwordBurst",
+		"EASScientist5ShieldBuff",
+	},
+	modList = {
+		mod("BlockChance", "BASE", 40, 0, 0), -- MonsterAttackBlock40Bypass20 [monster_base_block_% = 40]
+		mod("BlockEffect", "BASE", 20, 0, 0), -- MonsterAttackBlock40Bypass20 [base_block_%_damage_taken = 20]
+		mod("StunDuration", "OVERRIDE", 3, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3000]
+	},
+}
+minions["Metadata/Monsters/TwilightOrderExecratus/ExecratusAlchemist"] = {
+	name = "Execratus Poisoner",
+	monsterTags = { "cultist", "human", "humanoid", "medium_movement", "not_dex", "not_str", "red_blood", "Unarmed_onhit_audio", },
+	life = 2,
+	baseDamageIgnoresAttackSpeed = true,
+	energyShield = 0.2,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 32,
+	spectreReservation = 84,
+	companionReservation = 42.3,
+	monsterCategory = "Humanoid",
+	spawnLocation = {
+		"Square of the Saviour (Act 5)",
+		"The Procession Hall (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MPSExecratusAlchemistFlask1",
+		"MPSExecratusAlchemistFlask2",
+		"CGEExecratusAlchemistGround1",
+		"CGEExecratusAlchemistGround2",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.5, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2500]
+	},
+}
+minions["Metadata/Monsters/RamGiant/Oriath/OriathPirateBehemoth_"] = {
+	name = "Decrepit Roustabout",
+	monsterTags = { "allows_inc_aoe", "giant", "human", "humanoid", "large_model", "melee", "MonsterBlunt_onhit_audio", "not_dex", "not_int", "physical_affinity", "undead", "very_slow_movement", "zombie", },
+	life = 2.5,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.42,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.5,
+	damageSpread = 0.2,
+	attackTime = 0,
+	attackRange = 14,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 12,
+	spectreReservation = 99,
+	companionReservation = 47.4,
+	monsterCategory = "Undead",
+	spawnLocation = {
+		"Docks (Map)",
+		"Oriath Harbour (Act 5)",
+		"Found in Maps",
+		"Wharf (Map)",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"GAPirateBehemothSlam",
+	},
+	modList = {
+		-- IsTikiTotem [is_tiki_totem = 1]
+		-- set_use_melee_pattern_range [set_use_melee_pattern_range = 0]
+		mod("StunDuration", "OVERRIDE", 3.4, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3400]
+	},
+}
+minions["Metadata/Monsters/KaruiHookDancer"] = {
+	name = "Carved Hook Dancer",
+	monsterTags = { "Axe1HMetal_onhit_audio", "construct", "fast_movement", "humanoid", "karui", "not_dex", "not_int", },
+	life = 1.25,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.3,
+	fireResist = -30,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = -30,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.25,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 11,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 42,
+	spectreReservation = 44,
+	companionReservation = 33.3,
+	monsterCategory = "Construct",
+	spawnLocation = {
+		"Tavakai's Dream (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"MAASHookDancerCombo",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.366, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2366]
+	},
+}
+minions["Metadata/Monsters/CarnivorousPlantEater/CarnivorousPlantEater_"] = {
+	name = "Carnivorous Thorns",
+	monsterTags = { "beast", "not_dex", "not_int", "Stab1HMetal_onhit_audio", "very_slow_movement", },
+	life = 2.65,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.6,
+	fireResist = -30,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = -30,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 2.65,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 28,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 20,
+	spectreReservation = 103,
+	companionReservation = 48.6,
+	monsterCategory = "Beast",
+	spawnLocation = {
+		"Gardens of Cecilia (Act 5)",
+		"Heretical Temple (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"EASCarnivorousPlantPath",
+		"EASCarnivorousPlantSummonVines",
+		"CarnivorousPlantOrbProjectileFire",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3000]
+	},
+}
+minions["Metadata/Monsters/TumourMonsters/Spiders/TumourSpiderBeast"] = {
+	name = "Boneflesh Crawler",
+	monsterTags = { "demon", "medium_movement", "red_blood", "Slice1HMetal_onhit_audio", "spider", },
+	life = 1.15,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.15,
+	damageSpread = 0.2,
+	attackTime = 0,
+	attackRange = 11,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 33,
+	spectreReservation = 39,
+	companionReservation = 32.1,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Corrupted Expanse (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"DTTTumourSpiderLeap",
+		"GABeastTumourSpiderLeap",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2.35, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2350]
+	},
+}
+minions["Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleBeast"] = {
+	name = "Beastskin Skitterer",
+	monsterTags = { "beast", "demon", "insect", "medium_movement", "MonsterStab_onhit_audio", "red_blood", },
+	life = 0.7,
+	baseDamageIgnoresAttackSpeed = true,
+	fireResist = 0,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 0.7,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 2,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 31,
+	spectreReservation = 24,
+	companionReservation = 24.9,
+	monsterCategory = "Demon",
+	spawnLocation = {
+		"Domain of the Beast (Act 6)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 2, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 2000]
+	},
+}
+minions["Metadata/Monsters/AntCarrierMonster/attachments/AntRoach"] = {
+	name = "Ant Roach",
+	monsterTags = { "beast", "insect", "not_int", "not_str", "slow_movement", "Stab1HMetal_onhit_audio", },
+	life = 0.45,
+	baseDamageIgnoresAttackSpeed = true,
+	evasion = 0.8,
+	fireResist = -30,
+	coldResist = 0,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = -30,
+	companionColdResist = 0,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 0.45,
+	damageSpread = 0.2,
+	attackTime = 1.5,
+	attackRange = 4,
+	accuracy = 1,
+	critChance = 6,
+	baseMovementSpeed = 28,
+	spectreReservation = 17,
+	companionReservation = 20.1,
+	monsterCategory = "Beast",
+	spawnLocation = {
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 1, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 1000]
+	},
+}
+minions["Metadata/Monsters/CerberusCreature/CerberusCreature"] = {
+	name = "Ravenous Cerberus",
+	monsterTags = { "beast", "Beast_onhit_audio", "mammal_beast", "not_dex", "not_int", "red_blood", "very_slow_movement", },
+	life = 1.8,
+	baseDamageIgnoresAttackSpeed = true,
+	armour = 0.25,
+	fireResist = 0,
+	coldResist = 30,
+	lightningResist = 0,
+	chaosResist = 0,
+	companionFireResist = 0,
+	companionColdResist = 30,
+	companionLightningResist = 0,
+	companionChaosResist = 0,
+	damage = 1.8,
+	damageSpread = 0.2,
+	attackTime = 1.605,
+	attackRange = 20,
+	accuracy = 1,
+	critChance = 5,
+	baseMovementSpeed = 14,
+	spectreReservation = 77,
+	companionReservation = 40.2,
+	monsterCategory = "Beast",
+	spawnLocation = {
+		"The Grand Arena (Act 5)",
+		"Found in Maps",
+	},
+	skillList = {
+		"MeleeAtAnimationSpeed",
+		"EASCerberusDash",
+		"CerberusCreatureMeleeCombo",
+		"GACerberusDoubleHowl",
+		"GACerberusCreatureLeapDamage",
+	},
+	modList = {
+		mod("StunDuration", "OVERRIDE", 3.666, 0, 0), -- set_base_heavy_stun_duration_ms [set_base_heavy_stun_duration_ms = 3666]
 	},
 }
 			    return minions
