@@ -409,8 +409,10 @@ local function calcCrossbowAmmoStats(actor, activeSkill)
 					activeSkill.skillModList:ReplaceMod(mod.name, mod.type, mod.value, mod.source)
 				end
 			end
+			-- 1.0 skill data puts the cost on the firing skill and none on the ammo skill: keep the firing skill's own cost then
+			local ammoCost = skill.activeEffect.grantedEffectLevel.cost
 			local ammoSkillStats = {
-				cost = skill.activeEffect.grantedEffectLevel.cost,
+				cost = (ammoCost and next(ammoCost)) and ammoCost or activeSkill.activeEffect.grantedEffectLevel.cost,
 				boltCount = activeSkill.skillModList:Sum("BASE", activeSkill.skillCfg, "CrossbowBoltCount"),
 				reloadTime = calcCrossbowReloadTime(actor.weaponData1,  activeSkill)
 			}
