@@ -8454,7 +8454,6 @@ skills["MeleeAtAnimationSpeedBoss"] = {
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "skill_stat_descriptions",
 			baseFlags = {
-				area = true,
 				attack = true, -- Attack type without Spell or NonWeaponAttack
 				melee = true, -- melee attack type or stat, and not a projectile
 			},

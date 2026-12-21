@@ -1251,7 +1251,7 @@ statMap = {
 
 #skill MeleeAtAnimationSpeedBoss
 #set MeleeAtAnimationSpeedComboTEMP
-#flags auto area
+#flags auto
 #mods
 #skillEnd
 

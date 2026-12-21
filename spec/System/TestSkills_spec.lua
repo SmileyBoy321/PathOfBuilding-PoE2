@@ -1094,6 +1094,27 @@ describe("TestSkills", function()
 		assert.are.equals(3, grenadeDpsMultiplier("\nMultishot II 1/0  1", 5))
 	end)
 
+	it("does not count area damage on the boss basic attack, which has no Area type", function()
+		local function quadrillaDps(supports)
+			newBuild()
+			build.skillsTab:PasteSocketGroup("Spectre: Quadrilla Sergeant 20/0  1" .. supports)
+			local gem = build.skillsTab.socketGroupList[1].gemList[1]
+			local minionId = "Metadata/Monsters/LeagueIncursionNew/MiniBosses/SoulCoreQuadrillaBoss/SoulCoreQuadrillaMinion"
+			table.insert(build.spectreList, minionId)
+			gem.skillMinion = minionId
+			gem.skillMinionCalcs = minionId
+			gem.skillMinionSkill = 1
+			gem.skillMinionSkillCalcs = 1
+			build.buildFlag = true
+			runCallback("OnFrame")
+			assert.are.equals("MeleeAtAnimationSpeedBoss", build.calcsTab.mainEnv.minion.mainSkill.activeEffect.grantedEffect.id)
+			return build.calcsTab.mainOutput.Minion.TotalDPS
+		end
+		local base = quadrillaDps("")
+		assert.is_true(base > 0)
+		assert.are.equals(base, quadrillaDps("\nConcentrated Area 1/0  1"))
+	end)
+
 	it("uses selected companion names in skill displays", function()
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Abomination 20/0  1")
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Moray 20/0  1")
