@@ -1650,4 +1650,3253 @@ statMap = {
 #flags auto -area
 #mods
 #skillEnd
+
+#skill BearerOfPenitenceSlam Bearer Of Penitence Slam
+#set BearerOfPenitenceSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam2 Bearer Of Penitence Slam 2
+#set BearerOfPenitenceSlam2
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam3 Bearer Of Penitence Slam 3
+#set BearerOfPenitenceSlam3
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam4 Bearer Of Penitence Slam 4
+#set BearerOfPenitenceSlam4
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam5 Bearer Of Penitence Slam 5
+#set BearerOfPenitenceSlam5
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam6 Bearer Of Penitence Slam 6
+#set BearerOfPenitenceSlam6
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam7 Bearer Of Penitence Slam 7
+#set BearerOfPenitenceSlam7
+#flags auto
+#mods
+#skillEnd
+
+#skill BearerOfPenitenceSlam8 Bearer Of Penitence Slam 8
+#set BearerOfPenitenceSlam8
+#flags auto
+#mods
+#skillEnd
+
+#skill BloodFeverBoarCharge Table Charge
+#set BloodFeverBoarCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill BloodFeverBoarChargeTopple Table Charge
+#set BloodFeverBoarChargeTopple
+#flags auto
+#mods
+#skillEnd
+
+#skill BogCorpseVolatileExplosion Bog Corpse Volatile Explosion
+#set BogCorpseVolatileExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill BoneCultistShieldCharge Shield Charge
+#set BoneCultistShieldCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill BrambleHulkSlam Bramble Hulk Slam
+#set BrambleHulkSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill BrambleHulkSlamLeap Dash
+#set BrambleHulkSlamLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill BrambleHulkSlamTriggered Bramble Hulk Slam Triggered
+#set BrambleHulkSlamTriggered
+#flags auto
+#mods
+#skillEnd
+
+#skill BrambleRhoaTableCharge Table Charge
+#set BrambleRhoaTableCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill BreachLunarisChaosSpark Breach Lunaris Chaos Spark
+#set BreachLunarisChaosSpark
+#flags auto
+#mods
+#skillEnd
+
+#skill BurdenedWretchSlamCloseRange Burdened Wretch Slam Close Range
+#set BurdenedWretchSlamCloseRange
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEAbyssLivingBloodGround Abyss Living Blood Ground
+#set CGEAbyssLivingBloodGround
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEAbyssSerpentColdDOT Abyss Serpent Cold DOT
+#set CGEAbyssSerpentColdDOT
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEBloodBatherFireGround Blood Bather Fire Ground
+#set CGEBloodBatherFireGround
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEBloodFeverBloaterPustules Blood Fever Bloater Pustules
+#set CGEBloodFeverBloaterPustules
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEBloodfeverKaruiFast Bloodfever Karui Fast
+#set CGEBloodfeverKaruiFast
+#flags auto
+#mods
+#skillEnd
+
+#skill CGECannibalShamanSwampGround Cannibal Shaman Swamp Ground
+#set CGECannibalShamanSwampGround
+#flags auto
+#mods
+#skillEnd
+
+#skill CGECenobiteMushroomCloud Cenobite Mushroom Cloud
+#set CGECenobiteMushroomCloud
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEIllFatedCausticPollen Ill Fated Caustic Pollen
+#set CGEIllFatedCausticPollen
+#flags auto
+#mods
+#skillEnd
+
+#skill CGELegionaireCausticGround Legionaire Caustic Ground
+#set CGELegionaireCausticGround
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEQuillCrabTropicalChill Quill Crab Tropical Chill
+#set CGEQuillCrabTropicalChill
+#flags auto
+#mods
+#skillEnd
+
+#skill CGERiverTaniwhaPoisonGround River Taniwha Poison Ground
+#set CGERiverTaniwhaPoisonGround
+#flags auto
+#mods
+#skillEnd
+
+#skill CGESpittingSnakeCaustic Spitting Snake Caustic
+#set CGESpittingSnakeCaustic
+#flags auto
+#mods
+#skillEnd
+
+#skill CGETrenchHagVortex Trench Hag Vortex
+#set CGETrenchHagVortex
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEVaalHumanoidCannonNapalm Vaal Humanoid Cannon Napalm
+#set CGEVaalHumanoidCannonNapalm
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEVaalHumanoidCannonNapalmSmall Vaal Humanoid Cannon Napalm Small
+#set CGEVaalHumanoidCannonNapalmSmall
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEVaalZealotBloodGround Vaal Zealot Blood Ground
+#set CGEVaalZealotBloodGround
+#flags auto
+#mods
+#skillEnd
+
+#skill CGEVultureRegurgGasCloud Vulture Regurg Gas Cloud
+#set CGEVultureRegurgGasCloud
+#flags auto
+#mods
+#skillEnd
+
+#skill CoffinWretchBabySoulrend2 Coffin Wretch Baby Soulrend 2
+#set CoffinWretchBabySoulrend2
+#flags auto
+#mods
+#skillEnd
+
+#skill CorpseWheelCharge Shield Charge
+#set CorpseWheelCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpear Courtesan Blood Spear
+#set CourtesanBloodSpear
+#flags auto
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpear2 Courtesan Blood Spear 2
+#set CourtesanBloodSpear2
+#flags auto
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpear3 Courtesan Blood Spear 3
+#set CourtesanBloodSpear3
+#flags auto
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpearAreaOfEffect Courtesan Blood Spear Area Of Effect
+#set CourtesanBloodSpearAreaOfEffect
+#flags auto
+#mods
+#skillEnd
+
+#skill CrowScarecrowCrows Crow Scarecrow Crows
+#set CrowScarecrowCrows
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTArmadilloDemonRolling Dash
+#set DTTArmadilloDemonRolling
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTCragLeaperLeap Dash
+#set DTTCragLeaperLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTKaruiBloodFever2HLeap Dash
+#set DTTKaruiBloodFever2HLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTSabreSpiderLeap Dash
+#set DTTSabreSpiderLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTScarecrowLeap Dash
+#set DTTScarecrowLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTSoulCoreQuadrillaCommandoRoll Basic Attack
+#set DTTSoulCoreQuadrillaCommandoRoll
+#flags auto
+#mods
+#skillEnd
+
+#skill DTTSpearfisherEngage Dash
+#set DTTSpearfisherEngage
+#flags auto
+#mods
+#skillEnd
+
+#skill DeceleratingProjectileSerpentClan Decelerating Projectile Serpent Clan
+#set DeceleratingProjectileSerpentClan
+#flags auto
+#mods
+#skillEnd
+
+#skill DemonHulkSlam Demon Hulk Slam
+#set DemonHulkSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill DemonHulkSlamTriggered Demon Hulk Slam Triggered
+#set DemonHulkSlamTriggered
+#flags auto
+#mods
+#skillEnd
+
+#skill DuneLurkerShieldCharge Table Charge
+#set DuneLurkerShieldCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAAbyssCorpseStrideSlams Abyss Corpse Stride Slams
+#set EAAAbyssCorpseStrideSlams
+#flags auto
+#mods
+#skillEnd
+
+#skill EAABreachEliteHellscapeStabbyStab Breach Elite Hellscape Stabby Stab
+#set EAABreachEliteHellscapeStabbyStab
+#flags auto
+#mods
+#skillEnd
+
+#skill EAACountsGuardRangedBarrage Counts Guard Ranged Barrage
+#set EAACountsGuardRangedBarrage
+#flags auto
+#mods
+#skillEnd
+
+#skill EAADuneLurkerRoll Dune Lurker Roll
+#set EAADuneLurkerRoll
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAFarudinSpearThrow Farudin Spear Throw
+#set EAAFarudinSpearThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAHarvestSpiderLacerate Harvest Spider Lacerate
+#set EAAHarvestSpiderLacerate
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAMutewindBanditExecutionerSweep Mutewind Bandit Executioner Sweep
+#set EAAMutewindBanditExecutionerSweep
+#flags auto
+#mods
+#skillEnd
+
+#skill EAASaltGolemSlamRuckus Salt Golem Slam Ruckus
+#set EAASaltGolemSlamRuckus
+#flags auto
+#mods
+#skillEnd
+
+#skill EAASoulCoreQuadrillaBossCleaveLeft Basic Attack
+#set EAASoulCoreQuadrillaBossCleaveLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill EAASoulCoreQuadrillaBossCleaveRight Basic Attack
+#set EAASoulCoreQuadrillaBossCleaveRight
+#flags auto
+#mods
+#skillEnd
+
+#skill EAASoulCoreQuadrillaBossSlam Soul Core Quadrilla Boss Slam
+#set EAASoulCoreQuadrillaBossSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill EAASoulCoreQuadrillaBossSpin Basic Attack
+#set EAASoulCoreQuadrillaBossSpin
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAVaalGoliathLivingDestabiliser Vaal Goliath Living Destabiliser
+#set EAAVaalGoliathLivingDestabiliser
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAVaalGuardClawRollLeft Vaal Guard Claw Roll Left
+#set EAAVaalGuardClawRollLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill EAAVaalGuardClawRollRight Vaal Guard Claw Roll Right
+#set EAAVaalGuardClawRollRight
+#flags auto
+#mods
+#skillEnd
+
+#skill EASDuneLurkerArmStab Dune Lurker Arm Stab
+#set EASDuneLurkerArmStab
+#flags auto
+#mods
+#skillEnd
+
+#skill EASHunkerSpikes Hunker Spikes
+#set EASHunkerSpikes
+#flags auto
+#mods
+#skillEnd
+
+#skill EASKaruiHornSlam Basic Attack
+#set EASKaruiHornSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant180RightSlam Rhino Elephant 180 Right Slam
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant90Left Rhino Elephant 90 Left
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant90LeftAttack Rhino Elephant 90 Left Attack
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant90LeftSlam Rhino Elephant 90 Left Slam
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant90Right Rhino Elephant 90 Right
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant90RightAttack Rhino Elephant 90 Right Attack
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephant90RightSlam Rhino Elephant 90 Right Slam
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephantDoubleSwipe Rhino Elephant Double Swipe
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASRhinoElephantGroundSlam Rhino Elephant Ground Slam
+#set EASRhinoElephantTurn
+#flags auto
+#mods
+#skillEnd
+
+#skill EASScarecrowCrowStorm Basic Attack
+#set MeleeAtAnimationSpeed
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSAnchoriteMushroomBlast Anchorite Mushroom Blast
+#set EDSAnchoriteMushroomBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSBloodFeverDrunkFlySpray Blood Fever Drunk Fly Spray
+#set EDSBloodFeverDrunkFlySpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSBloodFeverDrunkSelfVomit Blood Fever Drunk Self Vomit
+#set EDSBloodFeverDrunkSelfVomit
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSCenobiteLeashImpact Cenobite Leash Impact
+#set EDSCenobiteLeashImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSCenobiteLeashImpactWall Cenobite Leash Impact Wall
+#set EDSCenobiteLeashImpactWall
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSCorruptedMageFlamethrower Corrupted Mage Flamethrower
+#set EDSCorruptedMageFlamethrower
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSExpeditionArbalestROAMarker Expedition Arbalest ROAMarker
+#set EDSExpeditionArbalestROAMarker
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSGolemancerReapRight Basic Attack
+#set EDSGolemancerReapRight
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSOctopusParasiteInkSpray Octopus Parasite Ink Spray
+#set EDSOctopusParasiteInkSpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSPrisonNecromancerDelayedBlast Prison Necromancer Delayed Blast
+#set EDSPrisonNecromancerDelayedBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSRiverTaniwhaCloudSpray River Taniwha Cloud Spray
+#set EDSRiverTaniwhaCloudSpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSSpiritTurtleFireSprayLeft Spirit Turtle Fire Spray Left
+#set EDSSpiritTurtleFireSpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSSpiritTurtleFireSprayRight Spirit Turtle Fire Spray Right
+#set EDSSpiritTurtleFireSpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSSpittingSnakeSpray Spitting Snake Spray
+#set EDSSpittingSnakeSpray
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSTwilightClericDelayedBlast Twilight Cleric Delayed Blast
+#set EDSTwilightClericDelayedBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSTwilightClericDelayedBlastCorrupted Twilight Cleric Delayed Blast Corrupted
+#set EDSTwilightClericDelayedBlastCorrupted
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSVaalArchivistColdRune Vaal Archivist Cold Rune
+#set EDSVaalArchivistColdRune
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSVaalZealotChaosSnap Vaal Zealot Chaos Snap
+#set EDSVaalZealotChaosSnap
+#flags auto
+#mods
+#skillEnd
+
+#skill EDSVaalZealotFireStorm Vaal Zealot Fire Storm
+#set EDSVaalZealotFireStorm
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionAttackArbalestMultiShot Empty Action Attack Arbalest Multi Shot
+#set EmptyActionAttackArbalestMultiShot
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionAttackOssuaryWitchLance Empty Action Attack Ossuary Witch Lance
+#set EmptyActionAttackOssuaryWitchLance
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindBanditCombo Empty Action Mutewind Bandit Combo
+#set EmptyActionMutewindBanditCombo
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindBanditLeap Empty Action Mutewind Bandit Leap
+#set EmptyActionMutewindBanditLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeLeft Empty Action Mutewind Woman Dodge Left
+#set EmptyActionMutewindWomanDodgeLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeLeftIdle Empty Action Mutewind Woman Dodge Left Idle
+#set EmptyActionMutewindWomanDodgeLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeRight Empty Action Mutewind Woman Dodge Right
+#set EmptyActionMutewindWomanDodgeRight
+#flags auto
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeRightIdle Empty Action Mutewind Woman Dodge Right Idle
+#set EmptyActionMutewindWomanDodgeRight
+#flags auto
+#mods
+#skillEnd
+
+#skill ExpeditionArbalestRainOfArrows Expedition Arbalest Rain Of Arrows
+#set ExpeditionArbalestRainOfArrows
+#flags auto
+#mods
+#skillEnd
+
+#skill ExpeditionMegaSkeletonCleave Basic Attack
+#set ExpeditionMegaSkeletonCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill ExpeditionMegaSkeletonHeavyMelee Basic Attack
+#set ExpeditionMegaSkeletonHeavyMelee
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboTEMP80
+#flags auto
+#mods
+#skillEnd
+
+#skill ExpeditionMercurialThrownWeapon Expedition Mercurial Thrown Weapon
+#set ExpeditionMercurialThrownWeapon
+#flags auto
+#mods
+#skillEnd
+
+#skill FungalArtilleryFungalGroundFromMortar Fungal Artillery Fungal Ground From Mortar
+#set FungalArtilleryFungalGroundFromMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill FungusZombieCausticOnDeathMedium Fungus Zombie Caustic On Death Medium
+#set FungusZombieCausticOnDeathMedium
+#flags auto
+#mods
+#skillEnd
+
+#skill FungusZombieExplodeOnDeathMedium Fungus Zombie Explode On Death Medium
+#set FungusZombieExplodeOnDeathMedium
+#flags auto
+#mods
+#skillEnd
+
+#skill GAAbyssCorpseStrideSlams Abyss Corpse Stride Slams
+#set GAAbyssCorpseStrideSlams
+#flags auto
+#mods
+#skillEnd
+
+#skill GAAbyssCorpseStrideSlamsPB Abyss Corpse Stride Slams PB
+#set GAAbyssCorpseStrideSlams
+#flags auto
+#mods
+#skillEnd
+
+#skill GAAbyssMorayClanTailSwipeDetonation Abyss Moray Clan Tail Swipe Detonation
+#set GAAbyssMorayClanTailSwipeDetonation
+#flags auto
+#mods
+#skillEnd
+
+#skill GAAzmeriPict2HFabricationSlam Azmeri Pict 2 HFabrication Slam
+#set GAAzmeriPict2HFabricationSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAAzmeriVirulentPod Azmeri Virulent Pod
+#set GAAzmeriVirulentPod
+#flags auto
+#mods
+#skillEnd
+
+#skill GABlackbarkDemolisherFireSlam Blackbark Demolisher Fire Slam
+#set GABlackbarkDemolisherFireSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABloatedAnchormanAnchorSlam Bloated Anchorman Anchor Slam
+#set GABloatedAnchormanAnchorSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABloodDroneDashAttach Blood Drone Dash Attach
+#set GABloodDroneDashAttach
+#flags auto
+#mods
+#skillEnd
+
+#skill GABloodFeverAxeChop Blood Fever Axe Chop
+#set GABloodFeverAxeChop
+#flags auto
+#mods
+#skillEnd
+
+#skill GABloodFeverLeapImpact Blood Fever Leap Impact
+#set GABloodFeverLeapImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogGiantAllstarSlam Bog Giant Allstar Slam
+#set GABogGiantAllstarSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogGiantBoneSlam Bog Giant Bone Slam
+#set GABogGiantBoneSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogGiantBoneWallShatter Bog Giant Bone Wall Shatter
+#set GABogGiantBoneWallShatter
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogGiantFireSlam Bog Giant Fire Slam
+#set GABogGiantFireSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogGiantGroundSlam Bog Giant Ground Slam
+#set GABogGiantGroundSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerGroundSlam Bog Savage Stalker Ground Slam
+#set GABogSavageStalkerGroundSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerGroundSlamAll Bog Savage Stalker Ground Slam All
+#set GABogSavageStalkerGroundSlamAll
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerGroundSlamBone Bog Savage Stalker Ground Slam Bone
+#set GABogSavageStalkerGroundSlamBone
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerGroundSlamFire Bog Savage Stalker Ground Slam Fire
+#set GABogSavageStalkerGroundSlamFire
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerGroundSlamImpact Bog Savage Stalker Ground Slam Impact
+#set GABogSavageStalkerGroundSlamImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerGroundSlamImpact2 Bog Savage Stalker Ground Slam Impact 2
+#set GABogSavageStalkerGroundSlamImpact2
+#flags auto
+#mods
+#skillEnd
+
+#skill GABogSavageStalkerSpinAttack Bog Savage Stalker Spin Attack
+#set GABogSavageStalkerSpinAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill GABoneCultistWhip Bone Cultist Whip
+#set GABoneCultistWhip
+#flags auto
+#mods
+#skillEnd
+
+#skill GABrambleBurrowerImpact Bramble Burrower Impact
+#set GABrambleBurrowerImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachBatSpineImpact Breach Bat Spine Impact
+#set GABreachBatSpineImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachBatSpineImpactMidAir Breach Bat Spine Impact Mid Air
+#set GABreachBatSpineImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachEliteBleedTentacle Breach Elite Bleed Tentacle
+#set GABreachEliteBleedTentacle
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachEliteFallenLunarisMonsterMeleeFlurry Breach Elite Fallen Lunaris Monster Melee Flurry
+#set GABreachEliteFallenLunarisMonsterMeleeFlurry
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachEliteHellscapePaleEliteSkyStab Breach Elite Hellscape Pale Elite Sky Stab
+#set GABreachEliteHellscapePaleEliteSkyStab
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachEliteHellscapeStabWeb Breach Elite Hellscape Stab Web
+#set GABreachEliteHellscapeStabWeb
+#flags auto
+#mods
+#skillEnd
+
+#skill GABreachEliteHellscapeStabWebNoSlow Breach Elite Hellscape Stab Web No Slow
+#set GABreachEliteHellscapeStabWebNoSlow
+#flags auto
+#mods
+#skillEnd
+
+#skill GABruteSpearThrust Brute Spear Thrust
+#set GABruteSpearThrust
+#flags auto
+#mods
+#skillEnd
+
+#skill GACountsGuardBloaterTentacleHit Counts Guard Bloater Tentacle Hit
+#set GACountsGuardBloaterTentacleHit
+#flags auto
+#mods
+#skillEnd
+
+#skill GACountsGuardLeapAttack1 Counts Guard Leap Attack 1
+#set GACountsGuardLeapAttack1
+#flags auto
+#mods
+#skillEnd
+
+#skill GACountsGuardLeapAttack2 Counts Guard Leap Attack 2
+#set GACountsGuardLeapAttack2
+#flags auto
+#mods
+#skillEnd
+
+#skill GACragLeaperLeap Crag Leaper Leap
+#set GACragLeaperLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill GACragLeaperLeapSulphur Crag Leaper Leap Sulphur
+#set GACragLeaperLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill GACultistShieldSlam Cultist Shield Slam
+#set GACultistShieldSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GADeathKnightOverheadslam Death Knight Overheadslam
+#set GADeathKnightOverheadslam
+#flags auto
+#mods
+#skillEnd
+
+#skill GADuneLurkerArmStab Dune Lurker Arm Stab
+#set GADuneLurkerArmStab
+#flags auto
+#mods
+#skillEnd
+
+#skill GADuneLurkerEmergeAttack Dune Lurker Emerge Attack
+#set GADuneLurkerEmergeAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill GADuneLurkerLeapImpact Dune Lurker Leap Impact
+#set GADuneLurkerLeapImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GADwellerHunkerDownSpikes Dweller Hunker Down Spikes
+#set GADwellerHunkerDownSpikes
+#flags auto
+#mods
+#skillEnd
+
+#skill GAElephantRhinoCascade Elephant Rhino Cascade
+#set GAElephantRhinoCascade
+#flags auto
+#mods
+#skillEnd
+
+#skill GAElephantRhinoStomp Elephant Rhino Stomp
+#set GAElephantRhinoStomp
+#flags auto
+#mods
+#skillEnd
+
+#skill GAElephantRhinoSwipe Elephant Rhino Swipe
+#set GAElephantRhinoSwipe
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExcavatorMaulSlam Excavator Maul Slam
+#set GAExcavatorMaulSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExpeditionDeathKnightSlam Expedition Death Knight Slam
+#set GAExpeditionDeathKnightSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExpeditionScytheDTT Expedition Scythe DTT
+#set GAExpeditionScytheDTT
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExpeditionScytheLeft Expedition Scythe Left
+#set GAExpeditionScytheLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExpeditionScytheRight Expedition Scythe Right
+#set GAExpeditionScytheRight
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExpeditionZombieEarthquake Expedition Zombie Earthquake
+#set GAExpeditionZombieEarthquake
+#flags auto
+#mods
+#skillEnd
+
+#skill GAExpeditionZombieEarthquakeExplosion Expedition Zombie Earthquake Explosion
+#set GAExpeditionZombieEarthquakeExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFallenGodStagChargeImpact Fallen God Stag Charge Impact
+#set GAFallenGodStagChargeImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFallenHookDash Fallen Hook Dash
+#set GAFallenHookDash
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFallenHookDashRitual Fallen Hook Dash Ritual
+#set GAFallenHookDashRitual
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFallenKaruiArcherImpact Fallen Karui Archer Impact
+#set GAFallenKaruiArcherImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFallenKaruiArcherJadeRainSingle Fallen Karui Archer Jade Rain Single
+#set GAFallenKaruiArcherJadeRainSingle
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFallenStalkerFlicker Fallen Stalker Flicker
+#set GAFallenStalkerFlicker
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFaridunLizardTailSlam Faridun Lizard Tail Slam
+#set GAFaridunLizardTailSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFarudinCrawlerSpearSlam Farudin Crawler Spear Slam
+#set GAFarudinCrawlerSpearSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFarudinSpearStabElite Farudin Spear Stab Elite
+#set GAFarudinSpearStabElite
+#flags auto
+#mods
+#skillEnd
+
+#skill GAFarudinSpearThrowImpact Farudin Spear Throw Impact
+#set GAFarudinSpearThrowImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGullGoliathLeapImpact Gull Goliath Leap Impact
+#set GAGullGoliathLeapImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGullGoliathSlamCombo Gull Goliath Slam Combo
+#set GAGullGoliathSlamCombo
+#flags auto
+#mods
+#skillEnd
+
+#skill GAGullGoliathSpikeExplosion Gull Goliath Spike Explosion
+#set GAGullGoliathSpikeExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GAHarvestSabreSpiderDualStrike Harvest Sabre Spider Dual Strike
+#set GAHarvestSabreSpiderDualStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill GAIncursionThaumSpearSlam Incursion Thaum Spear Slam
+#set GAIncursionThaumSpearSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAJungleChieftainSlam Jungle Chieftain Slam
+#set GAJungleChieftainSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAKaruiHornSlamCleave Karui Horn Slam Cleave
+#set GAKaruiHornSlamCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMutewindBanditExecutionerCascadeSlam Mutewind Bandit Executioner Cascade Slam
+#set GAMutewindBanditExecutionerCascadeSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMutewindBanditExecutionerDashSlam Mutewind Bandit Executioner Dash Slam
+#set GAMutewindBanditExecutionerDashSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMutewindBanditExecutionerLeapCircularImpact Mutewind Bandit Executioner Leap Circular Impact
+#set GAMutewindBanditExecutionerLeapCircularImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMutewindBanditExecutionerSweep Mutewind Bandit Executioner Sweep
+#set GAMutewindBanditExecutionerSweep
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMutewindGirlSlam Mutewind Girl Slam
+#set GAMutewindGirlSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAMutewindWomanSpearStab2 Mutewind Woman Spear Stab 2
+#set GAMutewindWomanSpearStab2
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPaleHulkHeadbutt Pale Hulk Headbutt
+#set GAPaleHulkHeadbutt
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPaleHulkTentacleSlam Pale Hulk Tentacle Slam
+#set GAPaleHulkTentacleSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPirateBarrelTossImpact Pirate Barrel Toss Impact
+#set GAPirateBarrelTossImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPirateCannonballImpact Pirate Cannonball Impact
+#set GAPirateCannonballImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAPrimordialMonster3Leap Primordial Monster 3 Leap
+#set GAPrimordialMonster3Leap
+#flags auto
+#mods
+#skillEnd
+
+#skill GAQuadrillaSunder Quadrilla Sunder
+#set GAQuadrillaSunder
+#flags auto
+#mods
+#skillEnd
+
+#skill GARamGiantStomp Ram Giant Stomp
+#set GARamGiantStomp
+#flags auto
+#mods
+#skillEnd
+
+#skill GARitualBurrowerEmergeImpact Ritual Burrower Emerge Impact
+#set GARitualBurrowerEmergeImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GARitualBurrowerImpact Ritual Burrower Impact
+#set GARitualBurrowerImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GARitualStagTentacles Ritual Stag Tentacles
+#set GARitualStagTentacles
+#flags auto
+#mods
+#skillEnd
+
+#skill GASabreSpiderLacerateLeft Sabre Spider Lacerate Left
+#set GASabreSpiderLacerateLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill GASabreSpiderLacerateRight Sabre Spider Lacerate Right
+#set GASabreSpiderLacerateRight
+#flags auto
+#mods
+#skillEnd
+
+#skill GASabreSpiderLeap Sabre Spider Leap
+#set GASabreSpiderLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill GASaltGolemEarthquakeLargeImpact Salt Golem Earthquake Large Impact
+#set GASaltGolemEarthquakeLargeImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GASaltGolemEarthquakeSmallImpact Salt Golem Earthquake Small Impact
+#set GASaltGolemEarthquakeSmallImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GASandGolemSlam Sand Golem Slam
+#set GASandGolemSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScarecrowBeastBlade Scarecrow Beast Blade
+#set GAScarecrowBeastBlade
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScarecrowComboAttack1 Scarecrow Combo Attack 1
+#set GAScarecrowComboAttack1
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScarecrowComboAttack2 Scarecrow Combo Attack 2
+#set GAScarecrowComboAttack2
+#flags auto
+#mods
+#skillEnd
+
+#skill GAScarecrowLeapSlam Scarecrow Leap Slam
+#set GAScarecrowLeapSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GASkeletalKnightShieldBash Skeletal Knight Shield Bash
+#set GASkeletalKnightShieldBash
+#flags auto
+#mods
+#skillEnd
+
+#skill GASkeletalKnightShieldBashImpact Skeletal Knight Shield Bash Impact
+#set GASkeletalKnightShieldBash
+#flags auto
+#mods
+#skillEnd
+
+#skill GASkeletalReaperEmergeReap Basic Attack
+#set GASkeletalReaperEmergeReap
+#flags auto
+#mods
+#skillEnd
+
+#skill GASoulCoreQuadrillaBossRectSlam Soul Core Quadrilla Boss Rect Slam
+#set GASoulCoreQuadrillaBossRectSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GASoulCoreQuadrillaBossSlamCircle Soul Core Quadrilla Boss Slam Circle
+#set GASoulCoreQuadrillaBossSlamCircle
+#flags auto
+#mods
+#skillEnd
+
+#skill GASoulCoreQuadrillaBossSunder Soul Core Quadrilla Boss Sunder
+#set GASoulCoreQuadrillaBossSunder
+#flags auto
+#mods
+#skillEnd
+
+#skill GASpearfisherDisengageStrike Spearfisher Disengage Strike
+#set GASpearfisherDisengageStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill GAStalkerTeleportStrike Stalker Teleport Strike
+#set GAStalkerTeleportStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill GATitanWalkerSlam Titan Walker Slam
+#set GATitanWalkerSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GATitanWalkerStomp Titan Walker Stomp
+#set GATitanWalkerStomp
+#flags auto
+#mods
+#skillEnd
+
+#skill GATombStalkerConeSlam Tomb Stalker Cone Slam
+#set GATombStalkerConeSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightKaruiEarthquakeAftershock Twilight Karui Earthquake Aftershock
+#set GATwilightKaruiEarthquakeAftershock
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightKaruiEarthquakeImpact Twilight Karui Earthquake Impact
+#set GATwilightKaruiEarthquakeImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightOfficerFrozenLegionTriggered Twilight Officer Frozen Legion Triggered
+#set GATwilightOfficerFrozenLegionTriggered
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightOfficerSmiteSpectre Twilight Officer Smite Spectre
+#set GATwilightOfficerSmite
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightSoldierPierceTrigger Twilight Soldier Pierce Trigger
+#set GATwilightSoldierPierceTrigger
+#flags auto
+#mods
+#skillEnd
+
+#skill GATwilightStigmataArcherRainArrowExplode Twilight Stigmata Archer Rain Arrow Explode
+#set GATwilightStigmataArcherRainArrowExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GAUndeadVaalGuardSpearSlam Undead Vaal Guard Spear Slam
+#set GAUndeadVaalGuardSpearSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalConstructGolemLightningSlam Vaal Construct Golem Lightning Slam
+#set GAVaalConstructGolemLightningSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalConstructGolemPhysicalSlam Vaal Construct Golem Physical Slam
+#set GAVaalConstructGolemPhysicalSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalConstructSentinelFootSlam Vaal Construct Sentinel Foot Slam
+#set GAVaalConstructSentinelFootSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalConstructSentinelGroundSlam Vaal Construct Sentinel Ground Slam
+#set GAVaalConstructSentinelGroundSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalConstructSentinelImpact Vaal Construct Sentinel Impact
+#set GAVaalConstructSentinelImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalForgeManExpeditionGroundSlam Vaal Forge Man Expedition Ground Slam
+#set GAVaalForgeManExpeditionGroundSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalGoliathLivingDestabiliserImpact Vaal Goliath Living Destabiliser Impact
+#set GAVaalGoliathLivingDestabiliserImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalGoliathLivingLeftSlam Vaal Goliath Living Left Slam
+#set GAVaalGoliathLivingLeftSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalGoliathLivingRightSlam Vaal Goliath Living Right Slam
+#set GAVaalGoliathLivingRightSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalGuardClawsLeapSwipes Vaal Guard Claws Leap Swipes
+#set GAVaalGuardClawsLeapSwipes
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalGuardSpearLeapImpact Vaal Guard Spear Leap Impact
+#set GAVaalGuardSpearLeapImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalHumanoidRocketFistImpactGround Vaal Humanoid Rocket Fist Impact Ground
+#set GAVaalHumanoidRocketFistImpactGround
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalHumanoidRocketFistImpactWall Vaal Humanoid Rocket Fist Impact Wall
+#set GAVaalHumanoidRocketFistImpactWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalHumanoidStalkerImpact Vaal Humanoid Stalker Impact
+#set GAVaalHumanoidStalkerImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalJaguarMinionImpact Vaal Jaguar Minion Impact
+#set GAVaalJaguarMinionImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalSavageDaggerDashSlash Vaal Savage Dagger Dash Slash
+#set GAVaalSavageDaggerDashSlash
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalSavageDaggerDashSlash2 Vaal Savage Dagger Dash Slash 2
+#set GAVaalSavageDaggerDashSlash2
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalZealotKnifeStickBloodSlash Vaal Zealot Knife Stick Blood Slash
+#set GAVaalZealotKnifeStickBloodSlash
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalZealotKnifeStickChaosSlash Vaal Zealot Knife Stick Chaos Slash
+#set GAVaalZealotKnifeStickChaosSlash
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVaalZealotLightningSlam Vaal Zealot Lightning Slam
+#set GAVaalZealotLightningSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVultureRegurgitateImpact Vulture Regurgitate Impact
+#set GAVultureRegurgitateImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GAVultureZombieLeap Vulture Zombie Leap
+#set GAVultureZombieLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill GCEBloodFeverDrunkDeath Blood Fever Drunk Death
+#set GCEBloodFeverDrunkDeath
+#flags auto
+#mods
+#skillEnd
+
+#skill GCEBloodFeverDrunkStuned Blood Fever Drunk Stuned
+#set GCEBloodFeverDrunkStuned
+#flags auto
+#mods
+#skillEnd
+
+#skill GPAQuadrillaRock Quadrilla Rock
+#set GPAQuadrillaRock
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSBoneCultistOrb Bone Cultist Orb
+#set GPSBoneCultistOrb
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSBreachEliteBonestorm Breach Elite Bonestorm
+#set GPSBreachEliteBonestorm
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSCauldronCroneChunk Cauldron Crone Chunk
+#set GPSCauldronCroneChunk
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSCauldronCroneChunklet Cauldron Crone Chunklet
+#set GPSCauldronCroneChunklet
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSCaveDwellerSuperProjectile Cave Dweller Super Projectile
+#set GPSCaveDwellerSuperProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSCorruptionProcessorRockThrow Corruption Processor Rock Throw
+#set GPSCorruptionProcessorRockThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSExcavatorMaulRocks Excavator Maul Rocks
+#set GPSExcavatorMaulRocks
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSKaruiSpiritMinionProjectile Karui Spirit Minion Projectile
+#set GPSKaruiSpiritMinionProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSRootedGuy4Proj Rooted Guy 4 Proj
+#set GPSRootedGuy4Proj
+#flags auto
+#mods
+#skillEnd
+
+#skill GPSWingedCreatureBallLightning Winged Creature Ball Lightning
+#set GPSWingedCreatureBallLightning
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssCocoon3BallSpitImpactWall Abyss Cocoon 3 Ball Spit Impact Wall
+#set GSAbyssCocoon3BallSpitImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssCocoon3BallSpitSmallImpactWall Abyss Cocoon 3 Ball Spit Small Impact Wall
+#set GSAbyssCocoon3BallSpitSmallImpactWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssCollectorExplodeOnDeath Abyss Collector Explode On Death
+#set GSAbyssCollectorExplodeOnDeath
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssCorpseStriderLighting Abyss Corpse Strider Lighting
+#set GSAbyssCorpseStriderLighting
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssCrystalMine Abyss Crystal Mine
+#set GSAbyssCrystalMine
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssHulkIceExplode Abyss Hulk Ice Explode
+#set GSAbyssHulkIceExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssMorayClanShadeFormErupt Abyss Moray Clan Shade Form Erupt
+#set GSAbyssMorayClanShadeFormErupt
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssPaleEliteBeamLong Abyss Pale Elite Beam Long
+#set GSAbyssPaleEliteBeamLong
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssPaleEliteFireball Abyss Pale Elite Fireball
+#set GSAbyssPaleEliteFireball
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssSerpentColdExplode Abyss Serpent Cold Explode
+#set GSAbyssSerpentColdExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSAbyssSoulBlast Abyss Soul Blast
+#set GSAbyssSoulBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBaneSaplingMortarImpact Bane Sapling Mortar Impact
+#set GSBaneSaplingMortarImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBaneSaplingMortarImpactWall Bane Sapling Mortar Impact Wall
+#set GSBaneSaplingMortarImpactWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBlackbarkDemolisherBurningNova Blackbark Demolisher Burning Nova
+#set GSBlackbarkDemolisherBurningNova
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBloodFeverDrunkVomit Blood Fever Drunk Vomit
+#set GSBloodFeverDrunkVomit
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBloodFeverExplode Blood Fever Explode
+#set GSBloodFeverExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBloodFeverPustuleExplosion Blood Fever Pustule Explosion
+#set GSBloodFeverPustuleExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBloodMageSacrificeBlast Blood Mage Sacrifice Blast
+#set GSBloodMageSacrificeBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBreachElitePaleEliteBoltImpact Breach Elite Pale Elite Bolt Impact
+#set GSBreachElitePaleEliteBoltImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBreachElitePaleEliteOmegaBeam Breach Elite Pale Elite Omega Beam
+#set GSBreachElitePaleEliteOmegaBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBreachElitePaleEliteSpiritBombImpact Breach Elite Pale Elite Spirit Bomb Impact
+#set GSBreachElitePaleEliteSpiritBombImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBreachFodderToothZone Breach Fodder Tooth Zone
+#set GSBreachFodderToothZone
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBreachPaleEliteFireballImpact Breach Pale Elite Fireball Impact
+#set GSBreachPaleEliteFireballImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBreachRangedLaserDamage Breach Ranged Laser Damage
+#set GSBreachRangedLaserDamage
+#flags auto
+#mods
+#skillEnd
+
+#skill GSBrineMaidenScreech Brine Maiden Screech
+#set GSBrineMaidenScreech
+#flags auto
+#mods
+#skillEnd
+
+#skill GSCannibalShamanProjImpact Cannibal Shaman Proj Impact
+#set GSCannibalShamanProjImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSCannibalShamanProjImpactAir Cannibal Shaman Proj Impact Air
+#set GSCannibalShamanProjImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSCarrionWingScreechBeamImpact Carrion Wing Screech Beam Impact
+#set GSCarrionWingScreechBeamImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSDemonArmadilloKnockback Demon Armadillo Knockback
+#set GSDemonArmadilloKnockback
+#flags auto
+#mods
+#skillEnd
+
+#skill GSDredgeMortarImpact Dredge Mortar Impact
+#set GSDredgeMortarImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSDredgeMortarImpactAir Dredge Mortar Impact Air
+#set GSDredgeMortarImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSDrudgeGrenadeExplode Drudge Grenade Explode
+#set GSDrudgeGrenadeExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSDrudgeMinerExplode Drudge Miner Explode
+#set GSDrudgeMinerExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSExpeditionArbalestObjectExplosion Expedition Arbalest Object Explosion
+#set GSExpeditionArbalestObjectExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSExpeditionBoneCultistOrbExplosion Expedition Bone Cultist Orb Explosion
+#set GSExpeditionBoneCultistOrbExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSExpeditionDeathKnightNova Expedition Death Knight Nova
+#set GSExpeditionDeathKnightNova
+#flags auto
+#mods
+#skillEnd
+
+#skill GSFarudinCrawlerDelayedStrike Farudin Crawler Delayed Strike
+#set GSFarudinCrawlerDelayedStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill GSFarudinLocustDDExplode Farudin Locust DDExplode
+#set GSFarudinLocustDDExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSForgottenCrawlerLightning Forgotten Crawler Lightning
+#set GSForgottenCrawlerLightning
+#flags auto
+#mods
+#skillEnd
+
+#skill GSGoblinDrummerPulse Goblin Drummer Pulse
+#set GSGoblinDrummerPulse
+#flags auto
+#mods
+#skillEnd
+
+#skill GSGoblinVoltaxicStorm Goblin Voltaxic Storm
+#set GSGoblinVoltaxicStorm
+#flags auto
+#mods
+#skillEnd
+
+#skill GSIronGuardToothZone Iron Guard Tooth Zone
+#set GSIronGuardToothZone
+#flags auto
+#mods
+#skillEnd
+
+#skill GSIronSniperLaserDamage Iron Sniper Laser Damage
+#set GSIronSniperLaserDamage
+#flags auto
+#mods
+#skillEnd
+
+#skill GSJellyfishLightningTendrils Jellyfish Lightning Tendrils
+#set GSJellyfishLightningTendrils
+#flags auto
+#mods
+#skillEnd
+
+#skill GSJellyfishLightningTendrilsLeft Jellyfish Lightning Tendrils Left
+#set GSJellyfishLightningTendrilsLeft
+#flags auto
+#mods
+#skillEnd
+
+#skill GSLegionnaireCausticRainOfArrows Legionnaire Caustic Rain Of Arrows
+#set GSLegionnaireCausticRainOfArrows
+#flags auto
+#mods
+#skillEnd
+
+#skill GSLegionnaireSmokeArrow Legionnaire Smoke Arrow
+#set GSLegionnaireSmokeArrow
+#flags auto
+#mods
+#skillEnd
+
+#skill GSMagmaHarpyFireImpact Magma Harpy Fire Impact
+#set GSMagmaHarpyFireImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSMantarayBeam Mantaray Beam
+#set GSMantarayBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPaleCrawlerExplode Pale Crawler Explode
+#set GSPaleCrawlerExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPaleCrawlerExplode1 Pale Crawler Explode 1
+#set GSPaleCrawlerExplode1
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPaleCrawlerExplode2 Pale Crawler Explode 2
+#set GSPaleCrawlerExplode1
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPaleCrawlerExplode3 Pale Crawler Explode 3
+#set GSPaleCrawlerExplode2
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPaleCrawlerExplode4 Pale Crawler Explode 4
+#set GSPaleCrawlerExplode3
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPaleCrawlerExplode5 Pale Crawler Explode 5
+#set GSPaleCrawlerExplode4
+#flags auto
+#mods
+#skillEnd
+
+#skill GSParasiticFishMortarAir Parasitic Fish Mortar Air
+#set GSParasiticFishMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill GSParasiticFishMortarGround Parasitic Fish Mortar Ground
+#set GSParasiticFishMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill GSProcessionBowRainOfArrowsExplosion Procession Bow Rain Of Arrows Explosion
+#set GSProcessionBowRainOfArrowsExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSPyramidHandGenadeExplosion Pyramid Hand Genade Explosion
+#set GSPyramidHandGenadeExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSQuillCrabColdImpact Quill Crab Cold Impact
+#set GSQuillCrabColdImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRaptorDefenderExplosiveShotImpact Raptor Defender Explosive Shot Impact
+#set GSRaptorDefenderExplosiveShotImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRitualBurrowerVacuume Ritual Burrower Vacuume
+#set GSRitualBurrowerVacuume
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRitualCaveDwellerExplodeBlood Ritual Cave Dweller Explode Blood
+#set GSRitualCaveDwellerExplodeBlood
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRitualPrimordialBatScreech Ritual Primordial Bat Screech
+#set GSRitualPrimordialBatScreech
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRootedGuyExplode Rooted Guy Explode
+#set GSRootedGuyExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRootedSporeProjectileImpact Rooted Spore Projectile Impact
+#set GSRootedSporeProjectileImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSRottingRamGiantVomitImpact Rotting Ram Giant Vomit Impact
+#set GSRottingRamGiantVomitImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSSerpentClanSpellNova Serpent Clan Spell Nova
+#set GSSerpentClanSpellNova
+#flags auto
+#mods
+#skillEnd
+
+#skill GSShieldLegsGenadeExplosion Shield Legs Genade Explosion
+#set GSShieldLegsGenadeExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSSkelemancerGhostflameImpact Skelemancer Ghostflame Impact
+#set GSSkelemancerGhostflameImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSSkeletonTornadoWave Skeleton Tornado Wave
+#set GSSkeletonTornadoWave
+#flags auto
+#mods
+#skillEnd
+
+#skill GSSoulBlast Soul Blast
+#set GSSoulBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSTrawlerTeleportNova Trawler Teleport Nova
+#set GSTrawlerTeleportNova
+#flags auto
+#mods
+#skillEnd
+
+#skill GSTrawlerTrapNova Trawler Trap Nova
+#set GSTrawlerTrapNova
+#flags auto
+#mods
+#skillEnd
+
+#skill GSTwigMonsterVinePod Twig Monster Vine Pod
+#set GSTwigMonsterVinePod
+#flags auto
+#mods
+#skillEnd
+
+#skill GSTwilightOrderConvertRighteousFireExplosion Twilight Order Convert Righteous Fire Explosion
+#set GSTwilightOrderConvertRighteousFireExplosion
+#flags auto
+#mods
+#skillEnd
+
+#skill GSUndeadMarakethPriestMagmaOrbImpact Undead Maraketh Priest Magma Orb Impact
+#set GSUndeadMarakethPriestMagmaOrbImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSUndeadVaalGuardGrenadeExplode Undead Vaal Guard Grenade Explode
+#set GSUndeadVaalGuardGrenadeExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalArchivistFlamewall Vaal Archivist Flamewall
+#set GSVaalArchivistFlamewall
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalArchivistLightningBlast Vaal Archivist Lightning Blast
+#set GSVaalArchivistLightningBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalForgemanSunderSpike1 Vaal Forgeman Sunder Spike 1
+#set GSVaalForgemanSunderSpike1
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalForgemanSunderSpike2 Vaal Forgeman Sunder Spike 2
+#set GSVaalForgemanSunderSpike2
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalForgemanSunderSpike3 Vaal Forgeman Sunder Spike 3
+#set GSVaalForgemanSunderSpike3
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalForgemanSunderSpike4 Vaal Forgeman Sunder Spike 4
+#set GSVaalForgemanSunderSpike4
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalHumanoidCannonImpact Vaal Humanoid Cannon Impact
+#set GSVaalHumanoidCannonImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalHumanoidCannonImpactWall Vaal Humanoid Cannon Impact Wall
+#set GSVaalHumanoidCannonImpactWall
+#flags auto
+#mods
+#skillEnd
+
+#skill GSVaalShamanFireballImpact Vaal Shaman Fireball Impact
+#set GSVaalShamanFireballImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill GSWingedCreatureBallLightning Winged Creature Ball Lightning
+#set GSWingedCreatureBallLightning
+#flags auto
+#mods
+#skillEnd
+
+#skill GhoulCommanderDash Dash
+#set GhoulCommanderDash
+#flags auto
+#mods
+#skillEnd
+
+#skill GhoulCommanderVomit Ghoul Commander Vomit
+#set GhoulCommanderVomit
+#flags auto
+#mods
+#skillEnd
+
+#skill JavelinThrow Javelin Throw
+#set JavelinThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill LivingBloodBurstLarger Living Blood Burst Larger
+#set LivingBloodBurstLarger
+#flags auto
+#mods
+#skillEnd
+
+#skill LivingBloodBurstSmall Living Blood Burst Small
+#set LivingBloodBurstSmall
+#flags auto
+#mods
+#skillEnd
+
+#skill LivingBloodGroundLarger Living Blood Ground Larger
+#set LivingBloodGroundLarger
+#flags auto
+#mods
+#skillEnd
+
+#skill LivingBloodGroundMedium Living Blood Ground Medium
+#set LivingBloodGroundMedium
+#flags auto
+#mods
+#skillEnd
+
+#skill LivingBloodGroundSmall Living Blood Ground Small
+#set LivingBloodGroundSmall
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASAbyssSerpentEmerge Basic Attack
+#set MAASAbyssSerpentEmerge
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASBreachPaleElite2LightningStabs Basic Attack
+#set MAASBreachPaleElite2LightningStabs
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASCountEnforcerPullBite Basic Attack
+#set MAASCountEnforcerPullBite
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASCountGuardSpearCombo Basic Attack
+#set MAASCountGuardSpearCombo
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASLeapAttack Basic Attack
+#set MAASLeapAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASSpikerDoubleSlash Basic Attack
+#set MAASSpikerDoubleSlash
+#flags auto
+#mods
+#skillEnd
+
+#skill MAASVaalOverseerCleave Basic Attack
+#set MAASVaalOverseerCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill MASBloatedAnchormanDoubleSwing Basic Attack
+#set MASBloatedAnchormanDoubleSwing
+#flags auto
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance12 Basic Attack
+#set MASExtraAttackDistance12
+#flags auto
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance4 Basic Attack
+#set MASExtraAttackDistance4
+#flags auto
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance9 Basic Attack
+#set MASExtraAttackDistance9
+#flags auto
+#mods
+#skillEnd
+
+#skill MASStepDistance13 Basic Attack
+#set MASStepDistance13
+#flags auto
+#mods
+#skillEnd
+
+#skill MMACenobiteStoneThrow Cenobite Stone Throw
+#set MMACenobiteStoneThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill MMASpikerDeathSpike Spiker Death Spike
+#set MMASpikerDeathSpike
+#flags auto
+#mods
+#skillEnd
+
+#skill MMASpikerDeathSpikeSanctum Spiker Death Spike Sanctum
+#set MMASpikerDeathSpikeSanctum
+#flags auto
+#mods
+#skillEnd
+
+#skill MMASpittingSnakeMortar Spitting Snake Mortar
+#set MMASpittingSnakeMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMASpittingSnakeVomitMortar Spitting Snake Vomit Mortar
+#set MMASpittingSnakeVomitMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMAVaalSavageSpearThrow Vaal Savage Spear Throw
+#set MMAVaalSavageSpearThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSAbyssCocoon3ChargedMortar Abyss Cocoon 3 Charged Mortar
+#set MMSAbyssCocoon3ChargedMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSBootyBlasterSoulRelease Booty Blaster Soul Release
+#set MMSBootyBlasterSoulRelease
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSBootyBlasterSoulReleaseFlinch Booty Blaster Soul Release Flinch
+#set MMSBootyBlasterSoulReleaseFlinch
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSCannibalShamanSwapMortar Cannibal Shaman Swap Mortar
+#set MMSCannibalShamanSwapMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSCenobiteMortarExplode Cenobite Mortar Explode
+#set MMSCenobiteMortarExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSCenobiteMortarHeal Cenobite Mortar Heal
+#set MMSCenobiteMortarHeal
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSCenobiteMortarPoison Cenobite Mortar Poison
+#set MMSCenobiteMortarPoison
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSConstrictorCorpseMortar Constrictor Corpse Mortar
+#set MMSConstrictorCorpseMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSDredgeFiendMortar Dredge Fiend Mortar
+#set MMSDredgeFiendMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSFishParasiteWaterMortar Fish Parasite Water Mortar
+#set MMSFishParasiteWaterMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSRottingRamGiantVomitMortar Rotting Ram Giant Vomit Mortar
+#set MMSRottingRamGiantVomitMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSUndeadVaalGuardGrenade Undead Vaal Guard Grenade
+#set MMSUndeadVaalGuardGrenade
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSUndeadVaalGuardGrenadeDeath Undead Vaal Guard Grenade Death
+#set MMSUndeadVaalGuardGrenade
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSVaalGuardGrenadeDeath Explosive Grenade
+#set MMSVaalGuardGrenadeDeath
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSVaalGuardOilTrapDeath Oil Grenade
+#set MMSVaalGuardOilTrapDeath
+#flags auto
+#mods
+#set MMSVaalGuardOilTrapDeathOilGround
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSVaalZealotBloodMortar Vaal Zealot Blood Mortar
+#set MMSVaalZealotBloodMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MMSVaalZealotChaosMortar Vaal Zealot Chaos Mortar
+#set MMSVaalZealotChaosMortar
+#flags auto
+#mods
+#skillEnd
+
+#skill MPACannibalSpearThrow Cannibal Spear Throw
+#set MPACannibalSpearThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill MPACountsGuardSpike Counts Guard Spike
+#set MPACountsGuardSpike
+#flags auto
+#mods
+#skillEnd
+
+#skill MPAOctopusTongueProj Octopus Tongue Proj
+#set MPAOctopusTongueProj
+#flags auto
+#mods
+#skillEnd
+
+#skill MPAVaalAxeThrowerAxe Vaal Axe Thrower Axe
+#set MPAVaalAxeThrowerAxe
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSAbyssHulkIceShatter Abyss Hulk Ice Shatter
+#set MPSAbyssHulkIceShatter
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSAbyssSoulRelease Abyss Soul Release
+#set MPSAbyssSoulRelease
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBasicSkeletonProjectileCold Basic Skeleton Projectile Cold
+#set MPSBasicSkeletonProjectileCold
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBloodfeverBloodPustule Bloodfever Blood Pustule
+#set MPSBloodfeverBloodPustule
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBootyBlasterSoulRelease Booty Blaster Soul Release
+#set MPSBootyBlasterSoulRelease
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBreachElitePaleEliteSpiritBomb Breach Elite Pale Elite Spirit Bomb
+#set MPSBreachElitePaleEliteSpiritBomb
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSBreachPaleEliteFireball Breach Pale Elite Fireball
+#set MPSBreachPaleEliteFireball
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSCauldronCroneBasic Cauldron Crone Basic
+#set MPSCauldronCroneBasic
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSCorruptedCourtGuardFireball Corrupted Court Guard Fireball
+#set MPSCorruptedCourtGuardFireball
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSDesertPhantasmBolt Desert Phantasm Bolt
+#set MPSDesertPhantasmBolt
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSKaruiSpiritProjectile Karui Spirit Projectile
+#set MPSKaruiSpiritProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSMagmaHarpyFireToss Magma Harpy Fire Toss
+#set MPSMagmaHarpyFireToss
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSMedicineWomanProjectile Medicine Woman Projectile
+#set MPSMedicineWomanProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSRaptorDefenderRapidShot Raptor Defender Rapid Shot
+#set MPSRaptorDefenderRapidShot
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSSandGolemancerProjectile Sand Golemancer Projectile
+#set MPSSandGolemancerProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSSkeletalKnightShieldProjectile Skeletal Knight Shield Projectile
+#set MPSSkeletalKnightShieldProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSUndeadMarakethPriestMagmaOrb Undead Maraketh Priest Magma Orb
+#set MPSUndeadMarakethPriestMagmaOrb
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalArchivistBloodProj Vaal Archivist Blood Proj
+#set MPSVaalArchivistBloodProj
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalArchivistColdProj Vaal Archivist Cold Proj
+#set MPSVaalArchivistColdProj
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalArchivistFireProj Vaal Archivist Fire Proj
+#set MPSVaalArchivistFireProj
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalArchivistLightningProj Vaal Archivist Lightning Proj
+#set MPSVaalArchivistLightningProj
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalHumanoidCannonNapalm Vaal Humanoid Cannon Napalm
+#set MPSVaalHumanoidCannonNapalm
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalHumanoidPyramidHandsGrenade Vaal Humanoid Pyramid Hands Grenade
+#set MPSVaalHumanoidPyramidHandsGrenade
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalHumanoidShieldLegsGrenade Vaal Humanoid Shield Legs Grenade
+#set MPSVaalHumanoidShieldLegsGrenade
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalSavageShamanFireball Vaal Savage Shaman Fireball
+#set MPSVaalSavageShamanFireball
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalShadowpriestProj Vaal Shadowpriest Proj
+#set MPSVaalShadowpriestProj
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalStormcallerBouncingLightning Vaal Stormcaller Bouncing Lightning
+#set MPSVaalStormcallerBouncingLightning
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalZealotColdProjectile Vaal Zealot Cold Projectile
+#set MPSVaalZealotColdProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSVaalZealotFireProjectile Vaal Zealot Fire Projectile
+#set MPSVaalZealotFireProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPSWingedFiendSpit Winged Fiend Spit
+#set MPSWingedFiendSpit
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWAnchorToss Anchor Toss
+#set MPWAnchorToss
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWAzmeriPictBowSnipe Azmeri Pict Bow Snipe
+#set MPWAzmeriPictBowSnipe
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWBreachBatSpineProjectile Breach Bat Spine Projectile
+#set MPWBreachBatSpineProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWBreachFodderDemonFemaleRemakeSpike Breach Fodder Demon Female Remake Spike
+#set MPWBreachFodderDemonFemaleRemakeSpike
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWDrudgeExplosiveGrenadeLong Drudge Explosive Grenade Long
+#set MPWDrudgeExplosiveGrenade
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWHuntingGroundBurrowerSpit Hunting Ground Burrower Spit
+#set MPWHuntingGroundBurrowerSpit
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWMutewindGirlGhostSpear Mutewind Girl Ghost Spear
+#set MPWMutewindGirlGhostSpear
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWPaleHulkGrabbyTentacle Pale Hulk Grabby Tentacle
+#set MPWPaleHulkGrabbyTentacle
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWPirateBarrelToss Pirate Barrel Toss
+#set MPWPirateBarrelToss
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWPirateCannonball Pirate Cannonball
+#set MPWPirateCannonball
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWProcessionBowFireArrow Procession Bow Fire Arrow
+#set MPWProcessionBowFireArrow
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWRitualBurrowerSpit Ritual Burrower Spit
+#set MPWRitualBurrowerSpit
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWTrawlerThrowTrap Trawler Throw Trap
+#set MPWTrawlerThrowTrap
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWTwilightStigmataArcherBasicArrow Twilight Stigmata Archer Basic Arrow
+#set MPWTwilightStigmataArcherBasicArrow
+#flags auto
+#mods
+#skillEnd
+
+#skill MPWVaalCyborgRocketFist Vaal Cyborg Rocket Fist
+#set MPWVaalCyborgRocketFist
+#flags auto
+#mods
+#skillEnd
+
+#skill MarAcolyteSlam Mar Acolyte Slam
+#set MarAcolyteSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill MarAcolyteThrowFire Mar Acolyte Throw Fire
+#set MarAcolyteThrowFire
+#flags auto
+#mods
+#skillEnd
+
+#skill MarakethUndeadPriestRollingMagma Rolling Magma
+#set MarakethUndeadPriestRollingMagma
+#flags auto
+#mods
+#skillEnd
+
+#skill MarakethZombieDeathGround Maraketh Zombie Death Ground
+#set MarakethZombieDeathGround
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeed3 Basic Attack
+#set MeleeAtAnimationSpeed
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeed40Dist Basic Attack
+#set MeleeAtAnimationSpeed40Dist
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedAzmeriBigPictSweep Basic Attack
+#set MeleeAtAnimationSpeedComboTEMP130
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedChaos Basic Attack
+#set MeleeAtAnimationSpeedChaos
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedChaos20Convert
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedChaos60Convert
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedChaos80Convert
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedColdCombo35 Basic Attack
+#set MeleeAtAnimationSpeedColdCombo35
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedColdCombo35_80
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedColdCombo35_60
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedColdCombo35_40
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedComboBrequel Basic Attack
+#set MeleeAtAnimationSpeedComboBrequel
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboBrequel90
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboBrequel80
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboBrequel70
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedComboBrequel60
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedHookThrow Basic Attack
+#set MeleeAtAnimationSpeedHookThrow
+#flags auto
+#mods
+#set MeleeAtAnimationSpeedHookThrowKnockback
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedStonebackRhoaFeet Basic Attack
+#set MeleeAtAnimationSpeedStonebackRhoaFeet
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedViperLegionnaireCombo Basic Attack
+#set MeleeAtAnimationSpeedViperLegionnaireCombo
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeBeetleFast Basic Attack
+#set MeleeBeetleFast
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacle2 Basic Attack
+#set MeleeGiantStarfishTentacle2
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacle3 Basic Attack
+#set MeleeGiantStarfishTentacle3
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacle4 Basic Attack
+#set MeleeGiantStarfishTentacle4
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacle5 Basic Attack
+#set MeleeGiantStarfishTentacle5
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleMortar1 Basic Attack
+#set MeleeGiantStarfishTentacleMortar1
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleMortar2 Basic Attack
+#set MeleeGiantStarfishTentacleMortar2
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleMortar3 Basic Attack
+#set MeleeGiantStarfishTentacleMortar3
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleMortar4 Basic Attack
+#set MeleeGiantStarfishTentacleMortar4
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleMortar5 Basic Attack
+#set MeleeGiantStarfishTentacleMortar5
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleSlam1 Basic Attack
+#set MeleeGiantStarfishTentacleSlam1
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleSlam2 Basic Attack
+#set MeleeGiantStarfishTentacleSlam2
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleSlam3 Basic Attack
+#set MeleeGiantStarfishTentacleSlam3
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleSlam4 Basic Attack
+#set MeleeGiantStarfishTentacleSlam4
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeGiantStarfishTentacleSlam5 Basic Attack
+#set MeleeGiantStarfishTentacleSlam5
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeSpiderViperStrike Basic Attack
+#set MeleeSpiderViperStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeSpiderWebAttach Ensnaring Arrow
+#set MeleeSpiderWebAttach
+#flags auto
+#mods
+#skillEnd
+
+#skill MeleeStalkerDoubleStrike Basic Attack
+#set MeleeStalkerDoubleStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill MonsterPuncture Puncture
+#set MonsterPuncture
+#flags auto
+#mods
+#skillEnd
+
+#skill MudGolemSlam Mud Golem Slam
+#set MudGolemSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill MutewindBanditWomanCombo1 Mutewind Bandit Woman Combo 1
+#set MutewindBanditWomanCombo1
+#flags auto
+#mods
+#skillEnd
+
+#skill MutewindBanditWomanCombo2 Mutewind Bandit Woman Combo 2
+#set MutewindBanditWomanCombo2
+#flags auto
+#mods
+#skillEnd
+
+#skill MutewindBanditWomanCombo3 Mutewind Bandit Woman Combo 3
+#set MutewindBanditWomanCombo3
+#flags auto
+#mods
+#skillEnd
+
+#skill MutewindWomanWhirlingBlades Whirling Blades
+#set MutewindWomanWhirlingBlades
+#flags auto
+#mods
+#skillEnd
+
+#skill NessaCrabTriggeredEarthquake Nessa Crab Triggered Earthquake
+#set NessaCrabTriggeredEarthquake
+#flags auto
+#mods
+#skillEnd
+
+#skill OssuaryWitchLance Ossuary Witch Lance
+#set OssuaryWitchLance
+#flags auto
+#mods
+#skillEnd
+
+#skill OssuaryWitchRemoteHandSlam Ossuary Witch Remote Hand Slam
+#set OssuaryWitchRemoteHandSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill PaleFrogShieldCharge Shield Charge
+#set PaleFrogShieldCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill PaleHulkTentacleGrab Pale Hulk Tentacle Grab
+#set PaleHulkTentacleGrab
+#flags auto
+#mods
+#skillEnd
+
+#skill QuadrillaShieldCharge Shield Charge
+#set QuadrillaShieldCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill QuillCrabSpikeBurstEmptyAction Quill Crab Spike Burst Empty Action
+#set QuillCrabSpikeBurstEmptyAction
+#flags auto
+#mods
+#skillEnd
+
+#skill QuillCrabSpikeShrapnelAudio Quill Crab Spike Shrapnel Audio
+#set QuillCrabSpikeShrapnelAudio
+#flags auto
+#mods
+#skillEnd
+
+#skill QuillCrabSpikeShrapnelAudioPoison Quill Crab Spike Shrapnel Audio Poison
+#set QuillCrabSpikeShrapnelAudioPoison
+#flags auto
+#mods
+#skillEnd
+
+#skill QuillCrabSpikeShrapnelTropical Quill Crab Spike Shrapnel Tropical
+#set QuillCrabSpikeShrapnelTropical
+#flags auto
+#mods
+#skillEnd
+
+#skill RamGiantWheelSlam Ram Giant Wheel Slam
+#set RamGiantWheelSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill RamGiantWheelSlamImpact Ram Giant Wheel Slam Impact
+#set RamGiantWheelSlamImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill RamGiantWheelThrow Ram Giant Wheel Throw
+#set RamGiantWheelThrow
+#flags auto
+#mods
+#skillEnd
+
+#skill RamGiantWheelThrowImpact Ram Giant Wheel Throw Impact
+#set RamGiantWheelThrowImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill RisenArbalestMultiShot Risen Arbalest Multi Shot
+#set RisenArbalestMultiShot
+#flags auto
+#mods
+#skillEnd
+
+#skill RootSpiderEmerge Root Spider Emerge
+#set RootSpiderEmerge
+#flags auto
+#mods
+#skillEnd
+
+#skill RottingRamGiantBloodTrailDeath Rotting Ram Giant Blood Trail Death
+#set RottingRamGiantBloodTrailDeath
+#flags auto
+#mods
+#skillEnd
+
+#skill SGLBreachEliteFallenLunarisMonsterChaosQuicksand Breach Elite Fallen Lunaris Monster Chaos Quicksand
+#set SGLBreachEliteFallenLunarisMonsterChaosQuicksand
+#flags auto
+#mods
+#skillEnd
+
+#skill SkeletalKnightCleave Basic Attack
+#set SkeletalKnightCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill SkitterbotCorneredSuicideExplode Skitterbot Cornered Suicide Explode
+#set SkitterbotCorneredSuicideExplode
+#flags auto
+#mods
+#skillEnd
+
+#skill SnakeFlowerManProjectile Snake Flower Man Projectile
+#set SnakeFlowerManProjectile
+#flags auto
+#mods
+#skillEnd
+
+#skill SnakeHulkDualStrike Dual Strike
+#set SnakeHulkDualStrike
+#flags auto
+#mods
+#skillEnd
+
+#skill SnipeFallenKaruiArcher Snipe Fallen Karui Archer
+#set SnipeFallenKaruiArcher
+#flags auto
+#mods
+#skillEnd
+
+#skill SpookyWraithProjectileCold Spooky Wraith Projectile Cold
+#set SpookyWraithProjectileCold
+#flags auto
+#mods
+#skillEnd
+
+#skill StonebackRhoaTableCharge Table Charge
+#set StonebackRhoaTableCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill TBBreachElitePaleLightningBoltSpammableRight Breach Elite Pale Lightning Bolt Spammable Right
+#set TBBreachElitePaleLightningBoltSpammableRight
+#flags auto
+#mods
+#skillEnd
+
+#skill TBCarrionWingScreechBeam Carrion Wing Screech Beam
+#set TBCarrionWingScreechBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill TBDesertBatZap Desert Bat Zap
+#set TBDesertBatZap
+#flags auto
+#mods
+#skillEnd
+
+#skill TBFallenGodCrawlerBeam Fallen God Crawler Beam
+#set TBFallenGodCrawlerBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill TBJellyfishLightningTendrilsLeft Jellyfish Lightning Tendrils Left
+#set TBJellyfishLightningTendrils
+#flags auto
+#mods
+#skillEnd
+
+#skill TBJellyfishLightningTendrilsRight Jellyfish Lightning Tendrils Right
+#set TBJellyfishLightningTendrils
+#flags auto
+#mods
+#skillEnd
+
+#skill TBPitifulFabricationBuff Pitiful Fabrication Buff
+#set TBPitifulFabricationBuff
+#flags auto
+#mods
+#skillEnd
+
+#skill TBPrecursorCannisterMoverSingleShock Precursor Cannister Mover Single Shock
+#set TBPrecursorCannisterMoverSingleShock
+#flags auto
+#mods
+#skillEnd
+
+#skill TBTwigMonsterPodBeam Twig Monster Pod Beam
+#set TBTwigMonsterPodBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill TBVaalPyramidBeamAttack Vaal Pyramid Beam Attack
+#set TBVaalPyramidBeamAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill TBVaalPyramidReviveBeam Vaal Pyramid Revive Beam
+#set TBVaalPyramidReviveBeam
+#flags auto
+#mods
+#skillEnd
+
+#skill TCFallenStag Table Charge
+#set TCFallenStag
+#flags auto
+#mods
+#skillEnd
+
+#skill TCGoldenOnesUnarmedCharge Table Charge
+#set TCGoldenOnesUnarmedCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill TCQuadrillaCharge Table Charge
+#set TCQuadrillaCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill TCSavageBruteClawCharge Table Charge
+#set TCSavageBruteClawCharge
+#flags auto
+#mods
+#skillEnd
+
+#skill TombStalkerLeapSlam Leap Slam
+#set TombStalkerLeapSlam
+#flags auto
+#mods
+#skillEnd
+
+#skill TriggeredMonkeyBomb Triggered Monkey Bomb
+#set TriggeredMonkeyBomb
+#flags auto
+#mods
+#skillEnd
+
+#skill TwilightSorcerorFireLaser Twilight Sorceror Fire Laser
+#set TwilightSorcerorFireLaser
+#flags auto
+#mods
+#skillEnd
+
+#skill UrchinCollectorDelayedBlast Urchin Collector Delayed Blast
+#set UrchinCollectorDelayedBlast
+#flags auto
+#mods
+#skillEnd
+
+#skill UrchinLeapGeometryAttack Urchin Leap Geometry Attack
+#set UrchinLeapGeometryAttack
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalArchivistSpark Vaal Archivist Spark
+#set VaalArchivistSpark
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalHumanoidNapalmImpact Vaal Humanoid Napalm Impact
+#set VaalHumanoidNapalmImpact
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalStormcallerBallLightning Ball Lightning
+#set VaalStormcallerBallLightning
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalSunApparitionLaser Vaal Sun Apparition Laser
+#set VaalSunApparitionLaser
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalZealotColdCleave Basic Attack
+#set VaalZealotColdCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalZealotColdEyeOfWinter Eye of Winter
+#set VaalZealotColdEyeOfWinter
+#flags auto
+#mods
+#skillEnd
+
+#skill VaalZealotFireCleave Basic Attack
+#set VaalZealotFireCleave
+#flags auto
+#mods
+#skillEnd
+
+#skill VultureDemonLeap Dash
+#set VultureDemonLeap
+#flags auto
+#mods
+#skillEnd
+
+#skill VultureRegurgitatorMortar Vulture Regurgitator Mortar
+#set VultureRegurgitatorMortar
+#flags auto
+#mods
+#skillEnd
 end
