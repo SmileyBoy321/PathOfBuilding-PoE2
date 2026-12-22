@@ -1115,6 +1115,47 @@ describe("TestSkills", function()
 		assert.are.equals(base, quadrillaDps("\nConcentrated Area 1/0  1"))
 	end)
 
+	it("applies Heavy Projectiles' more damage only to projectile hits", function()
+		local function spectreDps(name, minionId, skillId, supports)
+			newBuild()
+			build.skillsTab:PasteSocketGroup("Spectre: " .. name .. " 20/0  1" .. supports)
+			local gem = build.skillsTab.socketGroupList[1].gemList[1]
+			table.insert(build.spectreList, minionId)
+			gem.skillMinion = minionId
+			gem.skillMinionCalcs = minionId
+			gem.skillMinionSkill = 1
+			gem.skillMinionSkillCalcs = 1
+			build.buildFlag = true
+			runCallback("OnFrame")
+			assert.are.equals(skillId, build.calcsTab.mainEnv.minion.mainSkill.activeEffect.grantedEffect.id)
+			return build.calcsTab.mainOutput.Minion.TotalDPS
+		end
+		-- the Plague Harvester's basic attack is a melee hit (its skill types include Projectile, so the support fits)
+		local harvester = { "Plague Harvester", "Metadata/Monsters/PlagueBringer/PlagueBringer", "MASExtraAttackDistance6" }
+		local meleeBase = spectreDps(harvester[1], harvester[2], harvester[3], "")
+		assert.is_true(meleeBase > 0)
+		assert.are.equals(meleeBase, spectreDps(harvester[1], harvester[2], harvester[3], "\nHeavy Projectiles II 1/0  1"))
+		-- the grenadier's grenade is a projectile, so it still gets the 15% more damage
+		local grenadier = "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving"
+		local function grenadeDps(supports)
+			newBuild()
+			build.skillsTab:PasteSocketGroup("Spectre: Vaal Guard 20/0  1" .. supports)
+			local gem = build.skillsTab.socketGroupList[1].gemList[1]
+			table.insert(build.spectreList, grenadier)
+			gem.skillMinion = grenadier
+			gem.skillMinionCalcs = grenadier
+			gem.skillMinionSkill = 2 -- Explosive Grenade
+			gem.skillMinionSkillCalcs = 2
+			build.buildFlag = true
+			runCallback("OnFrame")
+			assert.are.equals("MMSVaalGuardGrenade", build.calcsTab.mainEnv.minion.mainSkill.activeEffect.grantedEffect.id)
+			return build.calcsTab.mainOutput.Minion.TotalDPS
+		end
+		local grenadeBase = grenadeDps("")
+		assert.is_true(grenadeBase > 0)
+		assert.is_near(grenadeBase * 1.15, grenadeDps("\nHeavy Projectiles II 1/0  1"), grenadeBase * 0.001)
+	end)
+
 	it("uses selected companion names in skill displays", function()
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Abomination 20/0  1")
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Moray 20/0  1")

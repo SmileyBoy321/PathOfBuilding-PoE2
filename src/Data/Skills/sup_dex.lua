@@ -4363,7 +4363,7 @@ skills["SupportProjectileDecelerationPlayer"] = {
 					mod("ProjectileSpeed", "MORE", nil),
 				},
 				["support_deceleration_projectile_damage_+%_final"] = {
-					mod("Damage", "MORE", ModFlag.Projectile),
+					mod("Damage", "MORE", nil, ModFlag.Projectile),
 				},
 			},
 			baseFlags = {
@@ -4402,7 +4402,7 @@ skills["SupportProjectileDecelerationPlayerTwo"] = {
 					mod("ProjectileSpeed", "MORE", nil),
 				},
 				["support_deceleration_projectile_damage_+%_final"] = {
-					mod("Damage", "MORE", ModFlag.Projectile),
+					mod("Damage", "MORE", nil, ModFlag.Projectile),
 				},
 			},
 			baseFlags = {
