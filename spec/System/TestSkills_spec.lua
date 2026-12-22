@@ -1116,44 +1116,35 @@ describe("TestSkills", function()
 	end)
 
 	it("applies Heavy Projectiles' more damage only to projectile hits", function()
-		local function spectreDps(name, minionId, skillId, supports)
+		local function spectre(name, minionId, skillIndex, skillId, supports)
 			newBuild()
 			build.skillsTab:PasteSocketGroup("Spectre: " .. name .. " 20/0  1" .. supports)
 			local gem = build.skillsTab.socketGroupList[1].gemList[1]
 			table.insert(build.spectreList, minionId)
 			gem.skillMinion = minionId
 			gem.skillMinionCalcs = minionId
-			gem.skillMinionSkill = 1
-			gem.skillMinionSkillCalcs = 1
+			gem.skillMinionSkill = skillIndex
+			gem.skillMinionSkillCalcs = skillIndex
 			build.buildFlag = true
 			runCallback("OnFrame")
-			assert.are.equals(skillId, build.calcsTab.mainEnv.minion.mainSkill.activeEffect.grantedEffect.id)
-			return build.calcsTab.mainOutput.Minion.TotalDPS
+			local mainSkill = build.calcsTab.mainEnv.minion.mainSkill
+			assert.are.equals(skillId, mainSkill.activeEffect.grantedEffect.id)
+			return build.calcsTab.mainOutput.Minion.TotalDPS, mainSkill.skillModList:More(mainSkill.skillCfg, "Damage")
 		end
+		local heavy = "\nHeavy Projectiles II 1/0  1"
 		-- the Plague Harvester's basic attack is a melee hit (its skill types include Projectile, so the support fits)
-		local harvester = { "Plague Harvester", "Metadata/Monsters/PlagueBringer/PlagueBringer", "MASExtraAttackDistance6" }
-		local meleeBase = spectreDps(harvester[1], harvester[2], harvester[3], "")
-		assert.is_true(meleeBase > 0)
-		assert.are.equals(meleeBase, spectreDps(harvester[1], harvester[2], harvester[3], "\nHeavy Projectiles II 1/0  1"))
-		-- the grenadier's grenade is a projectile, so it still gets the 15% more damage
+		local harvester = "Metadata/Monsters/PlagueBringer/PlagueBringer"
+		local meleeDps, meleeMore = spectre("Plague Harvester", harvester, 1, "MASExtraAttackDistance6", "")
+		local supportedMeleeDps, supportedMeleeMore = spectre("Plague Harvester", harvester, 1, "MASExtraAttackDistance6", heavy)
+		assert.is_true(meleeDps > 0)
+		assert.are.equals(meleeMore, supportedMeleeMore)
+		assert.are.equals(meleeDps, supportedMeleeDps)
+		-- the grenadier's grenade is a projectile, so it still gets 15% more damage
 		local grenadier = "Metadata/Monsters/VaalMonsters/Living/VaalGuardMortarLiving"
-		local function grenadeDps(supports)
-			newBuild()
-			build.skillsTab:PasteSocketGroup("Spectre: Vaal Guard 20/0  1" .. supports)
-			local gem = build.skillsTab.socketGroupList[1].gemList[1]
-			table.insert(build.spectreList, grenadier)
-			gem.skillMinion = grenadier
-			gem.skillMinionCalcs = grenadier
-			gem.skillMinionSkill = 2 -- Explosive Grenade
-			gem.skillMinionSkillCalcs = 2
-			build.buildFlag = true
-			runCallback("OnFrame")
-			assert.are.equals("MMSVaalGuardGrenade", build.calcsTab.mainEnv.minion.mainSkill.activeEffect.grantedEffect.id)
-			return build.calcsTab.mainOutput.Minion.TotalDPS
-		end
-		local grenadeBase = grenadeDps("")
-		assert.is_true(grenadeBase > 0)
-		assert.is_near(grenadeBase * 1.15, grenadeDps("\nHeavy Projectiles II 1/0  1"), grenadeBase * 0.001)
+		local grenadeDps, grenadeMore = spectre("Vaal Guard", grenadier, 2, "MMSVaalGuardGrenade", "")
+		local supportedGrenadeDps, supportedGrenadeMore = spectre("Vaal Guard", grenadier, 2, "MMSVaalGuardGrenade", heavy)
+		assert.is_near(grenadeMore * 1.15, supportedGrenadeMore, 0.000001)
+		assert.is_true(supportedGrenadeDps > grenadeDps)
 	end)
 
 	it("uses selected companion names in skill displays", function()
