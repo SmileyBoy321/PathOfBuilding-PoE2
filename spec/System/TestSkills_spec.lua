@@ -1147,6 +1147,29 @@ describe("TestSkills", function()
 		assert.is_true(supportedGrenadeDps > grenadeDps)
 	end)
 
+	it("applies Radiant Grief's light radius to ignite magnitude", function()
+		local function igniteInc(lines)
+			newBuild()
+			build.itemsTab:CreateDisplayItemFromRaw("Rarity: UNIQUE\nRadiant Grief\nLace Hood\nImplicits: 1\nGrants Skill: Level 20 Radiance\n" .. lines)
+			build.itemsTab:AddDisplayItem()
+			runCallback("OnFrame")
+			for index, group in ipairs(build.skillsTab.socketGroupList) do
+				if group.gemList[1] and group.gemList[1].nameSpec == "Radiance" then
+					selectActiveSkillById(group, "RadiancePlayer")
+				end
+			end
+			local mainSkill = build.calcsTab.mainEnv.player.mainSkill
+			assert.are.equals("RadiancePlayer", mainSkill.activeEffect.grantedEffect.id)
+			return mainSkill.skillModList:Sum("INC", { flags = 0, keywordFlags = KeywordFlag.Ignite }, "AilmentMagnitude")
+		end
+		-- the game prints the mod on two lines; the item parser joins them
+		local radius = "30% increased Light Radius\n25% reduced Light Radius\n"
+		local without = igniteInc(radius)
+		local with = igniteInc(radius .. "Increases and Reductions to Light Radius also\napply to Ignite Magnitude")
+		-- both the increase and the reduction carry over: +30 - 25 = +5
+		assert.are.equals(without + 5, with)
+	end)
+
 	it("uses selected companion names in skill displays", function()
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Abomination 20/0  1")
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Moray 20/0  1")
