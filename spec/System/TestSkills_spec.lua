@@ -1170,6 +1170,26 @@ describe("TestSkills", function()
 		assert.are.equals(without + 5, with)
 	end)
 
+	it("applies light radius to Radiance's area of effect", function()
+		local function areaInc(lines)
+			newBuild()
+			build.itemsTab:CreateDisplayItemFromRaw("Rarity: UNIQUE\nRadiant Grief\nLace Hood\nImplicits: 1\nGrants Skill: Level 20 Radiance\n" .. lines)
+			build.itemsTab:AddDisplayItem()
+			runCallback("OnFrame")
+			for index, group in ipairs(build.skillsTab.socketGroupList) do
+				if group.gemList[1] and group.gemList[1].nameSpec == "Radiance" then
+					selectActiveSkillById(group, "RadiancePlayer")
+				end
+			end
+			local mainSkill = build.calcsTab.mainEnv.player.mainSkill
+			assert.are.equals("RadiancePlayer", mainSkill.activeEffect.grantedEffect.id)
+			return mainSkill.skillModList:Sum("INC", mainSkill.skillCfg, "AreaOfEffect")
+		end
+		-- the skill's own stat "Increases and Reductions to Light Radius also apply to Radiance Area of Effect":
+		-- both the increase and the reduction carry over at full value, +30 - 25 = +5
+		assert.are.equals(areaInc("") + 5, areaInc("30% increased Light Radius\n25% reduced Light Radius\n"))
+	end)
+
 	it("uses selected companion names in skill displays", function()
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Abomination 20/0  1")
 		build.skillsTab:PasteSocketGroup("Companion: Lightless Moray 20/0  1")
